@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <include
+                android:id="@+id/topheader"
+                layout="@layout/mvvm_header" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/mvvm_linear"
+                android:gravity="center|left|top"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="700dp"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+
+                    <com.nic.mparivahan.dlservices.widget.CircleImageView
+                        android:id="@+id/uploadIv"
+                        android:layout_width="@dimen/_110sdp"
+                        android:layout_height="@dimen/_110sdp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/add_profile"
+                        app:civ_border_color="#81CCF3"
+                        app:civ_border_width="@dimen/_4sdp" />
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+                        android:id="@+id/title_fill_details"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:text="@string/fill_in_your_details_below"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_14ssp"
+                        android:textStyle="bold" />
+
+
+                    <LinearLayout
+
+                        android:id="@+id/vehicle_linear"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="20dp"
+                        android:layout_height="wrap_content"
+                        android:paddingLeft="5dp"
+                        android:paddingRight="5dp"
+                        android:orientation="horizontal">
+
+                        <com.nic.mparivahan.MyTextView
+                            android:padding="4dp"
+                            android:textSize="14dp"
+                            android:gravity="center"
+                            android:layout_width="0dp"
+                            android:id="@+id/view_profile"
+                            android:layout_height="45dp"
+                            android:layout_weight="1"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/nexgenttf"
+                            android:background="@drawable/blue_button_style"
+                            android:text="View Profile"
+                            android:textColor="@color/white" />
+
+                        <com.nic.mparivahan.MyTextView
+                            android:padding="4dp"
+
+                            android:textSize="14dp"
+                            android:gravity="center"
+                            android:layout_width="0dp"
+                            android:id="@+id/edit_profile"
+                            android:fontFamily="@font/nexgenttf"
+                            android:text="Edit Profile"
+                            android:layout_height="45dp"
+                            android:layout_weight="1"
+                            android:textAllCaps="false"
+                            android:background="@drawable/edit_button_brown"
+                            android:textColor="@color/black" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/user_info_linear"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/mobile_no"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:text="Mobile No"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:textSize="14dp"
+                            android:textColor="@color/black"
+                            android:id="@+id/mobile_no_tv"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/sign_in_back"
+                            android:padding="12dp"
+                            />
+
+
+                        <com.nic.mparivahan.MyTextView
+                        android:id="@+id/title_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/your_name"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:inputType="textCapCharacters"
+                        android:digits=" qwertyuioplkjhgfdsazxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM."
+                        android:maxLength="30"
+                        android:textSize="14dp"
+                        android:textColor="@color/black"
+                        android:id="@+id/em_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/sign_in_back"
+                        android:padding="12dp"
+                         />
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/titleEmail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/email_id"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+
+                    <EditText
+                        android:id="@+id/emailIdEt"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/sign_in_back"
+                        android:digits="QWERTYUIOPLKJHGFDSAZXCVBNMqwertyuioplkjhgfdsazxcvbnm1234567890@._"
+                        android:inputType="textEmailAddress"
+                        android:maxLength="35"
+                        android:padding="12dp"
+                        android:textSize="14dp" />
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+                        android:layout_marginBottom="2dp"
+                        android:id="@+id/title_dob"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/dob"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+
+                        <LinearLayout
+                            android:visibility="gone"
+
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:background="@drawable/sign_in_back"
+                            android:focusableInTouchMode="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="0.9"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal"
+                                android:paddingLeft="10dp"
+                                android:weightSum="1">
+
+                                <TextView
+                                    android:id="@+id/applicant_date"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="45dp"
+                                    android:backgroundTint="@color/white"
+                                    android:focusable="false"
+                                    android:focusableInTouchMode="false"
+                                    android:gravity="center"
+                                    android:hint="@string/dd"
+                                    android:inputType="number"
+                                    android:maxLength="2"
+                                    android:textColor="@color/black"
+                                    android:textSize="14dp" />
+
+                                <TextView
+                                    android:layout_width="3dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.02"
+                                    android:paddingLeft="1dp"
+                                    android:text="-"
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/applicant_month"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="45dp"
+                                    android:backgroundTint="@color/white"
+                                    android:focusable="false"
+                                    android:focusableInTouchMode="false"
+                                    android:gravity="center"
+                                    android:hint="@string/mm"
+                                    android:inputType="number"
+                                    android:maxLength="2"
+                                    android:textColor="@color/black"
+                                    android:textSize="14dp" />
+
+                                <TextView
+                                    android:layout_width="3dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="0.02"
+                                    android:text="-"
+                                    android:textSize="16sp" />
+
+                                <TextView
+                                    android:id="@+id/applicant_year"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="45dp"
+                                    android:backgroundTint="@color/white"
+                                    android:focusable="false"
+                                    android:focusableInTouchMode="false"
+                                    android:gravity="center"
+                                    android:hint="@string/yyyy"
+                                    android:inputType="number"
+                                    android:maxLength="4"
+                                    android:textColor="@color/black"
+                                    android:textSize="14dp" />
+
+                            </LinearLayout>
+
+                            <EditText
+                                android:id="@+id/applicant_dob"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="0.9"
+                                android:backgroundTint="@color/white"
+                                android:gravity="center_vertical"
+
+                                android:inputType="none"
+                                android:padding="12dp"
+                                android:textSize="14sp"
+                                android:visibility="gone" />
+
+
+                            <ImageView
+                                android:id="@+id/dob_cal"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_gravity="center"
+                                android:layout_weight="0.1"
+                                android:padding="3dp"
+                                android:src="@drawable/c21" />
+
+                        </LinearLayout>
+
+                        <TextView
+                        android:id="@+id/em_dob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="@string/dob"
+                        android:padding="12dp"
+                        android:visibility="gone" />
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+
+                        android:id="@+id/title_gender"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/gender"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+
+                    <LinearLayout
+                        android:visibility="gone"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/em_male"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:checked="true"
+                            android:text="@string/male"
+                            android:textStyle="bold" />
+
+                        <RadioButton
+                            android:id="@+id/em_female"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/female"
+                            android:textStyle="bold" />
+
+                        <RadioButton
+                            android:id="@+id/em_other"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/other"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/stateTxt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:paddingBottom="2dp"
+                        android:text="State"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="0dp">
+
+                        <Spinner
+                            android:id="@+id/select_spinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="0dp"
+                            android:background="@drawable/sign_in_back" />
+
+                        <LinearLayout
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center|right"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/showmpin_state"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_marginRight="0dp"
+                                android:src="@drawable/spinnernew" />
+
+                        </LinearLayout>
+                    </FrameLayout>
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+
+                        android:id="@+id/title_bloodgp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginBottom="2dp"
+                        android:text="@string/blood_group"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <FrameLayout
+                        android:visibility="gone"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="0dp">
+
+                        <Spinner
+                            android:layout_gravity="center_vertical"
+                            android:id="@+id/em_spn"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="0dp"
+                            android:background="@drawable/sign_in_back" />
+
+                        <LinearLayout
+                            android:layout_width="70dp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center|right"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/showmpin"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_marginRight="0dp"
+                                android:src="@drawable/spinnernew" />
+
+                        </LinearLayout>
+                    </FrameLayout>
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+
+                        android:id="@+id/title_height"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/height"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+
+                    <EditText
+                        android:visibility="gone"
+
+                        android:textSize="14dp"
+                        android:id="@+id/em_height"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/sign_in_back"
+                        android:inputType="number"
+                        android:maxLength="3"
+                        android:padding="10dp" />
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+                        android:id="@+id/title_weight"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/weight"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+
+                    <EditText
+                        android:visibility="gone"
+
+                        android:textSize="14dp"
+                        android:id="@+id/em_weight"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/sign_in_back"
+                        android:inputType="number"
+                        android:maxLength="3"
+                        android:padding="10dp" />
+
+                    <LinearLayout
+                        android:visibility="gone"
+                        android:id="@+id/em_next"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginTop="35dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@drawable/sign_in_new"
+                        android:gravity="center">
+
+                        <TextView
+                            android:id="@+id/profile_txt"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="sans-serif-light"
+                            android:gravity="center"
+                            android:textColor="@color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+                                    </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>
+

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="75dp"
+    android:background="@color/light_gray"
+    android:gravity="center_vertical"
+    android:id="@+id/holder"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="65dp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/mvvm_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/mvvm_back" />
+
+        <LinearLayout
+            android:id="@+id/mainLayout"
+            android:weightSum="5"
+            android:paddingLeft="10dp"
+            android:gravity="center_vertical"
+            android:layout_marginLeft="40dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="80dp">
+
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:layout_weight="3.8"
+                android:weightSum="5"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="0dp">
+
+                <TextView
+                    android:id="@+id/vahan_service_lable"
+                    style="@style/TextAppearance.AppCompat.Body2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/mvvm_back"
+                    android:layout_weight="2.5"
+                    android:fontFamily="@font/poppins_regular"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:textStyle="bold"
+                    android:paddingRight="5dp"
+                    android:layout_weight="1.5"
+                    android:visibility="gone"
+                    android:layout_centerVertical="true"
+                    android:gravity="right"
+                    android:layout_toRightOf="@+id/mvvm_back"
+                    android:id="@+id/multi_service_label"
+                    android:fontFamily="@font/nexgenttf"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:maxLines="1"
+                    android:textColor="@color/never_mix"
+                    android:textSize="@dimen/_12ssp"/>
+
+
+            </LinearLayout>
+
+            <TextView
+                android:visibility="gone"
+                android:layout_weight="1.2"
+                android:text="@string/app_version"
+                style="@style/TextAppearance.AppCompat.Body2"
+                android:textStyle="bold"
+                android:layout_centerVertical="true"
+                android:gravity="center|top"
+                android:fontFamily="@font/poppins_regular"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:maxLines="2"
+                android:textColor="@color/black"
+                android:textSize="10dp"/>
+
+        </LinearLayout>
+        <RelativeLayout
+            android:visibility="gone"
+            android:id="@+id/nexGenHolder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@+id/notificationIv"
+            android:layout_toLeftOf="@+id/notificationIv"
+            android:layout_toEndOf="@+id/mvvm_back"
+            android:layout_marginStart="25dp"
+            android:layout_marginLeft="25dp"
+            android:layout_toRightOf="@+id/mvvm_back">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/launcherIv"
+                android:layout_width="160dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:src="@drawable/nextgenv1"/>
+
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/notificationIv"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginHorizontal="10dp"
+            android:padding="5dp"
+            android:src="@drawable/mvvm_alarm"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:baselineAligned="false"
+    android:orientation="vertical">
+
+    <include layout="@layout/vahan_echallan_header"
+        android:id="@+id/top_back"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/mvvm_linear"
+        android:fillViewport="true"
+        android:fitsSystemWindows="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/titleTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:gravity="start"
+                android:maxLines="1"
+                android:visibility="gone"
+                android:text="CheckPost Receipt Status"
+                android:textColor="@color/firefly"
+                android:textSize="18sp" />
+
+
+            <LinearLayout
+                android:id="@+id/noticeServiceLl"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/corner_circle_14_selected">
+
+                <RadioButton
+                    android:id="@+id/noticeNoRb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:checked="true"
+                    android:fontFamily="@font/lato"
+                    android:paddingHorizontal="20dp"
+                    android:text="Receipt Number"
+                    android:textColor="@color/firefly"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/vehicleNoLl"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/corner_circle_bg_14">
+
+                <RadioButton
+                    android:id="@+id/vehicleNoRb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:checked="false"
+                    android:fontFamily="@font/lato"
+                    android:paddingHorizontal="20dp"
+                    android:text="@string/echallan_vehicle_number"
+                    android:textColor="@color/firefly"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+
+
+
+            <EditText
+
+                android:id="@+id/inputEt"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/circle_bg_corner_14_catskill_white"
+                android:cursorVisible="true"
+                android:fontFamily="@font/lato"
+                android:hint="Enter Receipt Number"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="textCapCharacters"
+                android:maxLength="15"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:paddingStart="10dp"
+                android:textColorHint="#AAB7BF"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/vehicleDetailsLl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="false"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/taxhead"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:gravity="start"
+                    android:maxLines="1"
+                    android:text="For State"
+                    android:textColor="@color/firefly"
+                    android:textSize="@dimen/_13sdp" />
+
+
+                <FrameLayout
+                    android:layout_below="@+id/state"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_gravity="center">
+
+                    <Spinner
+                        android:spinnerMode="dialog"
+                        android:padding="8dp"
+                        android:id="@+id/state_spinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/sign_in_back"
+                        android:paddingVertical="@dimen/_7sdp" />
+
+                    <LinearLayout
+                        android:padding="8dp"
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:id="@+id/tax_mode_icon"
+                            android:layout_width="35dp"
+                            android:layout_height="35dp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/ic_arrow_down" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+
+                <EditText
+                    android:id="@+id/enter_vehicle_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/circle_bg_corner_14_catskill_white"
+                    android:cursorVisible="true"
+                    android:fontFamily="@font/lato"
+                    android:hint="Enter Vehicle Number"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapCharacters"
+                    android:maxLength="15"
+                    android:maxLines="1"
+                    android:paddingStart="10dp"
+                    android:textAllCaps="true"
+                    android:textColorHint="#AAB7BF"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/getDetailsTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="30dp"
+                android:background="@drawable/corner_rectangle_bg_17"
+                android:elevation="3dp"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingVertical="16dp"
+                android:text="@string/get_details"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:fontFamily="@font/nexgenttf"
+                 />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

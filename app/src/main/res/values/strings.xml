@@ -1,0 +1,2904 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">NextGen mParivahan</string>
+    <string name="app_version">App Version 2.0.141 </string>
+    <string name="app_version1">App Version 2.0.141</string>
+    <string name="app_version2">2.0.141</string>
+    <string name="download">Download</string>
+
+    <string name="rc">RC</string>
+    <string name="app_short_desc">A latest initiative which delivers improved \n Transport service access</string>
+    <string name="app_desc">Ministry of Road Transport and Highways</string>
+    <string name="app_desc_1"><b>Designed and developed by</b>\nNational Informatics Centre</string>
+    <string name="LOG_OUT">logout</string>
+    <string name="MAP_API_KEY">AIzaSyBonLMw3hvvuvMg9wwtRBWk8ITFIwjpyJ4</string>
+    <string name="MAP_AP_KEY">AIzaSyCLwy-t9mH7z3y5iP0c7Fcip1V5idQreRg</string>
+    <string name="API_REGISTER">register</string>
+    <string name="API_LOGIN_SUCCESS_PATH">login-success</string>
+    <string name="API_SHARE_PATH">share-rc</string>
+    <string name="API_TOW_INFO">tow-info</string>
+    <string name="API_check_registered_number">check-registered-number</string>
+    <string name="API_ADD_DOC_PATH">add-doc</string>
+    <string name="API_UPDATE_RELATIVE">update-relatives-info</string>
+    <string name="API_UPDATE_EMERGENCY">update-emergency-info</string>
+    <string name="API_UPDATE_PERSONAL_INFO">edit-personal-info</string>
+    <string name="API_EDIT_DELETE_RELATIVE">edit-relatives-info</string>
+    <string name="API_UPDATE_AADAHAR_DETAILS">update-user-detail</string>
+    <string name="API_GENERAL_NOTIFICATION">get-notification</string>
+    <string name="API_SIGN_UP">sign-up</string>
+    <string name="API_MOCK_TEST">https://sarathi.parivahan.gov.in/sarathiWS/rsServices/ServicesOnStall/getQuestionsByLanguageAndStateAsStr</string>
+    <string name="API_UPLOAD_IMAGE">upload-image</string>
+    <string name="API_ADDRESS">https://maps.googleapis.com/maps/api/geocode/json?key=</string>
+    <string name="API_DELETE_SHARED_RECEIVED_DOC_PATH">delete-shared-rc</string>
+    <string name="rc_service_new">2xszd5CfzZsdKPCZVfd/oQ==</string>
+    <string name="dl_service_new">JwYM1a8HmejzX5oQJHipbA==</string>
+    <string name="pay_tax_error">Please enter a valid RC number</string>
+    <string name="search_challan">Search Challan</string>
+    <string name="enter_rc_no_for_pay_tax">Search vehicle number to get tax details</string>
+    <string name="enter_rc_no_for_noc">Enter vehicle number to get NOC details</string>
+    <string name="fitness_fee">Fitness Fee</string>
+    <string name="enter_rc_no_for_fitness">Search vehicle number to get fitness details</string>
+    <string name="duplicate_fitness_certificate">Duplicate Fitness Fee</string>
+    <string name="enter_rc_no_for_duplcate_rc">Search vehicle number to get duplicate rc tax</string>
+    <string name="enter_rc_no_for_transfer">Search vehicle number to transfer</string>
+    <string name="enter_rc_no_for_pending_transaction">Enter Vehicle No.</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="enter_any_rc_no">Enter RC number to get details</string>
+    <string name="enter_any_dl_no">Enter DL number to get details</string>
+    <string name="learners_driving_license">Learner Driving Licence</string>
+    <string name="permanent_driving_license">Permanent Driver Licence</string>
+    <string name="renewal_of_driving_license">Renewable Of Driving Licence</string>
+    <string name="duplicate_driving_license">Duplicate Driving Licence</string>
+    <string name="addition_of_class">Addition Of Class</string>
+    <string name="international_driving_permit">International Driving Permit</string>
+    <string name="license_related_fees">Licence Related Fees And Charges</string>
+    <string name="temporary_registration">Temporary Registration</string>
+    <string name="permanent_registration">Permanent Registration</string>
+    <string name="no_objection_certificate">No Objection Certificate</string>
+    <string name="hp_endorsment">HP Endorsement</string>
+    <string name="hp_termination">HP Termination</string>
+    <string name="address_change">Address Change</string>
+    <string name="reassignment">Reassignment</string>
+    <string name="trade_certificate">Trade Certificate</string>
+    <string name="issue_trade_certificate">Issue Of Duplicate Trade Certificate</string>
+    <string name="ownership_transfer">Ownership Transfer</string>
+    <string name="diplomatic_vehicles">Diplomatic Vehicles</string>
+    <string name="registration_display">Registration Display</string>
+    <string name="rc_renewal">Renewal Of Registration</string>
+    <string name="duplicate_rc">Duplicate RC</string>
+    <string name="nil">--</string>
+    <string name="maker_model">Maker Model</string>
+    <string name="registering_auth_l">Licensing Authority</string>
+    <string name="registering_auth">Registering Authority</string>
+    <string name="createEmergency">Create Emergency Profile</string>
+    <string name="registering_auth_v2">Registering Authority</string>
+    <string name="vehicle_class">Vehicle Class</string>
+    <string name="rc_status_txt">RC Status</string>
+    <string name="fuel_type">Fuel Type</string>
+    <string name="registration_dt">Registration Date</string>
+    <string name="vehicle_age">Vehicle Age</string>
+    <string name="vehicle_impound">Vehicle Impound </string>
+    <string name="vehicle_tap_text">Tap to check the impound/seizure document status </string>
+    <string name="morth_notification_tap_text">Tap to view the Ministry notification regarding acceptance of Registration Certificate (RC), Driving Licence (DL), Vehicle Insurance or other information presented through m-Parivahan </string>
+    <string name="driving_licence_tap_text">Tap to check the impound/seizure document status </string>
+    <string name="driving_licence_impound">Driving Licence Impound </string>
+    <string name="document_impound">Seizure Document Details </string>
+    <string name="insurance_valid_upto">Insurance Valid UpTo</string>
+    <string name="fitness_valid_upto">Fitness Valid UpTo</string>
+    <string name="tax_valid_upto">Tax Valid UpTo</string>
+    <string name="tax_valid_upto_text_string">Tax Valid UpTo</string>
+    <string name="permit_valid_upto">Permit Valid UpTo</string>
+    <string name="reg_no_empty">Please enter registration number.</string>
+    <string name="valid_rc_no">Please enter valid RC number.</string>
+    <string name="reg_no_validite">Registration number must be at least 10 digits.</string>
+    <string name="call_ambulance">CALL AMBULANCE</string>
+    <string name="tap_to_call">Tap Here To Dial 102</string>
+    <string name="alert_closed_ones">ALERT CLOSE ONES</string>
+    <string name="tap_to_notify">Tap To Notify Contacts</string>
+    <string name="for_quick_access">For quick access during an emergency, add emergency \n contacts and medical services</string>
+    <string name="create_now">Create Now</string>
+    <string name="your_name">Name</string>
+    <string name="dob">Date of Birth</string>
+    <string name="gender">Gender</string>
+    <string name="height">Height in cms (Optional)</string>
+    <string name="weight">Weight in kgs (Optional)</string>
+    <string name="medical_history">Medical history (If any)</string>
+    <string name="name_of_contact">Name Of Contact</string>
+    <string name="phone_number_of_cntct">Phone Number Of Contact</string>
+    <string name="notifications">Notifications</string>
+    <string name="stop_slow_down">STOP OR SLOW DOWN</string>
+    <string name="buckle_up">BUCKLE UP</string>
+    <string name="stop_slow_down_content">Allow pedestrians to cross first at uncontrolled zebra crossings . They have the right of way. (Rule 11)</string>
+    <string name="buckle_up_content">So that your family and you are safe in the car. {Section 138 (3) } Seat Belts reduce chances of death of a car occupant in accident by 60℅.</string>
+    <string name="obey_traffic_rules">OBEY TRAFFIC RULES AND SIGNS</string>
+    <string name="obey_traffic_rules_content">To prevent road accident. (Sections 119)</string>
+    <string name="obey_speed_limits">OBEY SPEED LIMITS</string>
+    <string name="obey_speed_limits_content">For your own safety and that of others. (Section 112) In residential areas and market places, that ideal speed is 20 kmph and the limit is 30 kmph.</string>
+    <string name="keep_vehicle_fit">KEEP VEHICLE FIT</string>
+    <string name="keep_vehicle_fit_content">To prevent break down and accidents on road. (Section 190)</string>
+    <string name="never_use_mobile">NEVER USE MOBILE WHILE DRIVING</string>
+    <string name="never_use_mobile_content">To avoid distractions that lead to accident. (Section 184).</string>
+    <string name="wear_helmet">WEAR HELMET</string>
+    <string name="wear_helmet_content">To protect your head while riding a two wheeler. (Section 129) A good quality helmet redues the chances to severe head injury by over 70℅.</string>
+    <string name="never_drive_danger">NEVER DRIVE DANGEROUSLY</string>
+    <string name="never_drive_danger_content">To ensure your own safety and that of other road users.(Section 184)</string>
+    <string name="be_courteous">BE COURTEOUS</string>
+    <string name="be_courteous_content">Share the road with all and be considerable. Never rage on the road.</string>
+    <string name="never_mix_drink_and_drive">NEVER MIX DRINKING AND DRIVING</string>
+    <string name="never_mix_drink_and_drive_content">Be Responsible....Don\'t drink and Drive. ( Section 185)</string>
+    <string name="no_notification_found">No notifications found</string>
+    <string name="skip">Skip</string>
+    <string name="confirm_exit">Please click back again to exit</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="insurance_type">"<font color='#FF3F3F'>"*"</font>" Insurance Type</string>
+    <string name="insurance_from">"<font color='#FF3F3F'>"*"</font>" Insurance From</string>
+    <string name="insurance_upto">"<font color='#FF3F3F'>"*"</font>" Insurance UpTo</string>
+    <string name="insurance_value">"<font color='#FF3F3F'>"*"</font>" Insurance Declared Value</string>
+    <string name="insurance_company1">"<font color='#FF3F3F'>"*"</font>" Insurance Company</string>
+    <string name="insurance_policy_number"><font color='#FF3F3F'>"*"</font>" Insurance Policy No.</string>
+    <string name="fee_list">List Of Fee</string>
+    <string name="fitness_inspection_certificate">Fitness Inspection And Certificate</string>
+    <string name="fee_amount">Fee Amount</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="parking_fee">Parking Fee</string>
+    <string name="total_amount_paid">Total Amount To Be Paid</string>
+    <string name="make_payment">Make Payment</string>
+    <string name="enter_fir_number">Please enter FIR number.</string>
+    <string name="select_fir_date">Please select FIR date.</string>
+    <string name="enter_police_station">Please enter police station name.</string>
+    <string name="select_reason">Please select a reason.</string>
+    <string name="duplicate_cerificate_fee">Duplicate Certificate Fee</string>
+    <string name="smart_card_fee">Smart Card Fee</string>
+    <string name="duplicate_certificate_detail">Duplicate Certificate Details</string>
+    <string name="reason">Reason <font color='#FF3F3F'>*</font></string>
+    <string name="fir_number">FIR No./Police Report No.</string>
+    <string name="fir_date">FIR Date</string>
+    <string name="police_station">Police Station</string>
+    <string name="duplicate_fitness_details">Duplicate Fitness Details</string>
+    <string name="fitness_receipt_details">Fitness Receipt details</string>
+    <string name="plz_select_insurance_type">Please select insurance type .</string>
+    <string name="plz_select_insurance_company">Please select insurance company.</string>
+    <string name="plz_enter_policy_number">Please enter policy number .</string>
+    <string name="plz_enter_insurance_value">Please enter insurance declared value</string>
+    <string name="plz_select_insurance_from">Please select insurance from date .</string>
+    <string name="plz_select_insurance_upto">Please select insurance upto date .</string>
+    <string name="underline_text">Sign in with your mobile number.</string>
+    <string name="underline_text1">Sign up with your mobile number.</string>
+    <string name="didnt_receive_code">Didn\'t receive the code ?</string>
+    <string name="resend_sms">Resend SMS</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_in"><u>&#160;Sign In</u></string>
+    <string name="valid_dl_no">Please enter valid DL number.</string>
+    <string name="dl_no_empty">Please enter DL number</string>
+    <string name="dl_no_validite">DL number must be at least 16 digits.</string>
+
+    <string name="valid_till">Valid Till</string>
+    <string name="transport_validity">Licence Validity (Transport)</string>
+    <string name="transport_validity_">Licence Validity\n(Transport)</string>
+    <string name="rto">RTO Name<font color='#FF3F3F'>*</font></string>
+    <string name="enter_mobile_no">Please enter valid mobile number</string>
+    <string name="number_verification">Please wait while we verify your number...</string>
+    <string name="otp_failed">Unable to get OTP.</string>
+    <string name="con_fail">No internet connection.</string>
+    <string name="error">Oops something went wrong.</string>
+    <string name="loading_msg">Please wait ...</string>
+    <string name="login_failed">Failed to login.</string>
+    <string name="aadhaar_statement">I hereby state that , I have no objection in authenticating myself with mobile number based authentication system and consent to providing my mobile number and One Time Pin (OTP) data for the purposes of registering with mParivahan mobile app. \n \nI understand that the mobile number  and the OTP I provide for authentication shall be used only for authenticating my identity.\n</string>
+    <string name="otp_init">Please wait for OTP...</string>
+    <string name="verification_failed">Verification failed.</string>
+
+    <string name="i_agree">I have read and agree with the above terms and conditions.</string>
+    <string name="submit">Submit</string>
+    <string name="search">Search</string>
+    <string name="show">Show</string>
+
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="action_settings">Settings</string>
+    <string name="grant_overlay_permission">Please grant overlay permission.</string>
+    <string name="traffic_status">Traffic Status</string>
+    <string name="up_traffic">UP Traffic</string>
+    <string name="delhi_traffic">Delhi Traffic</string>
+    <string name="report_offence">Report Offence</string>
+    <string name="reported_offence">Reported Offence</string>
+    <string name="Ok">OK</string>
+    <string name="sign_up_otp_validation_txt">User is already registered.Please Login</string>
+    <string name="ok_txt">OK</string>
+    <string name="location_msg">Location service access is denied. Please allow app to access your account in Settings App.</string>
+    <string name="switch_msg">Are you sure want to switch to mParivahan main ?</string>
+    <string name="in_progress">In Progress</string>
+    <string name="done">Paid</string>
+    <string name="report_no">Report No. :</string>
+    <string name="rc_no1">RC No. :</string>
+    <string name="identity">Identity :</string>
+    <string name="address">Address </string>
+    <string name="Remarks">Remarks :</string>
+    <string name="no_complaint_found">No offence found !</string>
+    <string name="complaint_list">Complaint History</string>
+    <string name="addr_fail">Problem in getting address</string>
+    <string name="save">Save</string>
+    <string name="reported_offence_list">Reported Offence List</string>
+    <string name="_1656565233221">#1656565233221</string>
+    <string name="report_details">Report Details :</string>
+    <string name="report_date">Report Date :</string>
+    <string name="status1">Status :</string>
+    <string name="closed_date">Closed Date :</string>
+    <string name="closed_date_text">17/06/2016</string>
+    <string name="type">Type :</string>
+    <string name="administration">Administration :</string>
+    <string name="evaluation">Evaluation</string>
+    <string name="excellent">Excellent</string>
+    <string name="good">Good</string>
+    <string name="bad">Bad</string>
+    <string name="complaint_on_execution">Complaint On Execution</string>
+    <string name="country_code">+91</string>
+    <string name="phone_number">Phone Number :</string>
+    <string name="_continue">Continue</string>
+    <string name="_continue_sign_in">Continue</string>
+
+    <string name="comment">Comment :</string>
+    <string name="comment1">Comment</string>
+    <string name="please_wait">Please Wait ...</string>
+    <string name="details_uploaded_successfully">Offence reported successfully.</string>
+    <string name="pta">Please try again</string>
+    <string name="loading_address">Loading address..</string>
+    <string name="edit_offence_location">Edit Location</string>
+    <string name="offline_text">You are offline.</string>
+    <string name="enter_rc_no">Enter Vehicle Number</string>
+    <string name="offline_save">Survey saved successfully.</string>
+    <string name="atlest_one_media_warning">Please upload at least one media file</string>
+    <string name="plz_select_an_issue">Please provide a valid address</string>
+    <string name="specify_witness_warn">Please explain the accident</string>
+    <string name="plz_select_bank">Please provide valid mobile number</string>
+    <string name="plz_provide_merchant_name">Please provide your name</string>
+    <string name="plz_provide_rc_number">Please provide a valid RC number</string>
+    <string name="plz_summarize_in">Please summarize in 250 characters or less</string>
+    <string name="drag_map">Drag the map to adjust the location</string>
+    <string name="or">(OR)</string>
+    <string name="select_offence">Please select an offence</string>
+    <string name="location_err">Can\\\'t get the location , Please try again.</string>
+    <string name="audio_warn"><![CDATA[>Do you want to discard this audio ?]]></string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="about">About Us</string>
+    <string name="privacy">Privacy Policy</string>
+    <string name="faqs">FAQS</string>
+    <string name="use_location">Use Location</string>
+    <string name="data_loss_warn">All data will be lost, Do you want to continue ?</string>
+    <string name="search_public_rc_dl">Search public RC / DL details</string>
+    <string name="search_public_rc_dl_desc">Enter Any RC number and get basic information</string>
+    <string name="virtual_rc_dl_desc">Generate your virtual RC / DL using E-KYC verification</string>
+    <string name="share_rc">Shared RC</string>
+    <string name="share_rc_desc">Sticker for the vehicle which could be shared with other mParivahan users</string>
+    <string name="qr_sticker_desc">QR gets generated for his RC/DL which can be used as a sticker</string>
+    <string name="generate_qr_sticker">Generate QR stickers</string>
+    <string name="notifications_desc">Get notifications for all the challans and your car is towed</string>
+    <string name="virtual_rc_dl">Virtual RC / DL</string>
+    <string name="enter_valid_otp">Please enter valid OTP.</string>
+    <string name="my_profile">My Profile</string>
+    <string name="personal_info">Personal Information</string>
+    <string name="name">Name</string>
+    <string name="relation">Son / Daughter / Wife of</string>
+    <string name="ownerShipType">Ownership</string>
+
+    <string name="email_id">Email ID</string>
+    <string name="mobile_no">Mobile No. <font color='#FF3F3F'>*</font></string>
+    <string name="aadhaar_no_1">Aadhaar No.</string>
+    <string name="pin_code">Pincode</string>
+    <string name="state">State <font color='#FF3F3F'>*</font></string>
+    <string name="state_coa">State<font color='#F50A16'> *</font></string>
+    <string name="post_office">Post Office</string>
+    <string name="residence_info">Residence Information</string>
+    <string name="server_fail">Something went wrong</string>
+    <string name="session_expired">Session Expired, Please Login Again.</string>
+    <string name="failed_to_update">Failed to update.</string>
+    <string name="invalid_pin">Please enter valid PIN number.</string>
+    <string name="pin_cant_be_blank">PIN can\\\'t be blank.</string>
+    <string name="please_select_state">Please select a state.</string>
+    <string name="invalid_mobile_no">Please provide valid mobile number.</string>
+    <string name="valid_name">Please provide a valid name.</string>
+    <string name="relative_name_cant_be_blank">Relative name can\\\'t be blank</string>
+    <string name="relative_relation_cant_be_blank">Relation name can\\\'t be blank</string>
+    <string name="relative_mobile_cant_be_blank">Relative mobile no. can\\\'t be blank</string>
+    <string name="enter_relative_mob">Enter valid relative mobile no.</string>
+    <string name="enter_relative_relation">Enter valid relative relation.</string>
+    <string name="enter_relative_name">Enter valid relative name.</string>
+    <string name="otp_check">Please wait OTP is being process...</string>
+    <string name="update_failed">Failed to update.</string>
+    <string name="login">Login</string>
+    <string name="aadhaar_no">Aadhaar Number</string>
+    <string name="sign_up_failed">Failed to sign up.</string>
+    <string name="camera_permission">Camera permission is required to click a picture</string>
+    <string name="profile_upload_failed">Failed to update profile image.</string>
+    <string name="process_failed">Process failed.</string>
+    <string name="active">Active</string>
+    <string name="relation_is">Relation <font color='#FF3F3F'>*</font></string>
+    <string name="phone_number1">Phone Number</string>
+    <string name="update">Update</string>
+    <string name="invalid_otp">Please provide a valid OTP.</string>
+    <string name="invalid_otp1">Please enter a valid OTP.</string>
+    <string name="otp_activity">OTP Verification</string>
+    <string name="mob_no">Mobile Number</string>
+    <string name="reg_mob_no">Registered Mobile No.</string>
+    <string name="login1"><![CDATA[&#160;Login.]]></string>
+    <string name="register">Register</string>
+    <string name="terms"><![CDATA[This Mobile App is only meant for transport information to the citizen, while all efforts have been made to make data / information in this App as authentic as possible, the Ministry of Road, Transport and Highways, or writer or publisher will not be responsible for any loss to any person / entity / organization etc caused by any shortcoming, defect or inaccuracy in the information available in this App. As such, it has been arrived at on the basis of various sources & experiences from day to day life. The Ministry of Road, Transport and Highways, reserves all the copyrights of this Mobile App. Modification or repacking of this application is illegal and thus no modified copies of the app shall be distributed without permission of the ministry concerned.  The information in this App cannot be treated as a legal document. The information contained in this App has been prepared solely for the purpose of providing general information. No claim is made or warranty given either express or implied as to the completeness or accuracy of the information it contains. This information cannot be used as evidence at any forum.]]></string>
+    <string name="terms1"><![CDATA[This Mobile App is only meant for transport information to the citizen, while all efforts have been made to make data / information in this App as authentic as possible, the Ministry of Road, Transport and Highways, or writer or publisher will not be responsible for any loss to any person / entity / organization etc caused by any shortcoming, defect or inaccuracy in the information available in this App. As such, it has been arrived at on the basis of various sources & experiences from day to day life.]]></string>
+    <string name="terms2">The Ministry of Road, Transport and Highways, reserves all the copyrights of this Mobile App. Modification or repacking of this application is illegal and thus no modified copies of the app shall be distributed without permission of the ministry concerned.</string>
+    <string name="terms3">The information in this App cannot be treated as a legal document. The information contained in this App has been prepared solely for the purpose of providing general information. No claim is made or warranty given either express or implied as to the completeness or accuracy of the information it contains. This information cannot be used as evidence at any forum.</string>
+    <string name="terms_Activity">Terms of Use</string>
+    <string name="about_content">Under Digital India, Government has launched a latest initiative which delivers improved service access to citizens through a mobile based application. This application empowers citizens to get access to the details corresponding to any valid RC and/or DL numbers anytime anywhere just by a click of a button on the mobile app. Instant access and mobility shall benefit the citizens and government departments alike in terms of ready information and transparency in the system.</string>
+    <string name="not_downloaded">Not Downloaded</string>
+    <string name="last_update">Last Updated</string>
+    <string name="owner_details">Owner Details</string>
+    <string name="owner_details_new">Owner Details </string>
+    <string name="present_address">Present Address</string>
+    <string name="permanent_address">Permanent Address</string>
+    <string name="notice_payment">Notice Payment</string>
+    <string name="chassis_no">Chassis No.</string>
+    <string name="engine_no">Engine No.</string>
+    <string name="valid_upto">Valid Till</string>
+    <string name="valid_upto_v2">Valid UpTo</string>
+    <string name="valid_upto_v3">Licence Validity (Non Transport)</string>
+    <string name="valid_upto_v3_">Licence Validity\n(Non Transport)</string>
+    <string name="transportValidity">Licence Validity (Transport)</string>
+
+    <string name="vehicle_desc">Vehicle Description</string>
+    <string name="color">Color</string>
+    <string name="seating_capacity">Seat Capacity</string>
+    <string name="standing_capacity">Standing Capacity</string>
+    <string name="qr_generate_failed">Failed to generate QR image.</string>
+    <string name="save_sticker_failed">Failed to save sticker.</string>
+    <string name="grant_permission">Please grant storage permission.</string>
+    <string name="home">Home</string>
+    <string name="save_sticker">Save Sticker</string>
+    <string name="download_required">Please download details.</string>
+    <string name="delete_confirm">Are you sure, you want to delete ?</string>
+    <string name="API_DELETE_DOC_PATH">delete-docs</string>
+    <string name="try_again">Please try again.</string>
+    <string name="details_failed">Please enter valid DOB</string>
+    <string name="enter_receiver_mobile_number">Please enter another receiver number.</string>
+    <string name="duration">Duration :</string>
+    <string name="receiver_1">Shared To</string>
+    <string name="sender_1">Received From</string>
+    <string name="not_a_mparivahan_user">You can share your RC with the mParivahan user only.</string>
+    <string name="empty_receiver_mob_no">Please enter receiver mobile number.</string>
+    <string name="invalid_receiver_mob_no">Mobile number must be 10 digits.</string>
+    <string name="error_another_receiver_no">Please enter another receiver number.</string>
+    <string name="select_duration">Please select duration.</string>
+    <string name="challan_number">Challan No</string>
+    <string name="challan_date">Challan date</string>
+    <string name="accused_1">Accused</string>
+    <string name="tow_at">Tow At</string>
+    <string name="remarks">Remarks</string>
+    <string name="tow_no">Tow No.</string>
+    <string name="tow_date">Tow date</string>
+    <string name="tow_location">Tow Location</string>
+    <string name="tow_number">Tow No.</string>
+    <string name="complaint_date">Complaint date</string>
+    <string name="please_try_again">Please try again.</string>
+    <string name="verify_rc">Verify</string>
+    <string name="verify_your_rc">Verify Your RC</string>
+    <string name="enter_the_details">Enter the details and click verify</string>
+    <string name="engine_no_hint">Engine No. ( Enter last four digits )</string>
+    <string name="chassis_no_hint">Chassis No. ( Enter last four digits )</string>
+    <string name="loading_rc_msg">Please wait...</string>
+    <string name="rc_dashboard">Go to dashboard to check your RC details.</string>
+    <string name="already_added_rc">Virtual RC is already added to dashboard</string>
+    <string name="add_fail">Unable to add details! Please try again</string>
+    <string name="invalid_last_four_digits">Enter last four digits</string>
+    <string name="invalid_chassis_engine_no">Invalid chassis or engine number!</string>
+    <string name="invalid_chassis_no">Invalid chassis!</string>
+
+
+    <string name="verify_your_dl">Verify Your DL</string>
+    <string name="enter_dob">Please Enter Date of Birth</string>
+    <string name="enter_valid_dob">Please enter valid Date of birth</string>
+
+    <string name="dl_dashboard">Go to dashboard to check your DL details.</string>
+    <string name="dl">DL</string>
+    <string name="dl_learning">DL</string>
+    <string name="driver_details">Driving Licence\nHolder Name</string>
+    <string name="driver_details_">Driving Licence Holder Name</string>
+    <string name="blood_group">Blood Group <font color='#FF3F3F'>*</font></string>
+    <string name="unknown">Unknown</string>
+
+
+    <string name="rto_code_l">Licensing Authority \n(Code)</string>
+    <string name="rto_code">Registering Authority (Code)</string>
+    <string name="rto_name">Registering Authority Name</string>
+    <string name="cant_create_qr">Failed to generate QR image!</string>
+    <string name="empty_dl_dashboard">No DL details to show.</string>
+    <string name="please_login">You need to login for this feature, Do you want to sign In ?</string>
+    <string name="login_required">Please login to use this feature.</string>
+    <string name="API_EMERGENCY_ALERT">emergency-contact-info</string>
+    <string name="update_available">Updated version Available</string>
+    <string name="API_CHECK_APPLICATION_STATUS">check-application-status</string>
+    <string name="your_phone">Your Phone</string>
+    <string name="m_parivahan">NextGen mParivahan</string>
+    <string name="step_to">A step to virtualization</string>
+    <string name="information">Information</string>
+    <string name="mparivahan_service">mParivahan Services</string>
+    <string name="rc_info">RC Information</string>
+    <string name="dl_info">DL Information</string>
+    <string name="golden_rule">10 Golden Rules</string>
+    <string name="all_functionality">  </string>
+    <string name="my_rc">My RC</string>
+    <string name="shared_rc">Shared RC</string>
+    <string name="received_rc">Received RC</string>
+    <string name="logout">Logout</string>
+    <string name="complete_sign_up">Complete Sign Up</string>
+    <string name="sign_up">&#160;Sign Up</string>
+    <string name="terms_and_condition"><![CDATA[Terms & Conditions]]></string>
+    <string name="mandatory_fields">Mandetory Fields</string>
+    <string name="time">Time</string>
+    <string name="add_to_dashboard">Add To My DashBoard</string>
+    <string name="error_dob">Please enter valid date of birth</string>
+    <string name="click_to_login"> <u>Click here to login</u>.</string>
+    <string name="error_date">Invalid day</string>
+    <string name="error_month">Invalid month</string>
+    <string name="error_year">Invalid year</string>
+    <string name="cant_fetch_address">Can\'t fetch your address ,Please retry .</string>
+    <string name="dl_not_available">Details for this DL number is not found in our database.</string>
+    <string name="get_rc_info">Get RC Information</string>
+    <string name="get_dl_info">Get DL Information</string>
+    <string name="get_dl_old_info">Search DL With DOB</string>
+    <string name="serach_challan">Search Challan</string>
+    <string name="national_permit_new">National Permit No.</string>
+    <string name="terms_of_use">Terms of Use</string>
+    <string name="rc_dash">RC Dashboard</string>
+    <string name="dl_dash">DL Dashboard</string>
+    <string name="please_enter_rc_number_to_get_details">Please enter RC number to get details.</string>
+    <string name="please_enter_dl_number_to_get_details">Please enter DL number to get details.</string>
+    <string name="remind_me_later"><u>Remind me later</u></string>
+    <string name="further_enquiry">For Further query, Please go to the zonal RTO : </string>
+    <string name="transport_dept">Transport L</string>
+    <string name="pay_your_tax">Pay Your Tax</string>
+
+
+    <string name="owner_name">Owner Name</string>
+    <string name="owner_name_for_dl">Driving Licence Holder Name</string>
+    <string name="drivinglic_oldno">Old Driving Licence Number</string>
+
+    <string name="reg_no">Reg. No.</string>
+    <string name="aitpPermit">AITP Valid Upto</string>
+    <string name="aitpPermitno">AITP Permit No</string>
+
+
+    <string name="national_permit_upto">National Permit Valid UpTo</string>
+    <string name="permit_upto">Permit Valid UpTo</string>
+    <string name="maker">Maker</string>
+    <string name="recent_tax_details">Recent Tax Details</string>
+    <string name="tax_upto">Tax UpTo.</string>
+    <string name="receipt_date">Receipt date :</string>
+    <string name="save_receipt">Save Receipt</string>
+    <string name="amount">Amount</string>
+    <string name="tax_details">Tax Details</string>
+    <string name="custom_duration">Enter the No.of Month/Year/Quarter(If Tax Upto date.)</string>
+    <string name="tax_mode">Tax Mode</string>
+    <string name="tax_from_date">Tax From</string>
+    <string name="tax_upto_date">Tax UpTo</string>
+    <string name="payment">Payment</string>
+    <string name="enter_valid_custom_duration">Please enter valid duration.</string>
+    <string name="enter_custom_duration">Please enter duration.</string>
+    <string name="ssl_err">SSL Error</string>
+    <string name="vehicle_tax_details">Vehicle Tax Receipt details</string>
+    <string name="tax_receipt">Tax Receipt</string>
+    <string name="ypur_transaction_will_be_in_pending">Your transaction will be in pending state now.</string>
+    <string name="payment_gateway">Payment Gateway</string>
+    <string name="confirm_payment_decline">If you click back button, Your payment will be cancelled and it will take 2-4 business days to Re-pay your tax</string>
+    <string name="plz_select_taxmodevalue">Please select tax mode.</string>
+    <string name="owner_details1">Owner Information</string>
+    <string name="vehicle_type">Vehicle Type</string>
+    <string name="note">Note: This is computer generated document.\nNo signature required.</string>
+    <string name="enter_rc_number">Search vehicle number to get tax details</string>
+    <string name="fitness_validity">Fitness Validity</string>
+
+    <string name="new_permanent_address_details">New Permanent Address Details</string>
+    <string name="house_no_street_name"><![CDATA[House No. & Street Name]]></string>
+    <string name="village_town_city">Village/Town/City</string>
+    <string name="landmark_police_station">Landmark/Police Station</string>
+    <string name="district">District</string>
+    <string name="district_coa">District<font color='#F50A16'> *</font></string>
+    <string name="same_as_current_addr">Same as Current Address</string>
+
+    <string name="client_id">2y10ADA4N1dpJ6Z9tnmgmB4eLFiwDAgY0NNJMzuUGrhyigv25MXNVu</string>
+    <string name="pending_1">Pending</string>
+    <string name="recent_challan_details">Recent Challan Details</string>
+    <string name="clear_all">Clear All</string>
+    <string name="financier">Financier</string>
+    <string name="insurance_company">Insurance Company</string>
+    <string name="insurance_policy_number1">Insurance Policy No</string>
+    <string name="challan_no">Challan No.</string>
+    <string name="challan_date1">Challan Date</string>
+    <string name="challan_fine">Challan Fine</string>
+    <string name="challan_status">Challan Status</string>
+    <string name="officer_name">Officer Name</string>
+    <string name="rto_arto">RTO</string>
+    <string name="offence_details">Offence Details</string>
+    <string name="please_enter_valid_otp">Please Enter Valid OTP</string>
+    <string name="please_enter_valid_otp_limit">Verify Otp Limit Exceed For Today!</string>
+    <array name="blood_group">
+
+        <item>Don\'t know</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>O+</item>
+        <item>O-</item>
+
+    </array>
+    <string-array name="state_items">
+        <item>Select State</item>
+    </string-array>
+    <string-array name="district_items">
+        <item>Select District</item>
+    </string-array>
+    <string-array name="reason">
+        <item>Select Reason</item>
+        <item>LOST</item>
+        <item>THEFT</item>
+        <item>TORN</item>
+        <item>OTHER</item>
+
+    </string-array>
+    <string name="bulleted_list">
+        <li>UI improvements</li>\n
+        <li>Performance improvements</li>\n
+        <li>Some Bug fixes</li>
+    </string>
+    <string name="touch_outside_to_skip">Please touch outside to skip</string>
+    <string name="select_rc_for_rc_information">Select RC for getting RC information.</string>
+    <string name="rc_switch">RC Search</string>
+    <string name="dl_switch">DL Search</string>
+    <string name="next">Next</string>
+    <string name="emergency">Emergency Services</string>
+    <string name="emergency_content">Allows to add relative contact number for alert in the case of emergency.</string>
+    <string name="share_application">Share Application</string>
+    <string name="share_application_desc">You may share the Application.</string>
+    <string name="services">Services</string>
+    <string name="services_desc">mParivahan services</string>
+    <string name="API_VERIFY_OTP_PATH">verify-otp</string>
+    <string-array name="spinnerItems1">
+        <item>Select Duration</item>
+        <item>1 Day</item>
+        <item>7 Days</item>
+        <item>15 Days</item>
+        <item>1 Month</item>
+        <item>2 Months</item>
+        <item>3 Months</item>
+        <item>4 Months</item>
+        <item>5 Months</item>
+        <item>6 Months</item>
+        <item>1 year</item>
+
+    </string-array>
+    <string-array name="identity">
+        <item>Show Identity</item>
+        <item>Hide Identity</item>
+
+    </string-array>
+    <string-array name="india_states">
+        <item>Select State</item>
+        <item>Andaman and Nicobar Islands</item>
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chandigarh</item>
+        <item>Chhattisgarh</item>
+        <item>Dadra and Nagar Haveli</item>
+        <item>Daman and Diu</item>
+        <item>Delhi</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jammu and Kashmir</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Lakshadweep</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>Orissa</item>
+        <item>Pondicherry</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamil Nadu</item>
+        <item>Telangana</item>
+        <item>Tripura</item>
+        <item>Uttaranchal</item>
+        <item>Uttar Pradesh</item>
+        <item>West Bengal</item>
+    </string-array>
+    <string-array name="india_states1">
+        <item>Andaman and Nicobar Islands</item>
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chandigarh</item>
+        <item>Chhattisgarh</item>
+        <item>Dadra and Nagar Haveli</item>
+        <item>Daman and Diu</item>
+        <item>Delhi</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jammu and Kashmir</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Lakshadweep</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>Orissa</item>
+        <item>Pondicherry</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamil Nadu</item>
+        <item>Telangana</item>
+        <item>Tripura</item>
+        <item>Uttaranchal</item>
+        <item>Uttar Pradesh</item>
+        <item>West Bengal</item>
+    </string-array>
+    <string-array name="tax_mode_array">
+        <item>Select Tax Mode</item>
+        <item>YEARLY</item>
+        <item>QUARTERLY</item>
+        <item>MONTHLY</item>
+    </string-array>
+    <string name="state_note">"<font color="#008ed8"><b>"Note: "</b></font>"Services available only for commercial vehicles in \n following states\n\n"<font color="#008ed8"><b>"1. Delhi"</b></font>"\n"<font color="#008ed8"><b>"2. Jharkhand"</b></font>""\n"<font color="#008ed8"><b>"3. Himachal Pradesh"</b></font>"\n"<font color="#008ed8"><b>"4. Bihar"</b></font>"\n"<font color="#008ed8"><b>"5. Gujarat"</b></font>"</string>
+    <string name="noc_vehicle_details">NOC Details</string>
+    <string name="to_state1">State To(Code)</string>
+    <string name="authority_to">Authority To</string>
+    <string name="apply">Apply</string>
+    <string name="noc_details">NOC Details</string>
+    <string name="receipt_no">Receipt No.</string>
+    <string name="receipt_amount">Receipt amount </string>
+    <string name="transaction_id">Transaction ID </string>
+    <string name="vehicle_number">Vehicle No.</string>
+    <string name="offence">Offence</string>
+    <string name="report_Status">Report Status</string>
+    <string name="accident_location">Accident Location</string>
+    <string name="model_name">Model name :</string>
+    <string name="regn_dt">Purchase date :</string>
+    <string name="noc_receipt">NOC Receipt</string>
+    <string name="fine_amount">Fine Amount</string>
+    <string name="insurance_details">Insurance Details</string>
+    <string name="fitness_details">Fitness Details</string>
+    <string name="due_date">Due Date</string>
+    <string name="change_of_address">Change of Address</string>
+    <string name="select_state">Select State</string>
+    <string name="existing_address_details">Existing Address Details</string>
+    <string name="with_effect_from">With Effect From</string>
+    <string name="with_effect_from_1">With Effect From (DD-MMM-YYYY)</string>
+    <string name="new_current_address_details">New Current Address Details</string>
+    <string name="fee_details">Fee Details</string>
+    <string name="enter_permanent_address">Please enter permanent address.</string>
+    <string name="enter_present_address">Please enter present address.</string>
+    <string name="with_effect_from_error">Please enter with effect from .</string>
+    <string name="enter_house_street">Please enter house/street .</string>
+    <string name="enter_vill">Please enter your village.</string>
+    <string name="transport_service">Transport Services</string>
+    <string name="pucc">PUCC Valid UpTo</string>
+    <string name="rs">\u20B9</string>
+    <string name="note1">
+        "<b>"Note: "</b>\n" <li>This information for the Certificate of Registration is generated by mParivahan as per data provided by the issuing authority in the National Registry of Ministry of Road Transport and Highways.</li>\n\n
+        <li>This document is valid as per the IT Act 2000 when used electronically.</li>\n
+
+    </string>
+    <string name="dl_note">
+        "<b>"Note: "</b>\n" <li>This information for the Driving Licence is generated by mParivahan as per data provided by the issuing authority in the National Registry of Ministry of Road Transport and Highways.</li>\n\n
+        <li>This document is valid as per the IT Act 2000 when used electronically.</li>\n
+    </string>
+    <string name="show_recent_challan"> View Challan </string>
+    <string name="show_tow_details">Show Tow Details</string>
+    <string name="no_challan_found">No Challan Found</string>
+    <string name="question_1">Near a pedestrian crossing, when the pedestrians are waiting to cross the road, you should</string>
+    <string name="next_question">Next Question</string>
+    <string name="previous_question">Previous Question</string>
+    <string name="end_test">End Test</string>
+    <string name="pur_date">End Test</string>
+    <string name="own_veh_details">Owner Vehicle Detail</string>
+    <string name="vehicle_category">Vehicle Detail</string>
+    <string name="manu_year">Menu Year</string>
+    <string name="weight_des">Weight Description</string>
+    <string name="sleepr_des">Sleeper  Description</string>
+    <string name="capicity_des">Capacity  Description</string>
+    <string name="Other_det">Other  Description</string>
+    <string name="title_activity_contact_us">Contact Us</string>
+    <string name="add_virtual_rc">Add Virtual RC</string>
+    <string name="add_virtual_dl">Add Virtual DL</string>
+    <string name="state_first">ABCDGHJKLMNOPRSTUW</string>
+    <string name="state_second">NPRSGHDLAJPHKLZBYK</string>
+    <string name="question"> Question </string>
+
+    <!-- below is added by Lalit kumar and Gourav Kumar on 25.09.2019 -->
+    <string-array name="mparivahan_services">
+
+
+        <item>DL Mock Test</item>
+        <item>Nearest Pollution Checking Center</item>
+        <item>Nearest RTO</item>
+        <item>Salient Features</item>
+    </string-array>
+
+
+    <string name="temporary">Temporary</string>
+
+    <string name="renewal_of">Renewal Of</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="objection">No Objection</string>
+    <string name="hp">HP</string>
+    <string name="address_l">Address</string>
+    <string name="reassignment_l">Reassignment</string>
+    <string name="reassignment_rc">Reassignment</string>
+    <string name="trade">Trade</string>
+    <string name="certificate">Certificate</string>
+
+    <string name="duplicate_trade">Duplicate Trade</string>
+    <string name="ownership">Ownership Type</string>
+    <string name="diplomatic">Diplomatic</string>
+    <string name="registration">Registration</string>
+    <string name="permanent">Permanent</string>
+
+    <string name="rc_l">RC</string>
+    <string name="endorsement">Endorsement</string>
+    <string name="termination">Termination</string>
+    <string name="change">Change</string>
+    <string name="of_vehicle">Of Vehicle</string>
+    <string name="of_vehicle_rc">Of Vehicle</string>
+    <string name="certificate_ll">Certificate</string>
+    <string name="issues">Issues</string>
+    <string name="transfer">Transfer</string>
+    <string name="vehicles">Vehicles</string>
+    <string name="display">Display</string>
+
+    <string name="learner">Learner</string>
+    <string name="addition">Addition Of</string>
+    <string name="international">International</string>
+    <string name="license">Licence</string>
+    <string name="classes">Class</string>
+    <string name="dr_permit">Driving Permit</string>
+    <string name="rel_fee">Related Fees</string>
+
+    <string name="why_mparivahan">Why mParivahan</string>
+    <string name="how_to_use">How To Use</string>
+    <string name="salient_features">Salient Features</string>
+    <string name="recent_search">Recent Search</string>
+    <string name="no_recent">Recent Search</string>
+    <string name="add_to_rc">Add to Dashboard for Virtual RC</string>
+    <string name="add_to_dl">Add to Dashboard for Virtual DL</string>
+    <string name="write_us">Write to Us : </string>
+    <string name="contact_to">For any query regarding this application, Please contact the <b>"Application Information Manager"</b></string>
+    <string name="no_recent_rc">No Recent RC Found</string>
+    <string name="shared_date">Shared Date :</string>
+    <string name="pucc_number">PUCC No.</string>
+    <string name="fitness_up">Fitness Valid Upto</string>
+    <string name="choose_language">Choose Language</string>
+
+    <string name="english">English</string>
+    <!--<string name="hindi">Hindi</string>-->
+    <string name="hindi">हिंदी</string>
+    <string name="my_pro">My Profile</string>
+    <string name="log_out">Logout</string>
+    <string name="fitness_valid">Fitness UpTo</string>
+    <string name="my_dl">My DL</string>
+    <string name="no_dl_found">No DL Found</string>
+    <string name="no_shared_rc_found">No Shared RC Found</string>
+    <string name="no_received_rc_found">No Received RC Found</string>
+    <string name="no_recent_dl_found">No Recent DL Found</string>
+    <string name="valid_upto_t">Tax Valid Upto</string>
+    <string name="valid_upto_t_v2">Valid UpTo :</string>
+    <string name="view_your_traffic_status">View Your Traffic Status</string>
+    <string name="issue">issue</string>
+
+    <string name="issue_dates">Issue Date :</string>
+    <string name="issue_dates_dl">Issue Date :</string>
+    <string name="issue_dates_dls">Issue Date </string>
+
+    <string name="status_as_on">Status as on</string>
+    <string name="view_challan">View Challan</string>
+    <string name="general_notification">General Notification</string>
+    <!--<string name="advisory">Advisory</string>-->
+    <string name="advisory">Ministry Notification</string>
+    <string name="no_rc_found">No RC Found</string>
+    <string name="verify">Verify</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="verification_code">Verification Code</string>
+    <string name="sms_verification_code_has_been_n_sent_to">SMS Verification Code Has Been  Sent To :</string>
+    <string name="otp_code">OTP CODE</string>
+    <string name="received_rc_date">Received RC Date:</string>
+    <string name="create_virtual_rc">Create Virtual RC</string>
+    <string name="create_a_virtual_dl">Create Virtual DL</string>
+    <string name="no_challan_details_found_against_the_searched_rc_number">No challan details found against the searched RC number.</string>
+    <string name="no_challan_details_found_against_the_searched_dl_number">No challan details found against the searched DL number.</string>
+    <string name="are_you_sure_nyou_want_to_logout">Are you sure,  You want to logout?</string>
+    <string name="add_to_dashboard_for_virtual_dl">Add to Dashboard for Virtual DL</string>
+    <string name="data_not_found">Data Not found</string>
+    <string name="no_dl_data_found_dob">No DL Details found aganist the searched DL number.Kindly enter your date of birth</string>
+    <!--By Abhinav-->
+    <string name="it_is_mandatory_to_update_the_app">Click now to update your mParivahan application.</string>
+    <string name="update_required">Updated Version Available</string>
+    <string name="Now">Now</string>
+    <string name="by_rc_number">By RC number</string>
+    <string name="by_dl_number">By DL number</string>
+    <string name="update_rc">Update Virtual RC</string>
+    <string name="update_dl">Update Virtual DL</string>
+    <string name="refresh_shared_recive_rc">Update RC</string>
+    <string name="no_challan_found_against_rc">No challan details found against the searched RC number</string>
+    <string name="no_challan_found_against_dl">No challan details found against the searched DL number</string>
+    <string name="if_details_not_available">*If details are not available for certificate of PUCC, Insurance etc., same may be verified from physical document.</string>
+    <string name="check_latest_update">Check for latest update</string>
+    <string name="check_latest_update1">नवीनतम अद्यतन के लिए जाँच करें</string>
+    <string name="hn">ह</string>
+    <string name="en">En</string>
+    <string name="continuee">Continue</string>
+    <string name="kindly_check_your_internet_connection">Kindly check your internet connection!</string>
+    <string name="no_offence">No offence allowed for entered class of vehicle</string>
+    <string name="virtual_rc_updated_successfully">Virtual RC successfully updated</string>
+    <string name="qr_code_successfully_saved_in_internal_storage">QR code successfully saved in Internal Storage.</string>
+    <string name="view">View</string>
+    <string name="close">Close</string>
+    <string name="virtual_dl_successfully_created">Virtual DL successfully updated</string>
+    <string name="dd">DD</string>
+    <string name="mm">MM</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="enter_date_of_birth">Enter date of birth</string>
+    <string name="yyyy">YYYY</string>
+    <string name="search_by_rc">By RC number</string>
+    <string name="search_by_dl">By DL number</string>
+    <string name="score">Score</string>
+    <string name="yes_txt">Yes</string>
+    <string name="sign_up_txt_txt">Your mobile number is not register with us. Please Sign Up!</string>
+    <string name="days_txt">Days</string>
+    <string name="no_txt">No</string>
+    <string name="alert">Alert!</string>
+    <string name="alert_dob">Please verify your DL details \nusing DOB</string>
+    <string name="rc_text">Please enter vehicle number.\nMinimum 4 &amp; maximum 10 characters with no special character</string>
+    <string name="are_you_want_to">Are you sure you want to exit the mock test ?</string>
+    <string name="moke_title">LL Mock Test(STALL)</string>
+    <string name="please_enter_the_valid">Please enter the valid mobile number</string>
+
+    <string name="another_number_reciver">RC cannot be shared with the logged in mobile number</string>
+
+    <string name="inavlid_email">Invalid email address</string>
+    <string name="rc_shared_success">RC shared successfully.</string>
+    <string name="remaning">Remaining Seconds:</string>
+    <string name="no_dl_details_found_against_the_searched_dl_number_please_enter_minimum_10_amp_maximum_18_digit_only_hyphen_forward_slash_amp_space_is_allowed">No DL details found against the searched DL number, Please enter minimum 10 &amp; maximum 18 digit. Only hyphen(-), forward slash(/) &amp; space is allowed</string>
+    <string name="no_dl_details_found_against_the_searched_dl_number_please_enter_minimum_15_amp_maximum_18_digit_only_hyphen_forward_slash_amp_space_is_allowed">No DL details found against the searched DL number, Please enter minimum 10 &amp; maximum 18 digit. Only hyphen(-), forward slash(/) &amp; space is allowed</string>
+    <string name="please_enter_verification_code_sent_n_to_your_mobile_number">Please enter verification code sent to your mobile number</string>
+    <string name="kindly_search_dl_by_dob">Kindly Search DL With DOB</string>
+
+
+    <string name="validate_message_dl">Please enter minimum 10 &amp; maximum 18 characters. Only hyphen(-), forward slash(/) &amp; space is allowed</string>
+
+
+    <string name="no_dl_details_found">No DL details found against the searched DL number.</string>
+    <string name="rc_number_format_e_g_dl01zz0000_dl1zz0000_abc1_abc0001">RC number format e.g. DL01ZZ0000 , DL1ZZ0000 , ABC1, ABC0001.</string>
+    <string name="dl_number_format_e_g_dl_1420110012345_dl14_20110012345">DL number format e.g. DL-1420110012345 , DL14 20110012345.</string>
+    <string name="dl_number_format_e_g_p03021000120691_12_4506_2013">DL number format e.g. P03021000120691, 12/4506/2013.</string>
+
+    <string name="success_message">Details updated successfully.</string>
+
+    <string name="share_now">Share Now</string>
+    <string name="payment_date">Payment Date</string>
+    <string name="new_version_of_app">New version of the app is released. Click here to update</string>
+    <string name="are_you_want_to_exit_from_application">Do you want to exit from application?</string>
+    <string name="updated_version_available">Updated Version Available</string>
+
+    <string name="updated_version_available_location">Location permission required</string>
+
+
+    <string name="click_now_to_update_your_mparivahan_application">Click now to update your mParivahan application</string>
+    <string name="later">Later</string>
+    <string name="now">Now</string>
+    <string name="please_try_after_some_time">Please try after some time!</string>
+    <string name="something_please_try_after_some_time">Something went wrong, Please try after some time!</string>
+
+    <string name="only_hindi_content_for_launguage_choose">  </string>
+    <string name="other_language_option_may_be_available_soon">Other language options will be available soon.</string>
+    <string name="emergency_profile">Emergency Services</string>
+    <string name="fill_in_your_details_below">Fill in your details below</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="add_your_emergency_contacts">Add Your Emergency Contacts</string>
+    <string name="emergency_contact_1">Emergency Contact 1</string>
+    <string name="emergency_contact_2">Emergency Contact 2</string>
+    <string name="emergency_contact_3">Emergency Contact 3</string>
+    <string name="emergency_contact_4">Emergency Contact 4</string>
+    <string name="add_more">Add more</string>
+    <string name="you_have_not_added">You have not added any emergency number till now.Please add some emergency contacts to use this feature.</string>
+    <string name="save_emergency_profile">SAVE</string>
+    <string name="next_emergency_profile">NEXT</string>
+    <string name="edit_emergency_profile">Edit Emergency Profile</string>
+
+
+    <string name="rc_number">Enter RC number to get details   </string>
+    <string name="dl_number">Please enter DL number to get details</string>
+    <string name="v_r_d">Virtual Driving Licence(s)</string>
+    <string name="welcome">Welcome to mParivahan</string>
+    <string name="not_created">You have not yet created a virtual RC or DL</string>
+    <string name="create_rc_dl">Create a virtual RC or DL</string>
+    <string name="v_r_c_not">You have not created a virtual RC</string>
+    <string name="v_r_c">Virtual Registration Certificate(s)</string>
+    <string name="create_v_rc">Create Virtual RC</string>
+    <string name="create_v_dl">Create Virtual DL</string>
+    <string name="dl_service">my-dl?dl=</string>
+    <string name="dl_mock_test">DL Mock Test</string>
+    <string name="near_rto">Nearest RTO</string>
+    <string name="near_pucc">Nearest Pollution Checking Center</string>
+    <string name="our_serv">Our Services</string>
+    <string name="rc_information">RC Information</string>
+    <string name="dl_information">DL Information</string>
+    <string name="click_here">Click here</string>
+    <string name="reg_inf">Registration Information</string>
+    <string name="lic_inf">Licence Information</string>
+    <string name="if_details">*If details are not available for certificate of PUCC, Insurance etc., same may be verified from physical document.</string>
+    <string name="back">Back</string>
+    <string name="t_details">Tow Details</string>
+    <string name="o_mob">Officer Mobile No.</string>
+    <string name="o_tel">Office Telephone No.</string>
+    <string name="v_r_c_d_not1">You have not yet created a virtual RC</string>
+    <string name="t_loc">Tow Location</string>
+    <string name="con_add">Contact Address</string>
+    <string name="v_r_c123">Create a virtual RC</string>
+    <string name="kind_search">Kindly Search DL With DOB</string>
+    <string name="issue_date">Issue Date <font color='#FF3F3F'>*</font></string>
+
+    <string name="active_">Active</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="suspended">Suspended</string>
+    <string name="rejected">Rejected</string>
+    <string name="item_dl">Valid Till :</string>
+    <string name="please_select_gender">Please select your gender</string>
+    <string name="age_should_be_18_years_or_older">Age should be 18 years or older.</string>
+    <string name="allow_mparivahan_to_automatically">Allow mParivahan app to automatically detect your location</string>
+    <string name="allow">Allow</string>
+    <string name="create_emergency">Create Emergency Profile</string>
+    <string name="name_should_be">Name should be more than 3 letters</string>
+    <string name="unable_to_get_the_location_kindly_try_again">Unable to get the location. Kindly try again!</string>
+    <string name="manage_profile">Manage Profile</string>
+    <string name="success_message_deleted">Details deleted successfully.</string>
+    <string name="details_uploaded_successfully_emergency">Details updated successfully.</string>
+
+    <string name="please_enter_the_name">Please enter the name.</string>
+    <string name="pay_tax">Pay Tax</string>
+    <string name="check_pending_transactions">Check Pending Transactions</string>
+    <string name="reprint_receipt">Reprint Receipt</string>
+    <string name="road_tax_services">Road Tax Services</string>
+    <string name="enter_vehicle_number_to_get_details">Enter vehicle number to get details</string>
+
+    <string name="calculate_tax">Calculate Tax</string>
+    <string name="c_o_p">Citizen Offence Report</string>
+    <string name="this_service_is_not_availabe_in_this_state">This service is not available for this location</string>
+    <string name="address_could_not_be_found">Unable to get Location</string>
+    <string name="your_bank_is_facing_technical_issue">Your bank is facing a temporary technical issue. Try again later.  \nNote: If your money is deducted, your bank will refund it within 1 working day.</string>
+    <string name="payment_failed">Payment Failed</string>
+    <string name="regn_no">Regn no.</string>
+    <string name="from">From</string>
+    <string name="to">to</string>
+    <string name="continue_payment">Continue Payment</string>
+    <string name="rc_owner_sr">Owner Serial No.</string>
+    <string name="rc_maker_desc">Maker Name </string>
+    <string name="rc_maker_model">Model Name</string>
+    <string name="you_want_to_deactive">Sure to deactivate account ?</string>
+    <string name="deactivate_account">Deactivate Account</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="your_account_has_been_deleted">आपका खाता सफलतापूर्वक हटा दिया गया है</string>
+    <string name="logout_successfully">सफलतापूर्वक लॉगआउट हो गया है।</string>
+    <string name="complete_profile">Complete your profile</string>
+    <string name="tax_amount">Tax Amount</string>
+    <string name="penalty">Penalty</string>
+    <string name="surcharge">Surcharge</string>
+    <string name="rebate">Rebate</string>
+    <string name="interest">Interest</string>
+    <string name="additional_amount1">Additional Amount1</string>
+    <string name="additional_amount_2">Additional Amount 2</string>
+    <string name="final_amount">Final Amount</string>
+    <string name="check_pending_transaction">Check Pending Transactions</string>
+    <string name="pending_transaction">Pending Transaction</string>
+    <string name="tax_head">Tax Head</string>
+    <string name="pending_tax_details">Pending Tax Details</string>
+    <string name="receipt_details">Receipt Details</string>
+    <string name="transaction_date">Transaction Date</string>
+    <string name="view_download_receipt">View/Download Receipt</string>
+    <string name="something_webt_wrong_tax_receipt_not_saved">Some Thing went wrong! Tax Receipt not saved in your Storage</string>
+    <string name="grand_total">GRAND TOTAL :</string>
+    <string name="view_receipt_details">View Receipt Details</string>
+    <string name="mv_tax_vehicle">MV Tax</string>
+    <string name="from_1">From</string>
+    <string name="to_1">To</string>
+    <string name="vechicle_owner_details_found">Vehicle Owner details not found.</string>
+    <string name="no_transation">No transaction found for this vehicle.</string>
+    <string name="tax_detail_not_found">Payment of Tax currently activated for Sikkim only.</string>
+    <string name="please_enter_valid_dl_number">Please enter the valid DL number</string>
+    <string name="share_app_now">Share app</string>
+    <string name="please_enter_the_year_more_than_five">Please do not enter the year more than five.</string>
+    <string name="please_enter_the_year_more_than_month">Please do not enter the month more than 60.</string>
+    <string name="please_enter_the_year_more_than_quter">Please do not enter the quarter more than 20</string>
+    <string name="please_try_after_some_time_rc">Unable to update the Virtual RC, Please try after some time!</string>
+    <string name="unable_to_download_the_virtula_rc">Unable to Download the Virtual RC, Please try after some time!</string>
+    <string name="unable_to_get_the_details">Unable to get the RC detail, Please try after some time!</string>
+    <string name="unable_to_update_the_virtual_details">Unable to update the Virtual DL, Please try after some time!</string>
+
+
+    <string name="sing_in">Sign in</string>
+    <string name="sing_in_into">Sign in to</string>
+    <string name="new_to_app">New to NextGen mParivahan? </string>
+    <string name="sign_in_otp">Or Sign in with OTP</string>
+    <string name="your_account">Your Account !</string>
+    <string name="create_account"> Creating Account</string>
+    <string name="creat_acc"> Create Account</string>
+    <string name="use_another">Use another account</string>
+
+
+    <string name="six_pin"> 6 digits security MPIN</string>
+    <string name="confirm_six_pin"> Confirm 6 digits security MPIN</string>
+    <string name="set_six_pin">Set 6 digits security MPIN</string>
+    <string name="forgot_pin"> Forgot security MPIN?</string>
+    <string name="sign_in_pin"> Sign in with MPIN</string>
+    <string name="sign_in_txt">Virtual Copies of Driving Licence (DL), Registration Certificate (RC) and other documents presented through mParivahan platform are legal as per with the original documents as per IT Act 2000 and Motor Vehicle Act 1989</string>
+    <string name="enter">Enter</string>
+    <string name="one_time_pass">One Time Password</string>
+    <string name="otp_sent">OTP has been sent to your mobile </string>
+    <string name="otp_sent_registe">OTP has been sent to your registered mobile</string>
+
+
+    <string name="enter_otp">Enter OTP</string>
+    <string name="wait_for_otp">Wait for some time for the OTP to arrive</string>
+    <string name="please_enter_pin">Please enter your new 6 digit MPIN</string>
+    <string name="ref_close">Do not refresh or close</string>
+    <string name="did_not_get_otp">Did not get the OTP?</string>
+    <string name="resend_otp">&#160;Resend OTP</string>
+    <string name="crating_account">Creating account</string>
+    <string name="fast_easy">is fast and easy !</string>
+    <string name="full_name">Full Name (As per RC or DL)</string>
+    <string name="my_documents">My Documents</string>
+    <string name="near_by">Near by</string>
+    <string name="help">Help &amp; Support</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="vehicle_search">Vehicle Search</string>
+    <string name="vehicle_status">Vehicle Status</string>
+    <string name="hpt">Hypothecated</string>
+
+    <string name="vehicle_rc">Vehicle RC</string>
+    <string name="rg_Date">Registration </string>
+    <string name="vehicle_tap"><u>Vehicle Impound &amp; Seizure Document Status</u> </string>
+    <string name="notes">Note :- </string>
+    <string name="notes_new">If status of pollution Certificate, Insurance, Tax etc, are not available above, same may be verified from physical documents </string>
+    <string name="save_and_return">Return to Home</string>
+    <string name="online_tax">Online Tax\npayment</string>
+    <string name="trans_status">Transaction\nstatus</string>
+    <string name="reprint_receipt_new">Reprint\nreceipt</string>
+    <string name="add_amount">Additional Amount</string>
+    <string name="amount_pay">Amount to pay</string>
+    <string name="payment_id">Payment ID</string>
+    <string name="select_gateway">Select Payment Gateway</string>
+    <string name="i_accept">I accept</string>
+    <string name="get_details">Get Details</string>
+    <string name="current_add">Current Address</string>
+    <string name="payment_rcpt">Payment Receipt</string>
+    <string name="submit_and_nxt">Submit and next</string>
+    <string name="father_name">Father Name</string>
+    <string name="body_type">Body Type</string>
+    <string name="confirm_next">Confirm and next</string>
+    <string name="policy_no">Policy No</string>
+    <string name="insurance_up_new">Insurance upto</string>
+    <string name="insurance_type_new">Insurance type</string>
+    <string name="insurance_value_new">Insurance Value</string>
+    <string name="upload_doc">Upload Document</string>
+    <string name="book_app">Book Appointment</string>
+    <string name="slot_list">Slot list</string>
+    <string name="app_details">Appointment Details</string>
+    <string name="app_date">Appointment Date</string>
+    <string name="time_slot">Time Slot</string>
+    <string name="fee_rcpt">Fee Receipt</string>
+    <string name="payment_Status">Payment Status</string>
+    <string name="service_type">Type of service</string>
+    <string name="payment_mode">Payment Mode</string>
+    <string name="total_fee">Total Fee</string>
+    <string name="total_fee_words">Total Fee\n( in words )</string>
+    <string name="counter">Counter</string>
+    <string name="available">Available</string>
+    <string name="morning">Morning</string>
+    <string name="afternoon">After noon</string>
+    <string name="evening">Evening</string>
+    <string name="postal_fee">Postal Fee</string>
+    <string name="get_dl_details">Get DL Details</string>
+    <string name="dl_details">DL Details</string>
+    <string name="acknowledgements">Acknowledgement</string>
+    <string name="renewal_dl">Apply for\nDL renewal</string>
+    <string name="renewal_dl_">Apply for DL renewal</string>
+    <string name="application_no">Application No</string>
+    <string name="application_date">Application Date</string>
+    <string name="challan_details">Challan\nDetails</string>
+    <string name="challan_details_">Challan Details</string>
+    <string name="dl_no">DL No.</string>
+    <string name="register_comp">Register Complaint</string>
+    <string name="register_report">Register Accident Report</string>
+    <string name="accident_report">Accident Report\nStatus</string>
+    <string name="print_details">Print\nDetails</string>
+    <string name="comp_status">Complaint Status</string>
+    <string name="print_Status">Print\nDetails</string>
+    <string name="app_gender">Applicant Gender</string>
+    <string name="receipt">Receipt</string>
+    <string name="video">Video</string>
+    <string name="photo">Photo</string>
+    <string name="location_txt">Location</string>
+    <string name="nt_validity">NT Validity</string>
+    <string name="app_address">Applicant Address</string>
+    <string name="rto_location">RTO Location</string>
+    <string name="submit_request">Submit Request</string>
+    <string name="request_for">Request For</string>
+    <string name="stage_comp">Stage(s) to be completed</string>
+    <string name="upload">Upload</string>
+    <string name="application_status">Application Status</string>
+    <string name="get_application_status">Get Application Status</string>
+    <string name="doc_proof_req">Document Proof Required</string>
+    <string name="apply_change_add">Apply for change\nof address</string>
+    <string name="p_s">Upload photo and signature</string>
+    <string name="driving_license">Driving Licence No.</string>
+    <string name="pay_challan">Pay your\nChallan</string>
+    <string name="online_challan">Online Challan Payment</string>
+    <string name="total_challan">Total Challan : </string>
+    <string name="dl_rc_number">DL/RC Number </string>
+    <string name="vio_name">Violator Name </string>
+    <string name="payment_source">Payment Source</string>
+    <string name="payment_success">Payment success</string>
+    <string name="payment_pending">Payment Pending</string>
+
+
+    <string name="download_rcpt">Download Receipt</string>
+    <string name="view_Details">View Details</string>
+    <string name="payment_details">Payment Details</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="status">Status</string>
+    <string name="citizen_sentinel">Citizen Sentinel</string>
+    <string name="report_traffic">Report Traffic Violation</string>
+    <string name="vehicle_offence">Vehicle Number (Max 10 Characters)</string>
+    <string name="location_offence">Offence Location (Max 250 Characters)</string>
+    <string name="date_txt">Date</string>
+    <string name="time_txt">Time</string>
+    <string name="done_txt">Done</string>
+    <string name="forgot">Forgot</string>
+    <string name="create_new">Create New</string>
+    <string name="sec_pin">Security MPIN ?</string>
+    <string name="sec_pin_">Security MPIN</string>
+    <string name="vehicle_txt">Vehicle</string>
+    <string name="mobile_number_not_registered">This mobile number is not registered with NextGen mParivahan. Please Sign Up for the completion of registration process.</string>
+    <string name="comment_txt">Comment (Max 250 Character)</string>
+    <string name="terms_conditions"><u><b>Terms and conditions</b></u></string>
+    <string name="pay_txt_one">* Once payment process is  completed, no automatic refund is permissible from the App.</string>
+    <string name="pay_txt_two">* For manual refund of un-availed service or double payment cases, user can approach respective Transport Department/RTO</string>
+
+    <string name="agree_terms">By Signing up, you agree to NextGen mParivahan \n <font color="#008ed8"><b><u>Terms and conditions</u></b></font> </string>
+
+
+    <string name="txt_one">1. The completion of application submission, upload documents, payment of fees, slot booking etc., does not complete the process of issue of Learner/Driving Licence or any other Service requested. The applicant has to compulsorily visit the concerned RTO/RLA to finish the process of issue of Learner/Driving Licence and/or any other</string>
+    <string name="txt_two">2. Applicants are requested to note that after completion of all stages mentioned under Applicant Stages, the applicant has to visit the concerned Road Transport Office on the scheduled date of appointment, along with the necessary documents to complete the remaining process.</string>
+    <string name="txt_thee">3. In cases where online slot booking facility is not available for any particular RTO, the applicant has to go to the concerned Road Transport Office at the earliest along with the necessary documents, to complete the remaining process.</string>
+    <string name="title_activity_login">LoginActivity</string>
+
+    <string name="mparivahantest"><font color="#00000"><h2>NextGen mParivahan </h2></font>  collects location data to enable [“SOS“], [“Report Traffic Violation“] &amp; [“Report Accident“] \neven when the app is closed or not in use. \n     </string>
+
+
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="title_activity_dash_board">DashBoard</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="title_activity_choose_languag_screen">ChooseLanguagScreen</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+    <string name="title_activity_sign_in_dash_board">FullscreenActivity</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+
+    <string name="my_docs">My\nDocuments</string>
+    <string name="trans_services">Transport\nServices</string>
+    <string name="cit_sen">Citizen\nSentinel</string>
+
+
+    <string name="menu_profile">My Profile</string>
+    <string name="menu_trans">Transport Services</string>
+    <string name="menu_docs_side">My Documents</string>
+    <string name="menu_near">Near By</string>
+    <string name="menu_help">Help and Support</string>
+    <string name="menu_scan_qr">Scan QR Code</string>
+    <string name="menu_share">Share</string>
+
+    <string name="inf_Serv">Informational\nServices</string>
+    <string name="vehicle_related">Vehicle Related Services</string>
+    <string name="pay_your_tax_">Pay\nYour Tax</string>
+    <string name="trans_own">Transfer of\nOwnership</string>
+    <string name="change_Add">Change of\nAddress</string>
+    <string name="change_of_address_in_rc">Change of Address in RC</string>
+
+
+    <string name="duplicate_rc_">Duplicate\nRC</string>
+    <string name="hypo_term">Hypothecation\nTermination</string>
+    <string name="hypo_add">Hypothecation\nAddition</string>
+    <string name="hypo_cont">Hypothecation\nContinuation</string>
+    <string name="view_more">View More</string>
+    <string name="dl_related">Driving Licence Related Services</string>
+    <string name="new_license">New Learner\nLicence</string>
+    <string name="new_drv_license">New Driving\nLicence</string>
+    <string name="renewal_of_dl">Renewal\nof DL</string>
+    <string name="duplicate_dl">Duplicate\nDL</string>
+    <string name="change_of_add">Change of\nAddress in DL</string>
+    <string name="internation_driving_permit">International\nDriving Permit</string>
+    <string name="dl_extract">DL\nExtract</string>
+    <string name="challan_related">Challan Related Services</string>
+    <string name="Notice_related">Notice Related Services</string>
+
+    <string name="online_challan_related">Challan Payment</string>
+    <string name="verify_challan_related">Verify Payment Status</string>
+    <string name="challan_status_">Challan Status</string>
+    <string name="challan1">Challan Status</string>
+
+    <string name="dl_search">DL Search</string>
+    <string name="online_challan_payment">Challan Payment</string>
+    <string name="pay_your_challan">Pay Your Challan</string>
+    <string name="transaction_status">Transaction Status</string>
+
+    <string name="input_error">Field is empty</string>
+
+    <string name="verify_payment">Verify Payment</string>
+    <string name="paid">Paid</string>
+    <string name="dispose">Disposed</string>
+    <string name="no_internet">No Internet Available</string>
+    <string name="settings">Setting</string>
+    <string name="virtual_doc_string">Virtual RC/DL &amp; Receipts</string>
+    <string name="double_click_to_exit">Please click BACK again to exit</string>
+    <string name="violator_name">Violator Name</string>
+    <string name="success">Success</string>
+    <string name="failed">Failed</string>
+    <string name="all">ALL</string>
+
+    <string name="report_traffic_violation">Report Traffic Violation</string>
+
+
+    <string-array name="report_traffic_violation_offence">
+        <item>Offence 1</item>
+        <item>Offence 2</item>
+        <item>Offence 3</item>
+        <item>Offence 4</item>
+    </string-array>
+    <string-array name="report_ID">
+        <item>ID:#37564005</item>
+        <item>ID:#37563256</item>
+        <item>ID:#37562345</item>
+    </string-array>
+
+    <string-array name="vehicle_no">
+        <item>UP30T3906</item>
+        <item>UP30T3251</item>
+        <item>UP30T2354</item>
+
+    </string-array>
+
+    <string-array name="place">
+        <item>Noida</item>
+        <item>Yamuna Exp..</item>
+        <item>Delhi</item>
+    </string-array>
+    <string name="location_not_find">Not able to find your location, Please try after some time</string>
+
+
+    <string name="requiredDoclist">Required Documents List</string>
+    <string name="docListNot_dsc">List of documents defined by RTO to be uploaded/submitted for selected service(s).</string>
+
+
+    <string name="rc_service">RC Service</string>
+    <string name="selectservice">Select the service to apply</string>
+
+    <string name="vehicle_service">Vehicle Services</string>
+    <string name="my_vehicles">My Vehicles</string>
+    <string name="other_new_vehicle">Enter New Vehicle</string>
+    <string name="vehicle_no_1"><u>Vehicle No. 1</u>.</string>
+    <string name="go_for_available_services">Go for available services</string>
+    <string name="clicktocheck">Tap to Know Application Status</string>
+
+    <string name="viewall"><u>View All</u></string>
+    <string name="enter_five_engine_no">Engine No. (Enter last five digits)</string>
+
+
+    <string name="addherTitle">Aadhar based eKYC of vehicle owner</string>
+
+    <string name="reset">Reset</string>
+    <string name="proceed_with_mobile_no">Proceed With Mobile no.</string>
+    <string name="proceed_with_adhaar_vid">Proceed With Adhaar/VID</string>
+    <string name="proceed">Proceed</string>
+    <string name="vehicle_no">Vehicle No*</string>
+    <string name="enter_vehicle_no">Enter Vehicle no.</string>
+    <string name="chassis_no_last_five_digits">Chassis No. (Last 5 Digits)*</string>
+
+
+    <string name="enter_last_five_digits">Enter last five digits</string>
+    <string name="violation_date">Violation Date</string>
+    <string name="acc_history">Accident Reports</string>
+    <string name="acc_state">You have not reported any accident as of now. If you want to create accident report</string>
+    <string name="traffic_state">You have not reported any traffic violation as of now. If you want to report a traffic violation</string>
+    <string name="traffic_state_2"><font color="#008ed8"><b><u>Please click here to Register Complaint.</u></b></font></string>
+    <string name="acc_state_2"><font color="#008ed8"><b><u>Please click here to Register Accident Report.</u></b></font></string>
+
+    <string name="please_enter_mobile">Please enter your mobile no.</string>
+    <string name="enter_mobile">Enter your mobile no.</string>
+    <string name="agree_terms_cond">I have read and agree with the Terms and Conditions </string>
+
+
+    <string name="agree_with_terms">I have read an agree with the <font color="#008ed8"><b><u>VID based e-KYC consent</u></b></font></string>
+    <string name="generate_otp">Generate OTP</string>
+    <string name="mentioned_services">1. The mentioned services are faceless and hence you need not to visit RTO for the same</string>
+    <string name="accept_app">The acceptance of application is subject to successful security of uploaded data/documents in accordance with legal provisions.</string>
+    <string name="otp_has_sent">OTP has been sent on your aadhaar linked mobile number and on your email id</string>
+    <string name="vehicle_services">Vehicle services</string>
+    <string name="aadhar_no">Aadhaar No.</string>
+    <string name="vid">VID</string>
+    <string name="enter_pucc_no">Enter pucc no</string>
+    <string name="enter_permit_no">Enter Permit no.</string>
+    <string name="permit_issue_date">Enter permit issue date</string>
+    <string name="enter_pucc_valid_upto">Pucc valid upto</string>
+    <string name="enter_insurance_policy_number">Enter insurance policy no</string>
+    <string name="financier_name">Enter Financier Name</string>
+    <string name="financed_from">Enter Financed From</string>
+    <string name="enter_permit_valid_from">Enter permit valid from</string>
+    <string name="enter_permit_type">Enter permit type</string>
+    <string name="enter_permit_issued_by">Enter Permit Issued By</string>
+    <string name="my_driving_license">My Driving Licence</string>
+    <string name="other_driving_license">Enter Driving Licence</string>
+    <string name="comp_history">Complaint History</string>
+    <string name="driving_license_no">Driving Licence No.</string>
+    <string name="_1_the_mentioned_services_are_faceless_and_hence_you_need_not_to_visit_rto_for_the_same">1. The mentioned services are faceless and hence you need not to visit RTO for the same.</string>
+    <string name="_2_the_acceptance_of_application_is_subject_to_successful_scrutiny_of_uploaded_data_documents_in_accordance_with_legal_provisions">2. The acceptance of application is subject to successful scrutiny of uploaded data/documents in accordance with legal provisions.</string>
+    <string name="enter_driving_license_no">Enter Driving Licence No.</string>
+    <string name="i_have_read_an_agree_with_the_terms_amp_condition"><![CDATA[I have read an agree with the Terms & Condition]]></string>
+    <string name="driving_license_services">Driving Licence Services</string>
+    <string name="new_note">The acceptance of application is subject to successful scrutiny of uploaded data/documents in accordance with legal provisions. </string>
+
+    <!-- common messages -->
+    <string name="msg_no_internet">No Internet Connection!</string>
+    <string name="msg_unknown_error">Unknown Error</string>
+    <string name="default_progress_dialog_message" translatable="false">Loading...</string>
+    <string name="msg_request_timed_out" translatable="false">Request timed out! Internet connection may be slow.</string>
+    <string name="msg_authentication_failed" translatable="false">Authentication failed</string>
+    <string name="msg_server_error" translatable="false">Server Error!</string>
+    <string name="msg_network_error" translatable="false">Network Error!</string>
+    <string name="msg_parse_error" translatable="false">Parse Error!</string>
+    <string name="title_activity_dl_renewal">DlRenewalActivity</string>
+    <string name="title_activity_dl_details">DlDetailsActivity</string>
+    <string name="enable_manual_setting" tools:ignore="ExtraTranslation">Go to Settings find our app,Tap App Permissions and enable Permissions.</string>
+
+    <string name="add_event">ADD CALENDAR EVENT</string>
+    <string name="mon">MON</string>
+    <string name="tue">TUE</string>
+    <string name="wed">WED</string>
+    <string name="thu">THU</string>
+    <string name="fri">FRI</string>
+    <string name="sat">SAT</string>
+    <string name="sun">SUN</string>
+
+    <string name="min_length_challan_no">Please enter minimum 12 characters of challan number</string>
+    <string name="max_length_challan_no">Please enter maximum 30 characters of challan number</string>
+    <string name="please_enter_vehicle_no">Please enter vehicle number</string>
+    <string name="please_enter_correct_challan_no">Please enter first two character as state code</string>
+    <string name="print_receipt">Print Receipt</string>
+    <string name="ok_text">OK</string>
+    <string name="challan_print">Download Challan</string>
+    <string name="enter_challan_no">Enter Challan Number</string>
+    <string name="enter_vehicle_number">Enter Vehicle Number</string>
+    <string name="rc_min_valid">Vehicle number allows min 4 character.</string>
+    <string name="invalid_rc_no">Invalid Vehicle Number</string>
+    <string name="please_enter_challan_no">Please enter challan number</string>
+    <string name="total_challans">Total Challan(s) :</string>
+    <string name="enter_dl_number" tools:ignore="MissingTranslation">Enter Driving Licence No</string>
+    <string name="payment_verification_in_progress">Payment verification is in process. Please click on OK button.</string>
+    <string name="dummy_application_no_txt">Application for Renewal of DL has been submitted successfully, please keep the application no. and Acknowledgement with you for future reference. your application no. xxxxxxx123</string>
+    <string name="application_no_txt">Application for Renewal of DL has been submitted successfully, please keep the application no. and Acknowledgement with you for future reference.</string>
+    <string name="vahan_transfer_of_ownership">Transfer of Ownership (TO)</string>
+    <string name="vahan_transferee_details">Transferee Details</string>
+    <string name="vahan_purpose">Purpose</string>
+    <string name="vahan_owner_serial_no">Owner Serial No</string>
+    <string name="vahan_new_owner_name">New Owner Name</string>
+    <string name="vahan_owner_ship_type">Ownership Type</string>
+    <string name="vahan_swd_of">S/W/D of</string>
+    <string name="vahan_owner_category">Owner Category</string>
+    <string name="vahan_sales_amt">Sale Amount</string>
+    <string name="vahan_sales_date">Sale Date</string>
+    <string name="vahan_new_owner_mobile_no">New Owner(Buyer) Mobile No</string>
+    <string name="vahan_new_owner_mobile_no_term">(* This mobile number will be recorded in Vahan Services for any further communication via Vahan Service. So please enter the mobile number on which you want future communication to be sent)</string>
+    <string name="vahan_add_nominee_details">Add Nominee Detail</string>
+    <string name="vahan_transfer_term">Do you want to retain this Registration number on New Vehicle after Transfer of Ownership</string>
+
+    <string name="vahan_duplicate_rc">Issue of Duplicate RC</string>
+    <string name="vahan_details_duplicate_rc">Please fill the below required details</string>
+    <string name="vahan_reason">Reason</string>
+    <string name="vahan_remark">Remarks</string>
+    <string name="vahan_report_no">FIR No./Police Report No.</string>
+    <string name="vahan_fir_date">FIR Date</string>
+    <string name="vahan_police_station">Police Station</string>
+
+    <string name="vahan_hypothecation_addition">Hypothecation Addition (HPA)</string>
+    <string name="vahan_hypothecation_add_details">Hypothecation Addition Details</string>
+    <string name="vahan_type">Type</string>
+    <string name="vahan_financer_name">Financer Name</string>
+    <string name="vahan_financer_branch">Financer Branch</string>
+    <string name="vahan_financer_add">Financer Address</string>
+    <string name="vahan_finance_from_date">Finance From Date</string>
+
+    <string name="dummy_slots_data">
+       {\n  \"status_code\": \"00\",\n  \"status_desc\": \"Success\",\n  \"slot_Details\": [\n    {\n      \"date\": \"2021-12-08\",\n      \"label\": \"BOOKED\",\n      \"slots\": [\n        {\n          \"timeForDisp\": \"08.08-09.39\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 1,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"09.49-11.02\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 2,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"11.04-12.05\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 3,\n          \"hflag\": false\n        }\n      ]\n    },\n    {\n      \"date\": \"2021-08-26\",\n      \"label\": \"HOLIDAY\",\n      \"slots\": null\n    },\n    {\n      \"date\": \"2021-08-26\",\n      \"label\": \"AVAILABLE\",\n      \"slots\": [\n        {\n          \"timeForDisp\": \"08.08-09.39\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 1,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"09.49-11.02\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 2,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"11.04-12.05\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 3,\n          \"hflag\": false\n        }\n      ]\n    },\n    {\n      \"date\": \"2021-12-21\",\n      \"label\": \"BOOKED\",\n      \"slots\": [\n        {\n          \"timeForDisp\": \"08.08-09.39\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 1,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"09.49-11.02\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 2,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"11.04-12.05\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 3,\n          \"hflag\": false\n        }\n      ]\n    },\n    {\n      \"date\": \"2021-12-13\",\n      \"label\": \"AVAILABLE\",\n      \"slots\": [\n        {\n          \"timeForDisp\": \"08.08-09.39\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 1,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"09.49-11.02\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 2,\n          \"hflag\": false\n        },\n        {\n          \"timeForDisp\": \"11.04-12.05\",\n          \"avalableSeats\": 10,\n          \"qaflag\": true,\n          \"qcflag\": false,\n          \"slotNo\": 3,\n          \"hflag\": false\n        }\n      ]\n    },\n    {\n      \"date\": \"2021-08-24\",\n      \"label\": \"YET_TO\",\n      \"slots\": null\n    }\n  ]\n}
+    </string>
+    <string name="vahan_hypothecation_continuation">Hypothecation Continuation</string>
+    <string name="vahan_hypothecation_termination">Hypothecation Termination</string>
+    <string name="vahan_hypothecation_details">Hypothecation Details</string>
+    <string name="vahan_hypothecation_termination_details">Hypothecation Termination Details</string>
+    <string name="vahan_termination_bank_name">Bank Name</string>
+    <string name="vahan_term_branch_name">Branch Name</string>
+    <string name="vahan_term_branch_add">Bank Address</string>
+    <string name="vahan_term_noc_date">Bank NOC Date</string>
+    <string name="vahan_hypothecation_continuation_details">Hypothecation Continuation Details</string>
+    <string name="vahan_noc">No Objection Certificate (NOC)</string>
+    <string name="duplicate_fitness">Duplicate Fitness Certificate</string>
+
+    <string name="vahan_continuation_of_hypothecation">Continuation of hypothecation</string>
+    <string name="vahan_termination_of_hypothecation">Termination of hypothecation</string>
+    <string name="vahan_vehicle_noc_details">NOC vehicle Details</string>
+    <string name="vahan_reason_for_taking_noc">Reason for taking the NOC</string>
+    <string name="vahan_state_to">State To</string>
+    <string name="vahan_authority_to">Authority To</string>
+
+    <string name="challan_num">Challan Number</string>
+    <string name="transaction_success">Transaction Success</string>
+    <string name="transaction_pending">Transaction Pending</string>
+    <string name="transaction_failed">Transaction Failed</string>
+    <string name="payment_try_again">Try Again</string>
+
+
+    <string name="appointment_details">Appointment Details</string>
+    <string name="current_address">Current Address</string>
+    <string name="taluka">Taluka</string>
+    <string name="taluka_block">Taluka / Block<font color='#F50A16'> *</font></string>
+    <string name="house_door_flatno">House / Door / Flat No. (Address 1)</string>
+    <string name="street_local_ps">Street / Locality / Police Station (Address 2)</string>
+    <string name="pincode">Pincode</string>
+    <string name="pincode_coa">Pincode<font color='#F50A16'> *</font></string>
+    <string name="landmark">Landmark</string>
+    <string name="landmark_coa">Location/Landmark (Address 3)<font color='#F50A16'> *</font></string>
+    <string name="details_for_duplicate_dl">Details For Duplicate DL</string>
+    <string name="birth_place">Birth Place<font color='#F50A16'> *</font></string>
+    <string name="valid_to">Valid Upto<font color='#F50A16'> *</font></string>
+    <string name="pass_valid_to">Valid Upto<font color='#F50A16'> *</font></string>
+    <string name="default_value">XXXXX</string>
+    <string name="txt_issue_international_disquilified_for_dl">Have you been disqualified for obtaining a driving licence to drive? if so, what reason?</string>
+    <string name="dlextract">DL Extract</string>
+    <string name="dup_dl">Duplicate DL</string>
+    <string name="visa_no">VISA No.<font color='#F50A16'> *</font></string>
+    <string name="if_so_what_reason">If so what reason</string>
+    <string name="passport_no">Passport No<font color='#F50A16'> *</font></string>
+
+    <string name="village">Village</string>
+    <string name="town">Town</string>
+    <string name="cov_grades_for_which_idp_is_requested">COV grades for which IDP is requested</string>
+    <string name="country_for_which_visa_is_granted">Country for which VISA is granted<font color='#F50A16'> *</font></string>
+    <string name="birth_country">Birth Country<font color='#F50A16'> *</font></string>
+
+    <string name="valid_from">Valid From</string>
+    <string name="click_here_to_view_the_description_of_cov_grades">Click here to view the description of COV Grades</string>
+    <string name="txt_iidp_reasonSecond">Have you been barred by the current country to drive in that country? if so, for what reason?</string>
+    <string name="issue_international_driving_permit">International Driving Permit</string>
+
+    <string name="mandtory"><font color='#F50A16'>*</font></string>
+    <string name="ind_emm_name">"Indian Embassy Name"<font color='#F50A16'> *</font></string>
+    <string name="ind_emm_place">"Embassy Place"<font color='#F50A16'> *</font></string>
+    <string name="for_nat_mn">"Foreign Nation Mobile Number"<font color='#F50A16'> *</font></string>
+    <string name="idp_email">"Email ID"<font color='#F50A16'> *</font></string>
+    <string name="var_date_emb">"Date of Verification by the Embassy"<font color='#F50A16'>*</font></string>
+    <string name="emb_end_nm">"Embassy Endorsement Number"<font color='#F50A16'> *</font></string>
+    <string name="applied_from">"Select IDP applied from"<font color='#F50A16'> *</font></string>
+    <string name="idp_add_one">"Address 1"<font color='#F50A16'> *</font></string>
+    <string name="idp_add_two">"Address 2"</string>
+    <string name="idp_pin">"Pin Code"<font color='#F50A16'>*</font></string>
+
+    <string-array name="selectionDefault">
+        <item>Select</item>
+    </string-array>
+    <string-array name="restrictedCountries">
+        <item>View The List Of Restricted Countries</item>
+    </string-array>
+    <string name="agree_with_aadhar_terms">I have read and agree to Aadhaar based e-KYC consent</string>
+
+    <!--<string name="agree_with_aadhar_terms">I have read an agree with the <font color="#008ed8"><b><u>Aadhaar based e-KYC consent</u></b></font></string>-->
+    <string name="as_per_aadhar">eKYC Demographic Details (As per Aadhaar)</string>
+
+    <string name="tap_check_impound"><u>Tap to check the impound/seizure document status</u></string>
+    <string name="seizure_doc_details">Seizure Document Details</string>
+
+    <string name="enter_application_no">Enter Application No.</string>
+    <string name="enter_otp_in_below_field">Enter OTP in below field that was sent to registered mobile number.</string>
+    <string name="re_send">Resend OTP</string>
+    <string name="applicant_name">Applicant Name</string>
+    <string name="state_name">State Name</string>
+    <string name="verify_check_post_details">Verify CheckPost Receipt Details</string>
+
+    <string name="rto_name_2">RTO Name</string>
+    <string name="transaction_s_applied">Transaction(s) Applied</string>
+    <string name="renewal_of_dl_2">Renewal of DL</string>
+    <string name="duplicate_dl_2">Duplicate DL</string>
+    <string name="one">1</string>
+    <string name="two">2</string>
+    <string name="three">3</string>
+    <string name="four">4</string>
+    <string name="five">5</string>
+
+    <string name="otp_verification">OTP Verification</string>
+
+
+    <string name="application_submission">Application Submission</string>
+    <string name="upload_photo_signature">Upload Photo &amp; Signature</string>
+    <string name="fee_payment">Fee Payment</string>
+    <string name="slot_booking">Slot Booking</string>
+    <string name="completed">Completed</string>
+    <string name="dispose_application">Dispose Application</string>
+    <string name="note_title">Note</string>
+    <string name="note_info">The application cancellation is non-recoverable process and the application(file) will be totally closed and the application can\'t restored. all the data and documents will become null and void. if the applicant wants a service, a fresh application need to be submitted and all the procedure need to followed again. if slots were taken for this application number, respective slots either for LL or DL also be cancelled and if any payment is done, amount will not be refund..</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="withdraw_services">Withdraw Services</string>
+    <string name="transaction_name">Transaction Name</string>
+    <string name="reason_remarks">Reason/Remarks</string>
+    <string name="acknowledgement_slip">Acknowledgement Slip</string>
+    <string name="application_form_prefilled">Application Form(Prefilled)</string>
+    <string name="form_1">Form 1</string>
+    <string name="form_1a">Form 1A</string>
+    <string name="fee_receipt">Fee Receipt</string>
+    <string name="slot_acknowledgement_slip">Slot Acknowledgement Slip</string>
+    <string name="dispose_pop_msg">The application cancellation is non-recoverable process and the application(file) will be totally closed and the application cannot restored. all the data and documents will become null and void. if the applicant wants a service, a fresh application need to be submitted and all the procedure need to followed again. if slots were taken for this application number, respective slots either for LL or DL also be cancelled and if any payment is done, amount will not be refund. please confirm still you want to cancel your application.</string>
+    <string name="withdraw_pop_msg">You have selected the following services for withdrawn \n Issue of Duplicate DL \n Change of Address \n Are you sure you want to proceed?</string>
+    <string name="enter_date">DD-MM-YYYY</string>
+    <string name="do_you_want">Do you want to save</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="pdf_description">Your PDF file is saved in\n Download -> mParivahan folder\n\nAdobe Reader should be installed in your phone to view PDF file</string>
+    <string name="pdf_error">No application available to view pdf</string>
+    <string name="agree_terms_cond_new">I agree to the Terms and Conditions</string>
+    <string name="dispose_1">Dispose</string>
+    <string name="proceed_new">Proceed &gt;</string>
+    <string-array name="dl_data">
+        <item>Select</item>
+        <item>Duplicate DL</item>
+        <item>Renewal of DL</item>
+    </string-array>
+
+    <string name="verify_challan_payment">Verify Challan Payment</string>
+    <string name="no_transcation_found">" No payment transaction is pending"</string>
+    <string name="payment_receipt">Payment Receipt</string>
+
+    <string name="default_notification_channel_id">My notification</string>
+    <string name="enter_registration_no">Enter registration no.</string>
+    <string name="registration_no">Registration No.</string>
+    <string name="please_enter_valid_app_no">Please enter application no.</string>
+    <string name="please_enter_reg_no">Please enter reg no.</string>
+    <string name="please_enter_chassis_no">Please enter chassis no.</string>
+    <string name="app_draft">Application Draft</string>
+    <string name="final_submit">Final Submit</string>
+    <string name="slot_receipt">Slot Receipt</string>
+    <string name="view_dl_details"><u>View DL Details</u></string>
+
+    <string name="let_s_create_a_virtual_rc">Let\'s Create a Virtual RC</string>
+    <string name="let_s_create_a_virtual_dl">Let\'s Create a Virtual DL</string>
+
+    <string name="v_dl11">Create a Virtual DL</string>
+
+    <string name="loading_dl_msg">Please wait while updating your Virtual DL ...</string>
+
+
+    <string name="v_r_c_d_not_dl">You have not yet created a Virtual DL</string>
+
+    <string name="v_r_d_not">You have not created a Virtual DL</string>
+    <string name="enter_old_mpin">Enter your old MPIN</string>
+    <string name="change_mpin">Change MPIN</string>
+    <string name="enter_new_mpin">Enter new MPIN</string>
+    <string name="confirm_new_mpin">Confirm new MPIN</string>
+    <string name="empty_mobile_no">Mobile No. not found</string>
+    <string name="application_no_mend">Application No.<font color='#FF0000'> *</font></string>
+    <string name="date_of_birth_mend">Date of Birth<font color='#FF0000'> *</font></string>
+    <string name="click_here_to_view_the_list_of_restricted_countries"><u><b><font color="#FF0000">Click here</font></b></u> to view the list of restricted countries.</string>
+    <string name="service_unavable_please_try">Request timeout, please try again! </string>
+    <string name="note2">2. The acceptance of application is subject to successful scrutiny of uploaded data/documents in accordance with legal provisions.</string>
+
+    <string name="current_state">Request Submit to State</string>
+    <string name="current_rto">Request Submit to RTO</string>
+    <string name="last_rto">Last Endorsed RTO</string>
+    <string name="last_state">Last Endorsed State</string>
+
+    <string name="update_mob_number"><u><b><font color="#008ed8">Click Here to Update Your Mobile Number.</font></b></u> </string>
+    <string name="update2"><u><b><font color="#008ed8">Update Mobile Number </font></b></u> </string>
+    <string name="update_doc1"><u><b><font color="#008ed8">Upload Document</font></b></u> </string>
+    <string name="paynow"><u><b><font color="#008ed8">Pay Now</font></b></u> </string>
+    <string name="validate1"><u><b><font color="#008ed8">Mobile no is not added, Please click on update mobile no to update your mobile no </font></b></u> </string>
+
+    <string name="validatem1"><u><b><font color="#008ed8">Your mobile number is invalid/not available in VAHAN. Please click on update mobile number to update </font></b></u> </string>
+    <string name="slot1"><u><b><font color="#008ed8">Book Appointment</font></b></u> </string>
+    <string name="rc_alert">Alerts </string>
+
+
+    <string name="invalid_engine_no">Invalid engine no.!</string>
+    <string name="please_enter_reg_date">Please enter reg date</string>
+    <string name="please_enter_reg_upto">Please enter reg upto.</string>
+    <string name="enter_aadhar_no">Enter aadhar no</string>
+    <string name="enter_owner_name">Enter owner name</string>
+    <string name="redirect_link_to_application_status"><u><b><font color="#008ed8">Click here to check your Application Status.</font></b></u> </string>
+
+    <string name="terms_and_condition_value">I hereby state that I have no objection in authenticating myself with Aadhaar based authentication system and give my consent to provide my Aadhaar number, Biometric and One Time Pin (OTP) data for Aadhaar based authentication/eKYC for the purpose of availing of the Driving License related Service provided by the concerned Transport Department myself with Aadhaar Based Authentication System. I understand that the Biometrics and OTP I provide for authentication shall be used only for authenticating my identity through the Aadhaar Authentication Service or for obtaining my eKYC data through Aadhaar eKYC Service for that specific transaction and for no other purposes.I understand that the Transport Department shall ensure security and confidentiality of my personal identity data provided for the purpose of Aadhaar based authentication/ eKYC.</string>
+
+    <string name="virtual_court_link">Status from virtual court (For status of challans send to virtual court please visit https://vcourts.gov.in)</string>
+
+
+    <string-array name="complaints_type" tools:ignore="DuplicateDefinition">
+        <item>Select Category</item>
+        <item>Search related complaint</item>
+        <item>Virtual documents related complaint</item>
+        <item>Transport services related complaint</item>
+    </string-array>
+
+    <string-array name="search_complaint" tools:ignore="DuplicateDefinition">
+        <item>Select Sub Category</item>
+        <item>Vehicle</item>
+        <item>Driving Licence</item>
+        <item>Insurance</item>
+        <item>PUCC</item>
+    </string-array>
+
+    <string-array name="virtual_complaint" tools:ignore="DuplicateDefinition">
+        <item>Select Sub Category</item>
+        <item>Create Virtual RC</item>
+        <item>Create Virtual DL</item>
+        <item>Shared Virtual RC</item>
+        <item>Received Virtual RC</item>
+    </string-array>
+
+    <string-array name="transport_service_complaint" tools:ignore="DuplicateDefinition">
+        <item>Select Sub Category</item>
+        <item>Vehicle Related Services</item>
+        <item>Driving Licences Services</item>
+        <item>Challan Related Services</item>
+
+    </string-array>
+
+
+    <string-array name="select" tools:ignore="DuplicateDefinition">
+        <item>Select Sub Category</item>
+    </string-array>
+
+    <string-array name="vehicle_related" tools:ignore="DuplicateDefinition">
+        <item>Select Service</item>
+        <item>Issue of Duplicate RC</item>
+        <item>Change of Address in RC</item>
+        <item>Hypothecation Addition</item>
+        <item>Hypothecation Termination</item>
+        <item>Hypothecation Continuation</item>
+        <item>Issue of NOC</item>
+        <item>RC Particulars against Fee</item>
+        <item>Dispose Application</item>
+        <item>Application Status</item>
+        <item>Update Mobile Number</item>
+        <item>Print Receipt</item>
+        <item>Verify Payment Status</item>
+    </string-array>
+
+    <string-array name="driving_licences" tools:ignore="DuplicateDefinition">
+        <item>Select Service</item>
+        <item>Issue of Duplicate DL</item>
+        <item>Renewal of DL</item>
+        <item>Change of Address in DL</item>
+        <item>Replacement of DL</item>
+        <item>DL Extract</item>
+        <item>International Driving Permit</item>
+        <item>Application Status</item>
+        <item>Update Mobile Number</item>
+        <item>Print Reciept</item>
+    </string-array>
+
+    <string-array name="challan_related" tools:ignore="DuplicateDefinition">
+        <item>Select Service</item>
+        <item>Challan Status</item>
+        <item>Challan Payment</item>
+        <item>Verify Payment Status</item>
+        <item>Print Challan</item>
+        <item>Print Receipt</item>
+    </string-array>
+
+
+    <string name="documents">Documents</string>
+    <string name="select_doc_type">Please Select Doc Type</string>
+    <string name="select_documents">Select Documents</string>
+    <string name="issuer">Issuer Designation</string>
+    <string name="doc_number">Document Number</string>
+    <string name="con_number">Contact Number</string>
+    <string name="d_i_d">Document Issue Date</string>
+    <string name="view_from_2">View Form 2</string>
+    <string name="view_form_one_a">View Form 1-A</string>
+    <string name="view_forms">View Froms</string>
+    <string name="view_fee_receipt">View Fee Receipt</string>
+
+    <string name="app_category">Applicant Category</string>
+
+    <string name="dl_inform">Driving Licence Information</string>
+    <string name="applicant_photo">Applicant Photo</string>
+    <string name="class_vehicle">Class of Vehicle</string>
+    <string name="dl_issue_date">DL Issue Date</string>
+    <string name="nt_valid_upto">NT Valid Upto</string>
+    <string name="issue_authority">Issue Authority</string>
+    <string name="tr_valid_upto">TR Valid UpTo</string>
+    <string name="submit_the_request_to">Submit the request to</string>
+    <string name="sel_rsn">Select Reason</string>
+    <string name="willing_to_donate">I am willing to donate my organ / tissue in case of death</string>
+    <string name="emergency_contact">Enter your emergency contact number</string>
+    <string name="no_input_req">No input required for this service accepted succesfully</string>
+    <string name="declaration">Declaration</string>
+    <string name="extract_dl_details">Details of Extract DL</string>
+    <string name="existing_address">Existing Address</string>
+    <string name="existing_current_address">Existing Current Address</string>
+    <string name="existing_permanent_address">Existing Permanent Address</string>
+    <string name="current_address_details">Current Address Details</string>
+    <string name="select_district">Select District</string>
+    <string name="select_taluka">Select Taluka</string>
+    <string name="select_v_t">Select Village/Town</string>
+    <string name="enter_h_d_f">Enter house/door/flat no.</string>
+    <string name="enter_s_l_p">Enter street/locality/police station</string>
+    <string name="enter_landmark">Enter landmark</string>
+    <string name="enter_pincode">Enter pincode</string>
+    <string name="same_as_curr_add">Same as new current address</string>
+    <string name="perm_add_det">Permanent Address Details</string>
+    <string name="enter_birth_place">Enter your birth place</string>
+    <string name="select_country">Select Country</string>
+    <string name="select_possport">Enter your passport no.</string>
+    <string name="select_possport_val">Select your passport validity</string>
+    <string name="enter_visa_number">Enter your visa no</string>
+    <string name="select_visa_val">Select your visa validity</string>
+    <string name="select_cov_val">Select COV Grades</string>
+    <string name="indian_amb">I am from Indian Embassy</string>
+    <string name="enter_indian_amb">Enter your indian embassy name</string>
+    <string name="enter_indian_amb_place">Enter your embassy place</string>
+    <string name="enter_indian_amb_number">Enter your foreign nation mobile no.</string>
+    <string name="download_ack">Download Acknowledgement</string>
+    <string name="save_as_image">Save as Image</string>
+    <string name="applicant_details">Applicant Details</string>
+    <string name="app_number">Application Number</string>
+    <string name="sdo_of">Son/Wife/Daughter of</string>
+    <string name="upload_req_documents">Upload Required Documents</string>
+    <string name="instructions">Instructions</string>
+    <string name="spec_ps">Specification of Photo &amp; Signature</string>
+    <string name="capture">Capture</string>
+    <string name="gallery">Gallery</string>
+    <string name="step1">Step 1 : Capture Photo: On clicking CAPTURE button, camera will be opened and after capturing the photo it will be displayed in the photo box.</string>
+    <string name="step2">Step 2 : Upload Signature: By clicking Gallery button, gallery will be opened and you will be able select the signature to upload, once select it will be displayed in the signature box.</string>
+    <string name="step3">Step 3 : Upload Photo &amp; Signature: By clicking Upload Photo and Signature button, captured photo and selected scanned signature will be uploaded.</string>
+    <string name="val_one">1) Photo Dimensions - will be auto adjusted.\n2) Signature Dimensions - Width 256 pixels x Height 64 pixels , Width 1.4 /3.5cm X Height 0.44/1.06cm (preferred).\n3) Size of these files should be between 10kb ~ 20kb.\n4) Allowed file types are - JPEG/JPG/jpeg/jpg."</string>
+    <string name="val_two">"Warning: Please upload clear photograph and signature, required for printing on licence. In case of failure, the application may get rejected by the RTO &amp; will require a fresh process."</string>
+    <string name="allow_file_types">Allow file types (JPEG/JPG/PDF) and Maximum File Size is 200KB.</string>
+    <string name="dl_det">Driving Licence Details</string>
+    <string name="dms_upload_doc">DMS\n(Upload Doc)</string>
+    <string name="app_booking">Appointment booking</string>
+    <string name="app_booking_successful">Appointment Booking Successful</string>
+    <string name="app_time">Appointment Time</string>
+    <string name="app_slip">View Appointment Slip</string>
+    <string name="booked">Booked</string>
+    <string name="holiday">Holiday</string>
+    <string name="yet_to_open">Yet to Open</string>
+    <string name="no_Details_are_avail">No Details are available</string>
+    <string name="kindly_enter_correct_Details">Kindly enter correct details</string>
+    <string name="rep_declaration">I hereby declare that to the best of my knowledge and select the particulars given above are true I declare that the facts stated above and information submitted are true and genuine to the best of my knowledge and belief.</string>
+    <string name="text_ok">"ok"</string>
+
+    <string name="dup_dl_not_allowed">"Issue of Duplicate DL Service is not allowed for your Driving Licence." + "\n" + "In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="enter_mobile_number">"Enter Mobile No."</string>
+    <string name="Proceed">"Proceed"</string>
+    <string name="dup_dl_not_allowed2">"Your driving licence is already expired, hence issue of Duplicate Driving License service is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="idp_dl_not_allowed">"International Driving Permit Service is not allowed for your Driving Licence. In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="idp_dl_not_allowed2">"Your driving licence is already expired, hence issue of International Driving Permit service is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="rep_dl_not_allowed">"Replacement of DL Service is not allowed for your Driving Licence. In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="rep_dl_not_allowed2">"Your driving licence is already expired, hence issue of DL Replacement Service is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="coa_dl_not_allowed">"Change of Address in DL Service is not allowed for your Driving Licence. In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="coa_dl_not_allowed2">"Your driving licence is already expired, hence Change of Address is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="skill_test_req">"As your DL is expired, a driving skill test will be required."</string>
+    <string name="dl_service_is_currently">"Your DL is valid hence DL Renewal Service is currently not allowed on your Driving Licence."</string>
+    <string name="unable_to_get_details">"Unable to get the detail, Please try after some time."</string>
+    <string name="please_enter_dl_details">"Kindly enter DL details"</string>
+    <string name="please_enter_bd">"Kindly enter birth date"</string>
+
+    <string name="please_select_rto">"Please select RTO"</string>
+    <string name="otp_resent">"OTP has been resent successfully"</string>
+    <string name="time_remaining">"Time Remaining"</string>
+    <string name="pls_enter_otp">"Please enter the OTP"</string>
+    <string name="pls_enter_valid_otp">"Please enter the valid OTP"</string>
+    <string name="pls_enter_term_conditions">"Please accept terms and conditions"</string>
+    <string name="unable_verifiy_otp">"Unable to Verify the OTP"</string>
+
+    <string name="lbl4">"Your Application has been submitted successfully. Please keep the acknowledgement with you for future reference."</string>
+    <string name="no_forms_available">No forms available for download.</string>
+    <string name="lbl3">" Your Application No. is : "</string>
+    <string name="download_from_14">Download Form14</string>
+    <string name="lbl1">"Application for "</string>
+    <string name="lbl2">"has been submitted successfully, please keep the Application No. and acknowledgement with you for future reference."</string>
+    <string name="form4_download">"Form 4-A is saved successfully in storage"</string>
+    <string name="form2_download">"Form 2 is saved successfully in storage"</string>
+    <string name="form1a_download">"Form 1-A is saved successfully in storage"</string>
+    <string name="esign">"Next process is E-Sign Document"</string>
+    <string name="are_you_want_to_proceed">Are you sure you want to proceed ?</string>
+    <string name="sel_app_category">Select Applicant Category</string>
+    <string name="sel_landmark">Select landmark</string>
+    <string name="enter_correct_pincode">Enter correct pin code</string>
+    <string name="sel_p_state">Please select permanent State</string>
+    <string name="sel_p_dis">Please select permanent District</string>
+    <string name="sel_p_tal">Please select permanent Taluka</string>
+    <string name="sel_p_lm">Please enter permanent Landmark</string>
+    <string name="sel_p_pin">Please enter pincode</string>
+    <string name="sel_pc_pin">Please enter correct pincode</string>
+    <string name="sel_vt">Select Village or Town</string>
+    <string name="attach_doc">Please attach the document</string>
+    <string name="doc_uploaded">Documents has been uploaded successfully.</string>
+    <string name="photo_uploaded">Photo and Signature has been uploaded successfully.</string>
+    <string name="you_can_upload">You can only upload file types (JPEG/JPG/PDF) and Maximum File Size is 200KB.</string>
+    <string name="enter_Reason">Please enter reason</string>
+    <string name="permission">Permission denied</string>
+    <string name="confirm_dec">Please confirm declaration.</string>
+    <string name="valid_emergency_con">Please enter your valid emergency contact number.</string>
+    <string name="dl_ll">DL/LL Service Appointment Details are Inserted Successfully</string>
+    <string name="prev_date">You can not select previous date</string>
+    <string name="sel_birth_con">Select Birth Country</string>
+    <string name="enter_passport">Enter Passport No</string>
+    <string name="enter_passport_val">Enter your Passport Validity</string>
+    <string name="enter_email">Enter email id</string>
+    <string name="enter_ver_date">Enter Date of Verification by the Embassy</string>
+    <string name="enter_ver_end">Enter Embassy Endorsement No</string>
+    <string name="enter_address">Enter your Address</string>
+    <string name="barr_reason">What is barred reason</string>
+    <string name="pdf_file_Save">Your PDF file is saved in Download -> mParivahan folder. Adobe Reader should be installed in your phone to view PDF file</string>
+    <string name="sel_doc_type">Select Document Type</string>
+    <string name="download_form_26">Download Form26</string>
+    <string name="download_From_28">Download Form28</string>
+    <string name="download_form_29">Download Form29</string>
+    <string name="download_form_30">Download Form30</string>
+    <string name="download_form_31">Download Form31</string>
+    <string name="download_form_32">Download Form32</string>
+    <string name="download_from_33">Download Form33</string>
+    <string name="download_form_34">Download Form34</string>
+    <string name="download_form_35">Download Form35</string>
+    <string name="download_form_36">Download Form36</string>
+    <string name="download_form_22">Download Form22</string>
+    <string name="vehicle_no_dlyyxx0000">Vehicle No. (DLYYXX0000)</string>
+    <string name="view_vehicle_details">View Vehicle details</string>
+    <string name="description">Description</string>
+    <string name="service_charges">Service Charges</string>
+    <string name="new_current_address">New Current Address</string>
+
+
+    <string name="new_permanent_address">New Permanent Address</string>
+    <string name="change_of_address_in_rc2">Change of Address In RC</string>
+    <string name="select_date">Select date</string>
+    <string name="house_no_and_street_name">House No. and Street name</string>
+    <string name="same_as_current_address">Same as Current Address</string>
+    <string name="vehicle_details">Vehicle Details</string>
+    <string name="pucc_details">PUCC Details</string>
+    <string name="financer_details">Financer Details</string>
+    <string name="permit_details">Permit Details</string>
+    <string name="permit_no">Permit No.</string>
+    <string name="permit_type">Permit Type</string>
+    <string name="permit_valid_from">Permit Valid From</string>
+    <string name="national_permit_no">National Permit No.</string>
+    <string name="national_permit_issued_by">National Permit Issued By</string>
+    <string name="national_permit_valid_upto">National Permit Valid Upto</string>
+    <string name="chasis_no_last5_digits">Chassis No. (Last 5 digits)</string>
+    <string name="enter_chassis_no">Enter chassis no.</string>
+    <string name="please_enter_aadhaar">Please enter your Aadhaar or VID (Virtual ID)</string>
+    <string name="enter_aadhaar_number">Enter Aadhaar Number</string>
+    <string name="faceless_services">The mentioned services are faceless and hence you need not visit RTO for the same.</string>
+    <string name="transfer_of_ownership">Transfer of Ownership</string>
+    <string name="transfer_of_ownership_seller">Transfer of Ownership
+(Seller)</string>
+
+    <string name="hypothecation_addition">Hypothecation Addition</string>
+    <string name="hypothecation_termination">Hypothecation Termination</string>
+    <string name="hypothecation_continuation">Hypothecation Continuation</string>
+    <string name="rc_particular">RC Particular</string>
+    <string name="no_objection_certificate_noc">No Objection Certificate (NOC)</string>
+    <string name="issue_of_duplicate_rc">Issue of Duplicate RC</string>
+    <string name="maker_name">Maker Name</string>
+    <string name="registration_date">Registration Date</string>
+    <string name="norms_description">Norms Description</string>
+    <string name="pucc_no">PUCC No.</string>
+    <string name="pucc_valid_upto">PUCC Valid Upto</string>
+    <string name="insurance_policy_no">Insurance Policy No.</string>
+    <string name="insurance_company_name">Insurance Company Name</string>
+    <string name="update_mobile_no">Update Mobile No.</string>
+    <string name="update_mobile_no_1">Update Mobile No</string>
+    <string name="enter_chasis_no">Enter chassis no.</string>
+    <string name="enter_engine_no">Enter engine no.</string>
+    <string name="dd_mm_yyyy">DD-MM-YYYY</string>
+    <string name="registration_upto_date">Registration Upto Date</string>
+    <string name="enter_aadhaar_no">Enter Aadhaar No.</string>
+    <string name="enter_name_as_per_aadhar">Enter Name (As per Aadhaar)</string>
+    <string name="enter_mobile_as_per_aadhar">Enter Mobile No. (As per Aadhaar)</string>
+    <string name="enter_new_mobile_no">Enter New Mobile No.</string>
+    <string name="enter_the_house_no">Enter the house no</string>
+    <string name="enter_the_village_town_city">Enter the Village/Town/City</string>
+    <string name="enter_the_landmark_police_station">Enter the Landmark/Police station</string>
+    <string name="enter_the_pincode">Enter the pincode</string>
+    <string name="finance_upto_date">Finance Upto Date</string>
+    <string name="hypothecation_option">Hypothecation option</string>
+    <string name="ncrb_clearance_no">NCRB Clearance No.</string>
+    <string name="enter_the_ncrb_clearance_no">Enter the NCRB Clearance No.</string>
+    <string name="transferee_name">Transferee Name</string>
+    <string name="enter_the_transferee_name">Enter the Transferee Name</string>
+
+    <string name="echallan_challan_number">Challan Number</string>
+    <string name="echallan_vehicle_number">Vehicle Number</string>
+    <string name="echallan_driving_licence_number">Driving Licence Number</string>
+    <string name="echallan_enter_chassis_number">Enter Chassis Number</string>
+    <string name="echallan_enter_engine_number">Enter Engine Number</string>
+    <string name="echallan_print_challan">Print Challan</string>
+
+
+    <string name="indian_lic">Indian Union Driving License</string>
+    <string name="validity_nt">Validity (NT)</string>
+    <string name="validity">Validity</string>
+    <string name="authority_sign">Issuing Authority Sign</string>
+    <string name="My_Virtual_RC">My Virtual RC</string>
+    <string name="My_Virtual_DL">My Virtual DL</string>
+    <string name="vehicle_related_service">Vehicle Related Services</string>
+
+
+    <string name="txt_md">My Transactions</string>
+    <string name="virtual_documents">Virtual Documents</string>
+    <string name="virtual_rc">Virtual RC</string>
+    <string name="no_doc">No Documents Available</string>
+
+    <string name="update_mobile">Update Mobile No.</string>
+    <string name="old_mobile">Old Mobile Number</string>
+    <string name="new_mobile">New Mobile No.</string>
+    <string name="enter_reason">Enter reason</string>
+    <string name="tr_valid">TR Valid Upto</string>
+    <string name="v_d_l_c">Virtual Driving Licence Certificate</string>
+    <string name="dr_lic_alert">Driving Licence Alerts</string>
+    <string name="virtual_dl">Virtual DL</string>
+    <string name="my_virtual_dl">My Virtual DL</string>
+    <string name="view_virtual_dl">View Virtual DL</string>
+    <string name="dl_search_txt">Driving licence Search</string>
+    <string name="tap_notify">We will notify you 30 days before the any validity expiry.</string>
+
+    <string name="rc_pert">RC Perticular</string>
+    <string name="i_o_dl">Issue of Duplicate DL</string>
+    <string name="rep_of_dl">Replacement of DL</string>
+    <string name="advisory_new">Advisory</string>
+    <string name="draft_not">Draft Notifications</string>
+    <string name="all_forms">All Forms</string>
+    <string name="v_r">Vehicle Recall</string>
+    <string name="v_reg">Vehicle Registration</string>
+    <string name="permit">Permit</string>
+    <string name="m_v_d">Motor Vehicles Dealer</string>
+    <string name="vehicle_registration">vehicle_registration</string>
+    <string name="black_list_status">Locked Status</string>
+    <string name="chassis_no_last_5_digits">Chassis No. (Last 5 Digits)</string>
+    <string name="engine_no_last_5_digits">Engine No. (Last 5 Digits)</string>
+    <string name="add_my_vehicle_s">Add My Vehicle(s)</string>
+    <string name="my_virtual_rc_s">My Virtual RC(s)</string>
+    <string name="virtual_registration_certificate">Virtual Registration Certificate</string>
+    <string name="enter_the_mobile_number">Enter the Mobile No.</string>
+    <string name="model_name2">Model Name</string>
+    <string name="challan_related_service">Challan Related Services</string>
+    <string name="mobile_correct_added">If the mobile no is not correct/added, Please click on update mobile no to update your mobile no</string>
+    <string name="friday_13_november">Friday 13, November</string>
+    <string name="selected_date">Selected Date</string>
+    <string name="download_appointment_receipt">Download Appointment Receipt</string>
+    <string name="blank">""</string>
+    <string name="please_wait_2"> </string>
+    <string name="please_Select_the_reason">Please select the reason</string>
+    <string name="please_enter_the_remark">Please enter the remark</string>
+    <string name="please_enter_the_valid_fir_no">Please enter the Valid FIR No.</string>
+    <string name="please_enter_fir_date">Please enter FIR date.</string>
+    <string name="please_enter_police_station">Please enter the police station</string>
+    <string name="are_you_sure_you_want_to_leave">Are you sure you want to leave?</string>
+    <string name="deletaccount">Are you sure you want to delete the account?</string>
+
+    <string name="please_enter_hypothentication_type">Please enter the Hypothecation Type</string>
+    <string name="please_enter_the_financer_name">Please enter the financer name</string>
+    <string name="please_enter_valid_house_no">Please enter the valid house no</string>
+    <string name="please_enter_village_town_city">Please enter the Village/Town/City</string>
+    <string name="please_select_the_state">Please select the state</string>
+    <string name="please_select_district">Please select the district</string>
+    <string name="please_enter_valid_pincode">Please enter the valid PinCode</string>
+    <string name="please_select_date">Please select the date</string>
+    <string name="unable_to_process_your_request">Unable to process your request.</string>
+    <string name="please_Select_hypothentication_option">Please select the Hypothecation option</string>
+    <string name="please_select_noc_reason">Please select the Noc Reason</string>
+    <string name="please_select_authority">Please select the Authority</string>
+    <string name="please_select_ncrb_no">Please select the NCRB No.</string>
+    <string name="please_enter_name">Please enter the name</string>
+    <string name="please_enter_valid_name">Please enter the valid name</string>
+
+
+    <string name="title_biometric_dialog">Biometrics</string>
+    <string name="text_description_biometrics_dialog">Use biometrics to continue.</string>
+    <string name="text_negative_button_biometric_dialog">Use other way</string>
+    <string name="message_success">Success</string>
+    <string name="message_no_support_biometrics">Device not support Biometrics</string>
+    <string name="message_no_hardware_available">No Hardware available</string>
+
+    <string name="error_hw_unavailable">The hardware is unavailable. Try again later.</string>
+    <string name="error_unable_to_process">The sensor was unable to process the current image.</string>
+    <string name="error_time_out">The current operation has been running too long and has timed out.</string>
+    <string name="error_no_space">The operation can\'t be completed because there is not enough device storage remaining.</string>
+    <string name="error_canceled">The operation was canceled by the user or because the biometric sensor is unavailable.</string>
+    <string name="error_lockout">The operation was canceled because the biometrics is locked out due to too many attempts. This occurs after 5 failed attempts, and lasts for 30 seconds.</string>
+    <string name="error_vendor">The operation failed due to a vendor-specific error.</string>
+    <string name="error_lockout_permanent">Wrong biometrics too many times. Use device credential to unlock.</string>
+    <string name="error_user_canceled">The user canceled the operation.</string>
+    <string name="error_no_biometrics">The Device does not have any biometrics enrolled.</string>
+    <string name="error_hw_not_present">The device does not have the required authentication hardware.</string>
+    <string name="error_no_device_credentials">The device does not have pin, pattern, or password set up.</string>
+    <string name="error_security_update_required">A security vulnerability has been discovered with one or more hardware sensors. The affected sensor(s) are unavailable until a security update has addressed the issue.</string>
+    <string name="error_unknown">Unknown error.</string>
+    <string name="message_user_app_authentication">Denied for Biometrics</string>
+    <string name="text_unlock">Unlock</string>
+    <string name="message_set_up_pattern">Set up PIN/Pattern/Password.</string>
+    <string name="title_device_lock">Device Lock</string>
+    <string name="title_set_up_device_lock">Set up Device lock.</string>
+    <string name="apply_for_duplicate_fitness_certificate">Apply for Duplicate Fitness Certificate</string>
+    <string name="apply_for_duplicate_permit_certificate">Apply for Duplicate Permit Certificate</string>
+    <string name="duplicate_permit_certificate">Duplicate Permit Certificate</string>
+    <string name="rc_surrender">RC Surrender</string>
+    <string name="compoundFee">Compounding Fee Payment</string>
+
+
+    <string name="notice_status">Notice Status</string>
+    <string name="notice_number">Notice No.</string>
+    <string name="enter_notice_number">Enter notice number</string>
+    <string name="please_enter_notice_no">Please enter notice no.</string>
+    <string name="enter_min_notice_no">Please enter minimum 5 char of notice number</string>
+    <string name="total_notice">Total Notice</string>
+    <string name="no_notice_found">No notice found</string>
+    <string name="total_notices">"Total Notices: "</string>
+    <string name="notice_details">Notice Detail</string>
+    <string name="rc_no">RC No.</string>
+    <string name="download_notice">Download Notice</string>
+    <string name="notice_no">Notice No.</string>
+    <string name="notice_date">Notice Date</string>
+    <string name="apply_for_rc_cancellation">Apply for RC Cancellation</string>
+
+
+    <string name="conductor_license_services">Conductor Licence Services</string>
+    <string name="conductor_driving_license">Enter Conductor Licence</string>
+    <string name="conductor_driving_license_number">Conductor Licence No.</string>
+    <string name="conductor_driving_license_numb">Conductor Licence No.</string>
+    <string name="enter_conductor_driving_license_number">Enter Conductor Licence No.</string>
+    <string name="pls_enter_conductor_driving_license_number">Please enter Conductor Licence Number</string>
+    <string name="personal_details">Personal Details</string>
+    <string name="licence_details">Licence Details</string>
+    <string name="doi">Date of Issue</string>
+    <string name="year">Year</string>
+    <string name="month">Month</string>
+    <string name="duration_stay">Duration of stay at present Address   <font color='#FF3F3F'>*</font></string>
+    <string name="mother_name">Mother Name  <font color='#FF3F3F'>*</font></string>
+    <string name="marr_Status">Marital Status    <font color='#FF3F3F'>*</font></string>
+    <string name="religion">Religion <font color='#FF3F3F'>*</font></string>
+    <string name="birthplace">Place of Birth  <font color='#FF3F3F'>*</font></string>
+    <string name="enterbirthplace">Enter Place of Birth</string>
+    <string name="category">Category   <font color='#FF3F3F'>*</font></string>
+    <string name="criminal_hist">Criminal History   <font color='#FF3F3F'>*</font></string>
+    <string name="confirm">Confirm</string>
+    <string name="enter_mother_name">Enter Mother Name</string>
+    <string name="details_for_duplicate_cl">Duplicate CL</string>
+    <string name="renewal_cl">Renewal of CL</string>
+    <string name="renewal_cl_app">Your Application has been submitting \n for renewal</string>
+
+    <string name="name_change_request">Change Name Request</string>
+    <string name="name_of_applicant">Name of Applicant</string>
+    <string name="enter_name_of_applicant">Enter name of applicant</string>
+    <string name="enter_relation_name">Enter Relation Name</string>
+    <string name="full_name_as_per_record">Full Name as per Record</string>
+    <string name="enter_full_name_as_per_record">Enter full name as per record</string>
+    <string name="transgender">Transgender</string>
+    <string name="age">Age (in Yrs)</string>
+    <string name="enter_age">Enter age</string>
+    <string name="birth_place_cl">Birth Place <font color='#FF3F3F'>*</font></string>
+    <string name="education_qualification">Education Qualification <font color='#FF3F3F'>*</font></string>
+    <string name="police_station_name">Police Station Name</string>
+    <string name="enter_police_station_name">Enter police station name</string>
+    <string name="enter_phone_no">Enter phone number</string>
+    <string name="alt_mobile_no">Alt. Mobile No.</string>
+    <string name="enter_alt_mobile_no">Enter alternate mobile number</string>
+    <string name="identification_mark_1">Identification Mark 1 <font color='#FF3F3F'>*</font></string>
+    <string name="enter_identification_mark_1">Enter identification mark</string>
+    <string name="identification_mark_2">Identification Mark 2 <font color='#FF3F3F'>*</font></string>
+    <string name="enter_app_name">Enter Applicant Name</string>
+    <string name="enter_father_name">Enter Father Name</string>
+
+    <string name="enter_appf_name">Enter First Name of Applicant</string>
+    <string name="enter_appm_name">Enter Middle Name of Applicant</string>
+    <string name="enter_appl_name">Enter Last Name of Applicant</string>
+
+    <string name="app_first_name">Applicant First Name</string>
+    <string name="app_middle_name">Applicant Middle Name</string>
+    <string name="app_last_name">Applicant Last Name</string>
+
+    <string name="first_name">First Name <font color='#FF3F3F'>*</font></string>
+    <string name="middle_name">Middle Name</string>
+    <string name="last_name">Last Name <font color='#FF3F3F'>*</font></string>
+    <string name="enter_first_name">Enter first name</string>
+    <string name="enter_middle_name">Enter middle name</string>
+    <string name="enter_last_name">Enter last name</string>
+    <string name="change_of_name">Change of Name</string>
+    <string name="duplicate_cl">Duplicate of CL</string>
+
+    <string name="reason_to_duplicate_cl">Reason to Apply Duplicate CL <font color='#FF3F3F'>*</font></string>
+    <string name="enter_reason_to_duplicate_cl">Enter Reason</string>
+
+    <array name="rel_status">
+        <item>Select Religion</item>
+        <item>Hindu</item>
+        <item>Muslim</item>
+        <item>Sikh</item>
+        <item>Christian</item>
+        <item>Other</item>
+    </array>
+
+    <array name="marr_status">
+        <item>Select Marital Status</item>
+        <item>Married</item>
+        <item>Un-married</item>
+    </array>
+
+
+    <array name="category_status">
+        <item>Select Category</item>
+        <item>General</item>
+        <item>SC</item>
+        <item>ST</item>
+        <item>OBC</item>
+    </array>
+
+
+    <array name="relation_status">
+        <item>Select Relation</item>
+        <item>Father Name</item>
+        <item>Mother Name</item>
+        <item>Husband Name</item>
+        <item>Guardian Name</item>
+    </array>
+
+    <array name="education_qualification">
+        <item>Select Education Qualification</item>
+        <item>Illiterate</item>
+        <item>Below 8TH</item>
+        <item>8TH Passed</item>
+        <item>10TH Standard or Equivalent</item>
+        <item>ITI/Certificate Course</item>
+        <item>10+2 Or Equivalent</item>
+        <item>Diploma in any discipline</item>
+        <item>Graduate in any medical sciences</item>
+        <item>Graduate in non medical sciences</item>
+        <item>Post graduate in non medical sciences</item>
+        <item>Post graduate diploma in any discipline</item>
+        <item>Post graduate in any medical sciences</item>
+        <item>M.Phil in any discipline</item>
+        <item>Doctorate in any discipline</item>
+        <item>Not Specified/NA</item>
+    </array>
+
+    <array name="criminal_history">
+        <item>Select Criminal History</item>
+        <item>Yes</item>
+        <item>No</item>
+    </array>
+
+
+    <string name="endor_to_drive">Endorsement to drive in Hill Region</string>
+    <string name="certificate_number">Certificate No.</string>
+    <string name="enter_certificate_number">Please enter certificate number</string>
+    <string name="enter_issue_date">Please enter issue date</string>
+    <string name="issued_by">Issued By</string>
+    <string name="valid_to_date">Valid To Date</string>
+    <string name="change_of_dob_dl">Change of Date of Birth</string>
+    <string name="enter_reason_manually">Enter Reason</string>
+
+    <string name="dob_change_not_allowed">"Change in Date of Birth Service is not allowed for your Driving Licence. In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="dob_change_expired">"Your driving licence is already expired, hence Change in Date of Birth Service is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="hill_region_not_allowed">"Endorsement to Drive in Hill Region Service is not allowed for your Driving Licence. In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="hill_region_expired">"Your Driving Licence is already expired, hence Endorsement to Drive in Hill Region Service is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+
+
+    <string name="first_aid_details">First Aid Details</string>
+    <string name="fa_issuing_institute_name">FA Issuing Institution Name <font color='#FF3F3F'>*</font></string>
+    <string name="enter_fa_issuing_institute_name">Enter FA issuing institution name</string>
+    <string name="certification_no">Certification No. <font color='#FF3F3F'>*</font></string>
+    <string name="enter_certification_no">Enter certification number</string>
+    <string name="place_of_issued">Place of Issued <font color='#FF3F3F'>*</font></string>
+    <string name="enter_place_of_issued">Enter place of issued</string>
+    <string name="is_it_permanent">Is it Permanent?</string>
+    <string name="medical_fitness_details">Medical Fitness Details</string>
+    <string name="fitness_certificate_no">Fitness Certificate No. <font color='#FF3F3F'>*</font></string>
+    <string name="enter_fitness_cert_no">Enter fitness certificate no</string>
+    <string name="doctor_name">Doctor Name <font color='#FF3F3F'>*</font></string>
+    <string name="enter_doc_name">Enter doctor name</string>
+    <string name="doc_reg_no">Registration Number of Doctor <font color='#FF3F3F'>*</font></string>
+    <string name="enter_doc_reg_no">Enter Registration No of Doctor</string>
+    <string name="clinic_name_place">Clinic Name and Place <font color='#FF3F3F'>*</font></string>
+    <string name="enter_clinic_name_place">Enter clinic name and place</string>
+    <string name="cl_declaration">I hereby declare that to the best of my knowledge and belief the particular given above are true.</string>
+    <string name="slot_date">Slot Date</string>
+    <string name="slot_time">Slot Time</string>
+
+    <string name="change_of_name_in_dl">Change of Name in DL</string>
+    <string name="name_dl_not_allowed">"Change Of Name in DL Service is not allowed for your Driving Licence." + "\n" + "In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="change_name_not_allowed">"Your Driving Licence is already expired, hence Change Of Name in DL service is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+
+    <string name="ll_driving_license_number">Learning Licence No.</string>
+    <string name="ll_driving_license_numb">Learning Licence No.</string>
+    <string name="enter_ll_driving_license_number">Enter Learning Licence No.</string>
+    <string name="enter_ll_driving_license">Enter Learning Licence</string>
+
+    <string name="enter_valid_3_first_name">Please enter minimum 3 characters of first name</string>
+    <string name="enter_valid_3_last_name">Please enter minimum 3 characters of last name</string>
+
+    <string name="enter_valid_rel_3_first_name">Please enter minimum 3 characters of relative first name</string>
+    <string name="enter_valid_rel_3_last_name">Please enter minimum 3 characters of relative last name</string>
+    <string name="enter_valid_3_full_name">Please enter minimum 3 characters in full name</string>
+
+    <string name="enter_valid_first_name">Enter valid first name</string>
+    <string name="enter_valid_last_name">Enter valid last name</string>
+    <string name="select_relation">Please select relation</string>
+    <string name="rel_first_name">Please enter relative first name</string>
+    <string name="rel_valid_first_name">Please enter valid relative first name</string>
+    <string name="rel_last_name">Please enter relative last name</string>
+    <string name="rel_valid_last_name">Please enter valid relative last name</string>
+    <string name="valid_place">Please enter valid birth place</string>
+    <string name="select_religion">Please select religion</string>
+    <string name="select_education">Please select education</string>
+    <string name="select_bg">Please blood group</string>
+    <string name="enter_identification_mark_2">Enter identification mark 2</string>
+    <string name="enter_valid_identification_mark_2">Enter valid identification mark 2</string>
+    <string name="enter_valid_identification_mark_1">Enter valid identification mark 1</string>
+
+    <string name="enter_institute_name">Please enter institution name</string>
+    <string name="enter_valid_institute_name">Please enter valid institution name</string>
+    <string name="enter_certificate_name">Please enter certificate number</string>
+    <string name="enter_valid_certificate_name">Please enter valid certificate number</string>
+    <string name="place_of_issue">Please enter place of issued</string>
+    <string name="valid_place_of_issue">Please enter valid place of issued</string>
+    <string name="valid_cert_number">Please enter valid fitness certification number</string>
+    <string name="enter_doctor_name">Please enter doctor name</string>
+    <string name="valid_enter_doctor_name">Please enter valid doctor name</string>
+    <string name="doc_reg_number">Please enter registration number of doctor</string>
+    <string name="valid_doc_reg_number">Please enter valid registration number of doctor</string>
+    <string name="clinic_name">Please enter clinic name</string>
+    <string name="valid_clinic_name">Please valid enter clinic name</string>
+    <string name="confirm_declaration">Please confirm declaration</string>
+
+    <string name="new_name">New Name</string>
+    <string name="coi">Conductor Licence Information</string>
+
+    <string name="view_cl_details"><u>View CL Details</u></string>
+    <string name="state_rto">Select State &amp; RTO</string>
+
+
+    <string name="pls_enter_learner_driving_license_number">Please enter Learner Licence Number</string>
+    <string name="reason_to_duplicate_ll">Reason to Apply Duplicate LL <font color='#FF3F3F'>*</font></string>
+    <string name="view_ll_details">View LL Details</string>
+    <string name="ll_information">Learner Licence Information</string>
+    <string name="ll_holder_name">Learner Licence Holder Name</string>
+    <string name="blood_group_text">Blood Group</string>
+    <string name="ll_issue_date">LL Issue Date</string>
+    <string name="mobile_number_txt">Mobile No.  <font color='#FF3F3F'>*</font></string>
+    <string name="dob_txt">Date of Birth  <font color='#FF3F3F'>*</font></string>
+    <string name="enter_mobile_number_hint">Enter mobile number</string>
+    <string name="enter_alt_mobile_number_hint">Enter alternative mobile number</string>
+    <string name="institute_name">Enter institution name</string>
+    <string name="issue_date_hint">Enter issue date</string>
+    <string name="reg_num_hint">Enter registration number</string>
+    <string name="full_name_txt">Full Name as per Records <font color='#FF3F3F'>*</font></string>
+    <string name="enter_full_name">Please enter full name</string>
+    <string name="enter_valid_full_name">Please enter valid full name</string>
+    <string name="pls_enter_valid_reason">Please enter valid reason</string>
+    <string name="police_station_txt">Police Station  <font color='#FF3F3F'>*</font></string>
+    <string name="reupload">Re Upload</string>
+    <string name="no_detals_avaliable">No details available</string>
+    <string name="app_for_ll">Application for Learner Licence</string>
+    <string name="rto_ll">RTO <font color='#FF3F3F'>*</font></string>
+    <string name="submit_via_aadhaar_authentication">Submit via Aadhaar Authentication</string>
+    <string name="submit_without_aadhaar_authentication">Submit without Aadhaar Authentication</string>
+    <string name="applicant_mobile_no">Applicant Mobile No.<font color='#FF3F3F'>*</font></string>
+    <string name="present_address_sarthi">Present address</string>
+    <string name="taluka_block_sarthi">Taluka / Block/ Sub-Division<font color='#F50A16'> *</font></string>
+    <string name="landmark_sarthi">Location/Landmark (Address 3)<font color='#F50A16'> *</font></string>
+    <string name="permanent_address_sarthi">Permanent address</string>
+    <string name="select_taluka_sarthi">Select Taluka/ Block/ Sub-Division</string>
+    <string name="duration_stay_sarthi">Duration of stay at Present Address</string>
+    <string name="issue_authority_ll">Issue Authority</string>
+    <string name="issue_authority_sarthi">Issue Authority</string>
+    <string name="from_date_ll">From Date</string>
+    <string name="to_date_ll">To Date</string>
+    <string name="name_of_applicant_ll">Name of the Applicant <font color='#FF3F3F'>*</font></string>
+    <string name="full_name_as_per_record_ll">Full Name as per Record <font color='#FF3F3F'>*</font></string>
+    <string name="relation_ll">Relation <font color='#FF3F3F'>*</font></string>
+    <string name="gender_ll">Gender <font color='#FF3F3F'>*</font></string>
+    <string name="birthplace_ll">Place of Birth <font color='#FF3F3F'>*</font></string>
+    <string name="country_birth_ll">Country of Birth <font color='#FF3F3F'>*</font></string>
+    <string name="education_qualification_ll">Qualification <font color='#FF3F3F'>*</font></string>
+    <string name="emergency_mob_number_ll">Emergency Mobile No.</string>
+    <string name="id_marks_ll">Identification marks</string>
+    <string name="vehicle_explaination">Explanation : Please read the following instructions carefully before selecting class of vehicles.</string>
+    <string name="non_transport_explaination">1. <font color='#F50A16'>Non - Transport Vehicles </font>include Motor Cycle with or without sidecar for personal use, Mopeds, Three Wheeled vehicles for personal use,Motor Car for personal use, Fork Lift, etc.</string>
+    <string name="transport_explaination">2. <font color='#F50A16'>Transport vehicle </font>includes a public service vehicle, a goods carriage, an educational institution bus or private service vehicle.</string>
+    <string name="light_vehicle_explaination">3. <font color='#F50A16'> Light motor vehicle </font>includes a transport vehicle or omnibus the gross vehicle weight of either of which or a motor car or tractor or road-roller the unladen weight of any of which, does not exceed 7,500 kilograms.</string>
+    <string name="medium_vehicle_explaination">4. <font color='#F50A16'>Medium goods vehicle </font>includes any goods carriage other than a light motor vehicle or a heavy goods vehicle.</string>
+    <string name="heavy_vehicle_explaination">5. <font color='#F50A16'> Heavy goods vehicle </font>includes any goods carriage the gross vehicle weight of which, or a tractor or a roadroller the unladen weight of either of which, exceeds 12,000 kilograms.</string>
+    <string name="same_as_present_add">Same as present address</string>
+    <string name="enter_mobile_no_sarthi">Enter Mobile No.</string>
+    <string name="dob_sarthi">Date of birth<font color='#F50A16'> *</font></string>
+    <string name="first_name_sarthi">First Name</string>
+    <string name="middle_name_sarthi">Middle Name</string>
+    <string name="last_name_sarthi">Last Name</string>
+    <string name="new_full_name">New Full Name</string>
+    <string name="age_sarthi">Age</string>
+    <string name="or_sarthi">Or</string>
+    <string name="class_of_vehicle_for_which_training_taken">Class of Vehicle for which training taken</string>
+    <string name="blood_group_sarthi">Blood group<font color='#FF3F3F'>*</font></string>
+    <string name="landline_number_sarthi">Landline No.</string>
+    <string name="select_class_of_vehcile">Select class of vehicle(s)</string>
+    <string name="selected_following_learner_class">You have selected following class of vehicle(s)</string>
+    <string name="applicant_trained_from_driving_school">Applicant trained from driving school (Please tick if YES)</string>
+    <string name="disqualified_licence">I have been Convicted/disqualified/my Licence was Cancelled/suspended/my Licence was revoked ?</string>
+    <string name="state_wise_driving_school">State wise driving school list</string>
+    <string name="enrollment_no">Enrollment No.</string>
+    <string name="enter_enrollment_no">Please enter enrollment no.</string>
+    <string name="enrollment_date">Enrollment Date</string>
+    <string name="enter_enrollment_date">Please enter enrollment date</string>
+    <string name="certificate_no">Certificate No.</string>
+    <string name="certificate_date">Certificate Date</string>
+    <string name="enter_certificate_date">Please enter certificate date</string>
+    <string name="trained_from">Trained From</string>
+    <string name="enter_trained_from">Please enter trained from</string>
+    <string name="trained_to">Trained To</string>
+    <string name="enter_trained_to">Please enter trained to</string>
+    <string name="fill_form_1"><u><b>Fill-up self declaration Form 1 </b></u></string>
+    <string name="issue_date_sarthi">Issue date</string>
+    <string name="from_date">From date</string>
+    <string name="to_date">To date</string>
+    <string name="self_declartion">I here by declare that to the best of my knowledge and belief the particulars given above are true</string>
+
+    <string name="edit_appl_ll">Edit Application</string>
+    <string name="full_name_cancel">Full Name</string>
+
+    <string name="error_first_name">Please enter first name</string>
+    <string name="error_valid_first_name">Please enter valid first name</string>
+    <string name="error_last_name">Please enter last name</string>
+    <string name="error_valid_last_name">Please enter valid last name</string>
+    <string name="error_select_relation">Please select relation</string>
+    <string name="error_first_name_rel">Please enter first name of relative person</string>
+    <string name="error_valid_first_name_rel">Please enter valid first name of relative person</string>
+    <string name="error_last_name_rel">Please enter last name of relative person</string>
+    <string name="error_valid_last_name_rel">Please enter valid last name of relative person</string>
+    <string name="error_place_of_birth">Please enter place of birth</string>
+    <string name="error_select_country">Please select country</string>
+    <string name="error_select_education_qual">Please select education qualification</string>
+    <string name="error_select_blood_group">Please select blood group</string>
+    <string name="error_identification_mark_1">Please enter identification mark 1</string>
+    <string name="error_identification_mark_2">Please enter identification mark 2</string>
+    <string name="error_alt_mobile_no">Please enter valid alternate mobile number</string>
+    <string name="error_gender">Please select gender</string>
+    <string name="error_valid_full_name">Please enter full name</string>
+    <string name="error_age">Please select dob above 18 years</string>
+    <string name="error_emergency_no">Please enter valid emergency mobile no.</string>
+    <string name="cl_details">CL Details</string>
+    <string name="ll_details">LL Details</string>
+
+
+    <string name="required_document">Required Document</string>
+    <string name="authorization_details">Authorization Details</string>
+    <string name="previous_permit_no">Previous Permit No.</string>
+    <string name="enter_previous_permit_no">Enter Previous Permit No.</string>
+    <string name="previous_registration_no">Previous Registration No.</string>
+    <string name="enter_previous_registration_no">Enter Previous Registration No.</string>
+    <string name="previous_authorization_order_no">Previous Authorization/Order No.</string>
+    <string name="enter_previous_authorization_order_no">Enter Previous Authorization/Order No.</string>
+    <string name="previous_authorization_form">Previous Authorization Form</string>
+    <string name="enter_previous_authorization_form">Enter Previous Authorization Form</string>
+    <string name="previous_authorization_upto">Previous Authorization Upto</string>
+    <string name="enter_previous_authorization_upto">Enter Previous Authorization Upto</string>
+    <string name="previous_issuing_date">Previous Issuing Date</string>
+    <string name="enter_previous_issuing_date">Enter Previous Issuing Date</string>
+    <string name="period_details">Period Details</string>
+    <string name="authorization_upto">Authorization Upto</string>
+    <string name="allotment_office">Allotment Office</string>
+    <string name="enter_allotment_office">Enter Allotment Office</string>
+    <string name="enter_authorization_upto">Enter Authorization Upto</string>
+    <string name="rc_cancellation_date">RC Cancellation Date</string>
+    <string name="rc_cancellation">RC Cancellation</string>
+    <string name="rc_release">RC Release</string>
+
+
+    <string name="release_details">Release Details</string>
+    <string name="release_date">Release Date</string>
+    <string name="file_reference_no">File Reference No.</string>
+    <string name="approved_by">Approved By</string>
+    <string name="apply_for_rc_surrender">Apply for RC Surrender</string>
+    <string name="optional_details">Optional details</string>
+    <string name="fitness_certificate">Fitness certificate</string>
+    <string name="applying_for_tax_exemption">Applying for Tax Exemption</string>
+    <string name="checkpost_receipt_status">CheckPost Receipt Status</string>
+    <string name="receipt_number">Receipt Number</string>
+    <string name="checkpost_receipt_details">Checkpost Receipt Details</string>
+    <string name="tax_from">Tax From</string>
+    <string name="payment_status">Payment Status</string>
+
+    <string name="service_withdrawn">Service Withdrawn</string>
+    <string name="transaction_applied">Transaction Applied</string>
+    <string name="cov_applied">Cov Applied</string>
+    <string name="confirmation">Confirmation</string>
+    <string name="applied_cov">Applied COV:</string>
+    <string name="service_withdrawn_msg">You have selected following services for withdrawn.</string>
+
+    <string name="enter_adhar_vid">Please enter your AADHAR or VID (Virtual ID)</string>
+    <string name="enter_vid">Enter your Id No.</string>
+    <string name="current_status">Current Status : </string>
+    <string name="selected_covs">Selected Cov(s)</string>
+
+    <string name="driving_school_details">Driving School Details</string>
+    <string name="cov">COV</string>
+    <string name="driving_school_name">Driving School Name</string>
+    <string name="ll_no">LL Number :</string>
+    <string name="old_ll_no">Old LL Number :</string>
+    <string name="covs">COVs :</string>
+    <string name="equ_covs">Equivalent COVs :</string>
+    <string name="expire_on">Expires On :</string>
+    <string name="select_d_school">Select driving school</string>
+    <string name="identification_mark">Identification Mark <font color='#FF3F3F'>*</font></string>
+    <string name="certificate_date_error">Certificate date should be greater than the Enrollment date.</string>
+    <string name="training_date_error">Training to date should be greater than the training from date.</string>
+    <string name="add_driving_school"><u>Applicant trained from driving school (Click here to add)</u></string>
+    <string name="save_add_more">Save &amp; Add more</string>
+    <string name="please_select_vehicle_class">Please select one vehicle class</string>
+    <string name="relative_name">Relative Name</string>
+    <string name="uploaded_doc_list">Uploaded Document List</string>
+    <string name="proof">Proof</string>
+    <string name="doc_name">Document Name</string>
+    <string name="period_mode">Period Mode</string>
+    <string name="period">Period</string>
+    <string name="valid_from_date">Valid From Date</string>
+    <string name="travel_from">Travel From</string>
+    <string name="travel_upto">Travel Upto</string>
+    <string name="nature_of_goods_to_be_carried">Nature of Goods to be Carried</string>
+    <string name="goods">Goods</string>
+    <string name="goods_details_if_goods_is_other_please_mention_here">Goods Details (if Goods is \'OTHER\' Please mention here.)</string>
+    <string name="goods_details">Goods Details</string>
+    <string name="route_description">Route Description</string>
+    <string name="purpose_of_journey">Purpose of Journey</string>
+    <string name="route_length">Route Length</string>
+    <string name="services_types">Services Types</string>
+    <string name="add_passanger_list">Add Passanger List</string>
+    <string name="view_added_passanger">View Added Passanger</string>
+    <string name="valid_upto_date">Valid Upto Date</string>
+    <string name="vehicle_no_xxxxxxxx">Vehicle No: XXXXXXXX</string>
+    <string name="previous_permit_details">Previous Permit Details</string>
+    <string name="enter_permit_valid_upto">Enter Permit Valid Upto</string>
+    <string name="permit_category">Permit Category</string>
+    <string name="yearly_mode">Mode</string>
+    <string name="services_type">Services Type</string>
+    <string name="goods_detail_if_goods_is_other_please_mention_here">Goods detail(if goods is \'OTHER\' please mention here)</string>
+    <string name="area_details">Area Details</string>
+    <string name="other_area">Other Area</string>
+    <string name="area_selected">Area Selected</string>
+    <string name="parking_place">Parking place</string>
+    <string name="enter_parking_place">Enter parking place</string>
+    <string name="enter_purpose_of_journey">Enter purpose of journey</string>
+    <string name="within_gujarat">Within Gujarat</string>
+    <string name="chassis_no_full">Chassis No.(Full)</string>
+    <string name="engine_no_full">Engine No.(Full)</string>
+    <string name="nominee_name">Nominee Name</string>
+    <string name="enter_nominee_name">Enter Nominee Name</string>
+    <string name="relation_with_nominee">Relation with Nominee</string>
+    <string name="nomination_date">Nomination Date</string>
+    <string name="miscellaneous_fee_to_be_paid">Miscellaneous fee to be paid</string>
+    <string name="enter_fee_amount">Enter Fee Amount</string>
+    <string name="enter_fine_amount">Enter Fine Amount</string>
+    <string name="note_please_enter_the_fee_details_to_be_paid">Note ! Please enter the fee details to be paid.</string>
+    <string name="sleeper_capacity">Sleeper Capacity</string>
+    <string name="no_of_cylinders">No of Cylinders</string>
+    <string name="unladen_weight_kg">Unladen Weight(Kg)</string>
+    <string name="laden_weight_kg">Laden Weight(Kg)</string>
+    <string name="horse_power">Horse Power</string>
+    <string name="fuel">Fuel</string>
+    <string name="wheelbase">Wheelbase</string>
+    <string name="cubic_capacity">Cubic Capacity</string>
+    <string name="ac_fitted">AC Fitted</string>
+    <string name="audio_fitted">Audio Fitted</string>
+    <string name="video_fitted">Video Fitted</string>
+    <string name="height_mm">Height(mm)</string>
+    <string name="length_mm">Length(mm)</string>
+    <string name="width_mm">Width(mm)</string>
+    <string name="acknowlegement_no">Acknowlegement No</string>
+    <string name="reserve_emd_price">Reserve/EMD Price</string>
+    <string name="final_auction_price">Final Auction Price</string>
+    <string name="booking_date">Booking Date</string>
+    <string name="allotment_type">Allotment Type</string>
+    <string name="enter_receipt_no">Enter Receipt No.</string>
+    <string name="fancy_no">Fancy no</string>
+    <string name="acknowledgement_no">Acknowledgement No.</string>
+    <string name="enter_acknowledgement_no">Enter Acknowledgement No.</string>
+    <string name="vehcile_type">Vehicle Type</string>
+    <string name="chasis_no">Chassis No.</string>
+    <string name="for_state">For State</string>
+    <string name="enter_receipt_number">Enter Receipt Number</string>
+    <string name="total_checkpost_status">Total Checkpost Status</string>
+    <string name="no_checkpost_receipt_found">No Checkpost Receipt Found</string>
+    <string name="select_state_name">Select State Name</string>
+
+    <!-- kotlin changes 3rd may   -->
+    <string name="alteration_of_vehicle">Alteration Of Vehicle</string>
+    <string name="altVh_PlsEnterbodyType">Please enter Body Type</string>
+    <string name="altVh_PlsEnterseatCap">Please enter Seating Capacity</string>
+    <string name="altVh_PlsEnterstandCap">Please enter Standing Capacity</string>
+    <string name="altVh_PlssleeperCap">Please enter Sleeper Capacity</string>
+    <string name="altVh_PlsEnternoCylnd">Please enter Number of Cylinders</string>
+    <string name="altVh_PlsEnterUnladenWght">Please enter Unladen Weight(Kg)</string>
+    <string name="altVh_PlsEnterLadenWght">Please enter Laden Weight(Kg)</string>
+    <string name="altVh_PlsEnterHorsePower">Please enter Horse Power</string>
+    <string name="altVh_PlsEnterFuel">Please select Fuel</string>
+    <string name="altVh_PlsEnterColor">Please enter Color</string>
+    <string name="altVh_PlsEnterWhlbase">Please enter Wheelbase</string>
+    <string name="altVh_PlsEnterCubicCap">Please enter Cubic Capacity</string>
+    <string name="altVh_PlsEnterAcFitted">Please select AC Fitted</string>
+    <string name="altVh_PlsEnterAudioFitted">Please select Audio Fitted</string>
+    <string name="altVh_PlsEnterVideoFitted">Please select Video Fitted</string>
+    <string name="altVh_PlsEnterHeigthmm">Please enter Height</string>
+    <string name="altVh_PlsEnterLengthmm">Please enter Length</string>
+    <string name="altVh_PlsEnterWidthmm">Please enter Width</string>
+
+    <string name="please_selecr_State">Please Select State</string>
+    <string name="please_enter_rcpt_no">Please enter receipt number</string>
+    <string name="please_enter5_char_rcpt_no">Please enter minimum 5 char of receipt number</string>
+    <string name="please_enter5_char_vehicle_no">Please enter minimum 5 char of vehicle number</string>
+    <string name="please_enter_ack_no">Please enter valid Acknowlegement No.</string>
+    <string name="please_enter_4_digit_reg_no">Please enter last 4 digit of Registration no.</string>
+    <string name="no_data_found">No Data Found...</string>
+    <string name="please_enter_valid_recpt_no">Please enter valid Receipt No.</string>
+    <string name="pdf_not_found">pdf not found</string>
+    <string name="label_went_wrong">something went wrong</string>
+    <string name="please_enter_fee_amount">Please enter fee amount</string>
+    <string name="please_enter_fine_amount">Please enter fine amount</string>
+    <string name="please_enter_total_amount">Please enter total amount</string>
+    <string name="please_enter_valid_reg">Please enter the valid reg no</string>
+    <string name="please_enter_valid_chaissis_no">Please enter the valid chassis no</string>
+    <string name="please_enter_valid_engine_no">Please enter the valid engine no</string>
+    <string name="please_enter_valid_reg_date">Please enter the valid registration date</string>
+    <string name="please_enter_valid_reg_upto_date">Please enter the valid registration upto date</string>
+    <string name="no_details_found">No details found</string>
+    <string name="please_select_nomination_date">Please select the nomination date</string>
+    <string name="please_select_nature_of_goods">Please select Nature of Goods to be carried</string>
+    <string name="please_select_goods">Please select Goods</string>
+    <string name="please_enter_goods_details">Please enter goods details</string>
+    <string name="please_select_the_area">Please select the area</string>
+    <string name="enter_release_date">Enter Release Date</string>
+    <string name="enter_file_reference_number">Enter File Refernce Number</string>
+    <string name="enter_approved_by">Enter Approved By</string>
+    <string name="pls_select_temp_period_mode">Please select Period Mode</string>
+    <string name="please_select_the_period">Please select the Period</string>
+    <string name="please_select_form_date">Please select the From Date</string>
+    <string name="please_enter_travel_from">Please enter the Travel From</string>
+    <string name="please_enter_travel_upto">Please enter the Travel UpTo</string>
+    <string name="please_select_nature_good">Please select Nature of Goods</string>
+    <string name="please_enter_valid_route_desc">Please enter valid Route Description</string>
+    <string name="please_select_purpose_of_journey">Please select Purpose of Journey</string>
+    <string name="please_enter_route_length">Please enter Route Length</string>
+    <string name="please_select_service_type">Please select Service Type</string>
+    <string name="please_add_passanger">Please Add Passanger</string>
+    <string name="pls_enter_rc_cancallation_date">Please enter the RC Cancellation date</string>
+    <string name="please_enter_reason">Please enter the reason</string>
+    <string name="please_enter_rc_serial_no">Please enter the RC Serial No.</string>
+    <string name="please_enter_fitness_certificate_no">Please enter the Fitness Certificate No.</string>
+    <string name="please_enter_permit_no">Please enter the Permit No.</string>
+    <string name="please_select_tax_exemption">Please Select the Tax Exemption</string>
+    <string name="to_validation_purpose">Please select purpose</string>
+    <string name="to_validation_ownershipType">Please select ownership type</string>
+    <string name="to_validation_newOwnerCat">Please select new owner category</string>
+    <string name="to_validation_newOwnerName">Please enter new Owner name</string>
+    <string name="please_enter_father_husband_name">Please enter Father/Husband name</string>
+    <string name="to_validation_saleAmount">Please enter Sale Amount</string>
+    <string name="please_enter_valid_sale_amount">Please enter the valid Sale Amount</string>
+    <string name="to_validation_saleDate">Please enter sale date</string>
+    <string name="label_log_entr_valid_email">Please enter the valid email Id</string>
+    <string name="please_enter_house_no_street_name">Please enter House No. and Street Name</string>
+    <string name="please_enter_current_village_town_city">Please enter Current Village/Town/City</string>
+    <string name="please_enter_current_landmark_police_station">Please enter Current Landmark/Police Station</string>
+    <string name="please_enter_current_pin_code">Please enter Current Pin Code</string>
+    <string name="please_select_current_state">Please select Current State</string>
+    <string name="please_select_current_district">Please select Current District</string>
+    <string name="please_enter_permanent_village_town_city">Please enter Permanent Village/Town/City</string>
+    <string name="please_enter_permanent_landmark_police_station">Please enter Permanent Landmark/Police Station</string>
+    <string name="please_enter_permanent_pin_code">Please enter Permanent Pin Code</string>
+    <string name="select_pstate">Please select Permanent State</string>
+    <string name="select_pdistrict">Please select Permanent District</string>
+    <string name="to_validation_nomineeName">Please enter Nominee Name</string>
+    <string name="to_validation_nomineeRelation">Please select Relation with Nominee</string>
+    <string name="to_validation_nomineeDOB">Please enter nominee Date of Birth</string>
+    <string name="add_nominee_detail_s">Add Nominee Detail\'s</string>
+    <string name="select_relation_with_nominee">Select Relation With Nominee</string>
+    <string name="nominee_date_of_birth">Nominee Date Of Birth</string>
+    <string name="enter_nominee_date_of_birth">Enter Nominee Date Of Birth</string>
+
+
+    <string name="calculate_tax_details">Calculate Tax Details</string>
+    <string name="select_no_of_m_y_q">Select No.of M/Y/Q</string>
+    <string name="owner_current_tax_details">Owner &amp; Current Tax Details</string>
+    <string name="are_you_sure_you_want_to_calcualte">Are you sure want to Calculate?</string>
+    <string name="are_you_sure_you_want_to_make_payment">Are you sure want to make Payment?</string>
+    <string name="unable_to_calculate_the_tax">Unable to calculate the Tax, Please try after some times</string>
+    <string name="mv_tax">MV Tax</string>
+    <string name="user_charges">User Charges</string>
+    <string name="transaction_charges">Transaction Charges</string>
+
+    <string name="other_services">Other services</string>
+
+    <string name="yearly_Validation">Selected period should not be more than 5 year</string>
+    <string name="monthly_Validation">Selected period should not be more than 60 Months</string>
+    <string name="quaterly_Validation">Selected period should not be more than 20 Quarterly</string>
+    <string name="dl_services">DL Services</string>
+    <string name="multi_string_serial">1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.</string>
+
+
+    <string name="sarthi_mobile_no">Mobile No.</string>
+    <string name="ll_identification_mark_1">Identification Mark 1</string>
+    <string name="ll_identification_mark_2">Identification Mark 2</string>
+    <string name="ll_birthplace">Place of Birth</string>
+    <string name="learner_licence_no">Learner Licence No.</string>
+    <string name="enter_ll_license_number">Enter Learner Licence No.</string>
+    <string name="applicant_mobile_as_per_aadhaar">Applicant Mobile No. (As per Aadhaar)</string>
+    <string name="applicant_aadhaar_mobile_error">Please enter correct aadhaar mobile no</string>
+    <string name="aadhaar_otp_sent_registe">OTP has been sent to your aadhaar linked mobile no</string>
+    <string name="agree_with_adhar_terms">I have read an agree with the <font color="#008ed8"><b><u>Aadhaar based e-KYC consent</u></b></font></string>
+    <string name="please_submit_form1">Please submit Form 1</string>
+
+    <string name="usbdebug">
+        "<li>You have enabled USB debugging or Developer options in your phone. Please disable Developer options or USB debugging to enjoy NextGen mParivahan services. Steps to disable USB debugging on an Android device:
+</li>\n\n
+        <li>1. Open the Settings app on your Android device</li>\n
+        <li>2. Scroll down and tap on "Developer options" and toggle it off to disable it</li>\n
+        <li>3. Scroll down to find "USB debugging" and toggle it off to disable it, If you are prompted with a warning message, read it carefully and tap on "OK" to disable USB debugging.</li>\n
+    </string>
+
+
+    <string name="relation_name">Relation Name</string>
+    <string name="address_details">Address Details</string>
+    <string name="locality">Locality</string>
+    <string name="country">Country</string>
+    <string name="confirm_new_mob">Confirm New Mobile No.</string>
+    <string name="enter_confirm_new_mob">Enter confirm new mobile number</string>
+    <string name="same_mobile_number">Mobile Number and Confirm Mobile Number should be same</string>
+    <string name="same_mobile_no">New Mobile Number and Aadhaar Mobile Number must be same</string>
+    <string name="street_name">Street Name</string>
+    <string name="house_no">House No.</string>
+    <string name="state_new">State</string>
+    <string name="enter_vid_number">Enter VID Number</string>
+    <string name="vid_bases_ekyc">VID based e-KYC consent</string>
+    <string name="aadhar_bases_ekyc">Aadhaar based e-KYC consent</string>
+    <string name="minimum_dl_number">Please enter minimum 10 characters of DL number</string>
+
+    <string name="agree_with_vid_terms">I have read and agree to VID based e-KYC consent</string>
+    <string name="delete_account">Delete My Account</string>
+    <string name="deleting_account">Deleting your account will:</string>
+    <string name="delete_account_info">Delete your account info</string>
+    <string name="delete_virtual_rc_dl">The account will be deleted from NextGen mParivahan </string>
+    <string name="delete_transaction_history">Delete your all Transactions history</string>
+
+    <string name="authorize_camp_txt">Following are the authorized License Processing Centers(LPC)/RTO-Camps for issue of Learner License.\nKindly select anyone</string>
+    <string name="camp_address_txt">College/Camp/Sewa kendra Address</string>
+    <string name="camp_service_type_txt">Service Type</string>
+    <string name="camp_kendra_name_txt">College or Camp or Sewa Kendra Name</string>
+    <string name="camp_start_date">Start Date</string>
+    <string name="camp_end_date">End Date</string>
+
+    <string name="view_form_one">View Form 1</string>
+    <string name="form_one">Form 1</string>
+    <string name="form1_download">"Form 1 is saved successfully in storage"</string>
+    <string name="accused_name">Accused Name</string>
+
+    <string name="echallan_otp_msg">OTP has been sent to registered vehicle owner mobile no</string>
+
+    <string name="btn_persistent">Persistent Bottom Sheet</string>
+    <string name="btn_modal">Modal Bottom Sheet</string>
+    <string name="tv_title">Learn Bottom Sheet</string>
+    <string name="tv_description">
+        A BottomSheet is a component that is used to display some information by sliding
+        the view up in the screen and also you can hide this BottomSheet when the message
+        is conveyed to the users. This is a nice way of conveying some message or performing
+        some task in Android. Types of BottomSheet \n\nA BottomSheet is of two types: \n\nPersistent BottomSheet \n\nModal BottomSheet</string>
+    <string name="btn_one">Button 1</string>
+    <string name="btn_two">Button 2</string>
+    <string name="btn_three">Button 3</string>
+    <string name="comphistory">Complaint History</string>
+
+
+    <string name="fill_special_permit_detail">Fill Special Permit Details</string>
+    <string name="special_basic_detail">Special Basic Details</string>
+    <string name="route_length_detail">Route Length Details</string>
+    <string name="special_detail">Special Details</string>
+    <string name="leave_section">Please leave this section if you are applying reason is under 87(1) ie. Against pending renewal of regular permit *</string>
+    <string name="select_purpose_journey">Select Purpose Of Journey</string>
+    <string name="please_enter_purpose_of_journey">Please enter purpose of journey</string>
+
+
+    <string name="fresh_permit">Fresh Permit</string>
+    <string name="get_permit_detail">Get Permit Details</string>
+    <string name="auth_no">Authentication No.</string>
+    <string name="auth_start_from">Authentication Starts From</string>
+    <string name="auth_upto">Authentication Upto</string>
+    <string name="surrender_purpose">Surrender Purpose</string>
+    <string name="individual">Individual</string>
+    <string name="non_individual">Non-individual</string>
+    <string name="relation_permit">Relation Between The Applicant And Deceased Permit Holder</string>
+
+    <string name="enter_challan_notice_no">Enter Challan/Notice Number</string>
+    <string name="please_enter_challan_notice_no">Please enter Challan/Notice Number</string>
+
+    <string name="resc_appointment_of_fitness">Reschedule Appointment Of Fitness Certificate</string>
+    <string name="get_user_details">Get User Details</string>
+    <string name="maximum_rescheduling">Maximum Rescheduling</string>
+    <string name="attempted_rescheduling">Attempted Rescheduling</string>
+    <string name="balance_rescheduling">Balance Rescheduling</string>
+    <string name="booked_appointment_details">Booked Appointment Details</string>
+    <string name="latest_booked_appointment_details">Latest Booked Appointment Details</string>
+    <string name="appointment_id">Application ID</string>
+    <string name="appointment_booked_day">Appointment Booked Day</string>
+    <string name="appointment_slot_time">Slot(Time)</string>
+    <string name="previous_appointment_details">Previous Rescheduled Booked Appointment Details</string>
+    <string name="reschedule_appointment">Rescheduled Appointment</string>
+    <string name="available_seat">Available Seats</string>
+    <string name="total_seat">Total Seats</string>
+    <string name="challan_notice_status">Challan/Notice Status</string>
+    <string name="challan_notice_payment_title">Challan/Notice Payment</string>
+    <string name="challan_notice_download_title">Download Challan/Notice</string>
+    <string name="view_payment_receipt">View Payment Receipt</string>
+
+    <string name="regFitValidUpto">Registration/Fitness Valid Upto Date</string>
+    <string name="update_mobile_hint"># Enter fitness valid upto date for commercial vehicle and registration valid upto date for private vehicle</string>
+    <string name="enter_vehicle_no_1">Vehicle No. 1 ( Mandatory )</string>
+    <string name="enter_vehicle_no_2">Vehicle No. 2 ( Optional )</string>
+    <string name="enter_vehicle_no_3">Vehicle No. 3 ( Optional )</string>
+    <string name="enter_vehicle_no_4">Vehicle No. 4 ( Optional )</string>
+    <string name="enter_vehicle_no_1_txt">Vehicle No. 1 ( Max. 10 Characters ) <font color='#FF0000'>*</font></string>
+    <string name="enter_vehicle_no_2_txt">Vehicle No. 2</string>
+    <string name="enter_vehicle_no_3_txt">Vehicle No. 3</string>
+    <string name="enter_vehicle_no_4_txt">Vehicle No. 4</string>
+
+    <string name="underlined_text"><u>Add more vehicles</u></string>
+
+
+    <string name="reg_account">Register Accident</string>
+    <string name="registered_account">Registered Accident History</string>
+    <string name="hosp_name">Hospital Name</string>
+    <string name="pat_details">Patient details</string>
+    <string name="acc_date">Accident Date</string>
+    <string name="pol_contact">Police Contacts</string>
+    <string name="cash_details">"Cashless Treatment Details"</string>
+    <string name="cash_status">"Cashless Treatment Status"</string>
+
+
+    <string name="off_comp_his">Offence Complaint History</string>
+    <string name="report_accident">Report Accident</string>
+    <string name="report_accident_history">Reported Accident History</string>
+    <string name="near_hospital">Hospitals Nearby</string>
+
+
+    <string name="ap_item_view_fix_issue_btn_text">Fix Issue</string>
+    <string name="ap_item_view_short_description_text">An unsecured network issue may lead to data leakage</string>
+    <string name="ap_item_view_title_text">Application Installation Source Validation!!</string>
+    <string name="ap_bs_title_text">Issues Found</string>
+    <string name="ap_bs_description_text">Your Device is found to have security issues. \n You are recommended to review and fix</string>
+    <string name="ap_bs_skip_all_check_box_text">I accept the risk, I wish to skip all alerts for now</string>
+    <string name="ap_bs_btn_skip_all_text">Skip All</string>
+    <string name="ap_btn_skip_text">Skip</string>
+    <string name="ap_navigate_settings_text">"Go to Settings"</string>
+    <string name="ap_navigate_playstore_text">"Go to Playstore"</string>
+    <string name="ap_iv_fix_issue_back_button_description">Go Back</string>
+    <string name="ap_recommendation">It is recommended to review and fix the issues</string>
+    <string name="ap_close_app">Close App</string>
+
+    <string name="mandal">Mandal Name</string>
+    <string name="mandal_note">Note: The application will be submitted to the Mandal selected by the applicant</string>
+    <string name="scheme_not">Scheme Notification</string>
+    <string name="scheme_guide">Scheme Guidelines</string>
+    <string name="sop">District Collector</string>
+    <string name="gro">Grievance Redressal officer</string>
+    <string name="collect_details">District Collector</string>
+    <string name="state_nodal">State Nodal Officer</string>
+    <string name="kf_">Key Features  &amp; Eligibility Criteria</string>
+    <string name="pm_rahat">PM Rahat</string>
+    <string name="pending_time">Pending Time for Police Approval</string>
+
+    <string name="case_Sev">Case Severity</string>
+    <string name="contact_detail">Contact Details</string>
+    <string name="ministry_notifiction_guildlin"><![CDATA[Ministry Notification, Guidelines & SOPs]]></string>
+    <string name="faqs_sops"><![CDATA[FAQs]]></string>
+    <string name="sop_operator">112 Operator</string>
+    <string name="sop_gi">Insurance Company</string>
+    <string name="sop_good_sam">SOP Good Samaritan</string>
+    <string name="sop_hospital">Hospital</string>
+    <string name="sop_police">SOP Police</string>
+    <string name="sop_victim"><![CDATA[Victim & Victim Family]]></string>
+    <string name="sop_pro">Standard Operating Procedures</string>
+    <string name="rah_veer">Rah-Veer\n(Good Samaritan)</string>
+    <string name="police">Police</string>
+    <string name="designation">Designation</string>
+    <string name="altMobile">Alternative Mobile No.</string>
+    <string name="show_details">Show Details</string>
+    <string name="grav_res">Grievance Redressal</string>
+    <string name="gro_details">Details of GRO :-</string>
+    <string name="pm_rahat_note">In case you are not satisfied by the response, Please contact District Magistrate\n</string>
+    <string name="open_document">Open Document</string>
+    <string name="open_gallery_image">Open Gallery</string>
+    <string name="choose_option">Choose Option</string>
+    <string name="pm_text">Choose Option</string>
+    <string name="police_status">Police Response Status</string>
+    <string name="police_text">
+        Prime Minister - Road Accident Victims’ Hospitalisation &#160; Assured Treatment</string>
+    <string name="generated_on">TMS Request (Victim ID)\nGenerated Time</string>
+    <string name="enter_tms_id">Enter TMS Id</string>
+    <string name="type_text">Type</string>
+    <string name="Insurance_text">Insurance</string>
+    <string name="PMJAY">PMJAY</string>
+    <string name="Distance">Distance</string>
+    <string name="hsrp">HSRP Fitted</string>
+    <string name="to_note_for_aadhar">Please complete the remaining process using the buyer\'s Aadhaar face authentication</string>
+    <string name="to_note_for_mobile">Please complete the remaining process using the buyer\'s Mobile authentication</string>
+    <string name="ekyc_to_aadhar_msg">Aadhaar based face Authentication (Buyer)</string>
+
+    <string name="bank_reference">Bank</string>
+    <string name="pay_contest">PAY/CONTEST</string>
+    <string name="contest">Contest</string>
+    <string name="proceed_to_pay_full">(Proceed to full payment)</string>
+    <string name="contest_desc">(Pay 50% of challan amount and for further process challan will sent to court)</string>
+    <string name="choose_payment_option">Choose Payment Option</string>
+    <string name="ply">Not fit to ply on road due to Fitness Validity expired</string>
+    <string name="validate_Mobile">Vehicle Validity Details</string>
+    <string name="cng_valid">CNG Kit Valid Upto</string>
+    <string name="Vehicle_validate_details">Vehicle Validity Details</string>
+    <string name="vltd_valid">VLTD Valid Upto</string>
+    <string name="registration_upto">Registration Upto</string>
+    <string name="change_photo_not_allowed">"Your Driving Licence is already expired, hence Change Of Photo and Signaure in DL service is not allowed. Kindly renew your driving license for further action In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+    <string name="dl_photo_not_allowed">"Issue of Change Of Photo and Signaure in DL Service is not allowed for your Driving Licence." + "\n" + "In case of any issue kindly mail us at helpdesk-sarathi@gov.in or call on +91-0120-4925505"</string>
+</resources>

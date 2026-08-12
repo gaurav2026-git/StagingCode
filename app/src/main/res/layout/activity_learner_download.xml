@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/layerlistexample"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/mHeader"
+            layout="@layout/sarathi_header" />
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:background="@drawable/bg_style"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+
+
+                <LinearLayout
+                    android:id="@+id/other_New_VehicleLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="visible"
+                    tools:ignore="UselessParent">
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_dl_no"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="30dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/application_no"
+                        android:textColor="#071219"
+                        android:textSize="13sp"
+                        android:textStyle="normal" />
+
+                    <EditText
+                        android:id="@+id/applNoEt"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890-/ "
+                        android:hint="@string/enter_application_no"
+                        android:inputType="textCapCharacters"
+                        android:maxLength="18"
+                        android:padding="10dp"
+                        android:imeOptions="actionDone"
+                        android:textSize="13sp"
+                        tools:ignore="TextFields"
+                        android:importantForAutofill="no" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/dobTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/date_of_birth"
+                        android:textColor="#071219"
+                        android:textSize="13sp"
+                        android:textStyle="normal" />
+
+                    <TextView
+                        android:id="@+id/dl_dob"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:hint="@string/enter_date_of_birth"
+                        android:maxLength="10"
+                        android:paddingStart="15dp"
+                        android:paddingEnd="15dp"
+                        android:textSize="13sp"
+                        app:drawableRightCompat="@drawable/c21" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:orientation="horizontal"
+                android:paddingLeft="0dp"
+                android:paddingRight="0dp"
+                tools:ignore="UselessParent">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnCancel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_style"
+                    android:fontFamily="@font/nexgenttf"
+                    android:text="@string/cancel"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:visibility="visible" />
+
+                <androidx.appcompat.widget.AppCompatButton
+
+                    android:id="@+id/btn_submit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_style"
+                    android:fontFamily="@font/nexgenttf"
+                    android:text="@string/submit"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:visibility="visible" />
+
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</layout>
+

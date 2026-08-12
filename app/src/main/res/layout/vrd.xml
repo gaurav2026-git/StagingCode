@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginTop="15dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/linear_parent"
+            android:layout_margin="3dp"
+            android:background="@drawable/nexgen_carview_myrc_boarder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:background="@drawable/nexgenshape"
+                android:weightSum="5"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="55dp">
+
+                <TextView
+                    android:id="@+id/rc_number"
+                    android:textStyle="bold"
+                    android:textColor="#071219"
+                    android:layout_marginLeft="20dp"
+                    android:gravity="center_vertical"
+                    android:fontFamily="@font/nexgenttf"
+                    android:textSize="15dp"
+                    android:layout_weight="3"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                </TextView>
+
+
+                <LinearLayout
+                    android:gravity="center"
+                    android:fontFamily="@font/nexgenttf"
+                    android:layout_weight=".6"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/shared_rc"
+                        android:background="@drawable/share"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"></ImageView>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:gravity="center"
+                    android:fontFamily="@font/nexgenttf"
+                    android:layout_weight=".6"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/update"
+                        android:background="@drawable/refresh_nexgen"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"></ImageView>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:gravity="center"
+                    android:fontFamily="@font/nexgenttf"
+                    android:layout_weight=".6"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/delet"
+                        android:background="@drawable/delet_nexgen"
+                        android:layout_width="20dp"
+                        android:layout_height="25dp"></ImageView>
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginLeft="10dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/owner_name"
+                    android:layout_marginTop="5dp"
+                    android:fontFamily="@font/poopy"
+                    android:textStyle="normal"
+                    android:textSize="15dp"
+                    android:textColor="#071219"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                </TextView>
+
+
+                <TextView
+                    android:minHeight="40dp"
+                    android:id="@+id/address"
+                    android:layout_marginTop="5dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:textSize="12dp"
+                    android:textColor="#5A5A5A"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                </TextView>
+
+                <LinearLayout
+                    android:layout_marginTop="5dp"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/issue_date"
+                        android:gravity="center_vertical"
+                        android:textColor="#353F45"
+                        android:minHeight="40dp"
+                        android:layout_gravity="center_vertical"
+                        android:textSize="12dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+
+                    <TextView
+                        android:id="@+id/valid_upto"
+                        android:textColor="#353F45"
+                        android:gravity="center_vertical"
+                        android:minHeight="40dp"
+                        android:layout_gravity="center_vertical"
+                        android:textSize="12dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+
+
+                </LinearLayout>
+
+                <TextView
+                    android:background="#EBF2F5"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp">
+
+                </TextView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerInParent="true"
+            android:progressTintMode="src_in"
+            android:visibility="gone" />
+
+
+
+
+    </RelativeLayout>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

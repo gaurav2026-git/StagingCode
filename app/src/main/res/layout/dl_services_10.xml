@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/light_gray"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/mvvm_header" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/mvvm_linear"
+            android:orientation="vertical">
+
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/txt_dl_no"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:gravity="center"
+                        android:textColor="@color/never_mix"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_1sdp"
+                        android:orientation="horizontal">
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/select_service"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            android:textStyle="bold"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="right|center"
+                            android:padding="1dp">
+
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/icon_image"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="20dp"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:src="@drawable/avtar_icon" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/round_card_view"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="0dp"
+                                android:visibility="visible"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:id="@+id/iv_report_traffic_violation_icon"
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp" />
+
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+						android:id="@+id/tv_dl_details"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/dl_details"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+						android:id="@+id/tv_issue_date"
+                        android:layout_marginTop="10dp"
+                        android:text="@string/issue_date"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    <TextView
+                        android:id="@+id/issue_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/edit_text_style"
+                        android:hint="DD/MM/YYYY"
+                        android:padding="10dp"
+                        android:textAllCaps="true"
+                        android:textColor="@color/black" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+						android:id="@+id/tv_expiry_date"
+                        android:layout_marginTop="15dp"
+                        android:text="Expiry Date"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:visibility="gone"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    <TextView
+                        android:id="@+id/expire_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/edit_text_style"
+                        android:hint="DD/MM/YYYY"
+                        android:padding="10dp"
+                        android:textAllCaps="true"
+                        android:textColor="@color/black"
+                        android:visibility="gone" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+						android:id="@+id/tv_dl_holder_name"
+                        android:layout_marginTop="15dp"
+                        android:text="DL Holder Name"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    <TextView
+                        android:id="@+id/dl_holder_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/edit_text_style"
+                        android:hint="DL holder name"
+                        android:padding="10dp"
+                        android:textAllCaps="true"
+                        android:textColor="@color/black" />
+
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/txt_relation_txt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="Son/Wife/Daughter of"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    <TextView
+                        android:id="@+id/txt_relation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/edit_text_style"
+                        android:hint="Son/Wife/Daughter of"
+                        android:padding="10dp"
+                        android:textAllCaps="true"
+                        android:textColor="@color/black" />
+
+                    <LinearLayout
+                        android:id="@+id/should_be_open"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+							android:id="@+id/tv_ekyc_demogra_details"
+                            android:layout_marginTop="20dp"
+                            android:text="eKYC Demographic Details"
+                            android:textColor="@color/black"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+							android:id="@+id/tv_owner_name_aadhaar"
+                            android:layout_marginTop="15dp"
+                            android:text="Owner Name (as per Aadhaar)"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/txt_kyc_owner_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/edit_text_style"
+                            android:hint="owner name"
+                            android:padding="10dp"
+                            android:textAllCaps="true"
+                            android:textColor="@color/black" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+							android:id="@+id/tv_current_addr_aadhaar"
+                            android:layout_marginTop="15dp"
+                            android:text="Current Address (as per Aadhaar)"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/txt_current_add"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/edit_text_style"
+                            android:gravity="left|top"
+                            android:hint="@string/current_add"
+                            android:minHeight="80dp"
+                            android:padding="10dp"
+                            android:textColor="@color/black"
+                            android:visibility="gone" />
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.core.widget.NestedScrollView>
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/ll_select_services"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_42sdp"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="bottom"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:background="@drawable/sign_in_new"
+                android:gravity="center"
+                android:paddingTop="13dp"
+                app:buttonText="Next"
+                app:buttonTextColor="@color/white"
+                app:buttonTextSize="18dp"
+                app:progressColor="#ffffff"
+                app:progressWidth="1dp" />
+
+        </RelativeLayout>
+    </LinearLayout>
+
+
+</LinearLayout>
+

@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_gravity="center"
+        android:weightSum="4"
+        android:layout_marginTop="5dp"
+        android:id="@+id/four_layout"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1.1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/s1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+                <TextView
+                    android:id="@+id/s1t1"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+
+            <View
+                android:id="@+id/sv1"
+                android:layout_width="100dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="15dp"
+                android:background="#0CB1FF" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1.1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/s2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+                <TextView
+                    android:id="@+id/s2t2"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+
+
+            <View
+                android:id="@+id/s2v2"
+                android:layout_width="100dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="15dp"
+                android:background="#0CB1FF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1.1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/s3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+                <TextView
+                    android:id="@+id/s3t3"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+            </LinearLayout>
+
+            <View
+                android:id="@+id/s3v3"
+                android:layout_width="100dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="15dp"
+                android:background="#0CB1FF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight=".6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/s4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+                <TextView
+                    android:id="@+id/s4t4"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:visibility="gone"
+        android:layout_gravity="center"
+        android:weightSum="3"
+        android:layout_marginTop="5dp"
+        android:id="@+id/three_layout"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_marginLeft="10dp"
+            android:orientation="horizontal"
+            android:layout_weight="1.2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/s31"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+                <TextView
+                    android:id="@+id/s31t1"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+            </LinearLayout>
+
+            <View
+                android:layout_centerInParent="true"
+                android:id="@+id/sv31"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginTop="15dp"
+                android:background="#0CB1FF" />
+
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1.2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/three_s2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+                <TextView
+                    android:id="@+id/three_s2t1"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+            </LinearLayout>
+
+            <View
+                android:id="@+id/three_s2v2"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginTop="15dp"
+                android:background="#0CB1FF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight=".6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/three_s3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+                <TextView
+                    android:id="@+id/three_s3t2"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:visibility="gone"
+        android:weightSum="3"
+        android:layout_marginTop="5dp"
+        android:id="@+id/two_layout"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:layout_marginLeft="10dp"
+            android:orientation="horizontal"
+            android:layout_weight=".5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/three_c1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+                <TextView
+                    android:id="@+id/three_c1t1"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginLeft="10dp"
+            android:orientation="horizontal"
+            android:layout_weight="2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <View
+                android:layout_centerInParent="true"
+                android:id="@+id/view_1"
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:layout_marginTop="15dp"
+                android:background="#0CB1FF" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginRight="10dp"
+            android:gravity="right"
+            android:orientation="horizontal"
+            android:layout_weight=".5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <CheckedTextView
+                    android:fontFamily="@font/nexgenttf"
+                    android:id="@+id/three_c2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_centerInParent="true"
+                    android:checked="false"
+                    android:checkMark="@drawable/multicheckbox"
+                    android:gravity="center_horizontal"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+                <TextView
+                    android:id="@+id/three_c2t1"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:textSize="10dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:minLines="3"
+                    android:text="issue of\n duplicate rc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

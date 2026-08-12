@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:background="@drawable/mvvm_linear"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:gravity="center_vertical"
+                    android:layout_weight="2.7"
+                    android:id="@+id/vehicleNumberTv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:text="@string/vehicle_no_dlyyxx0000"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+
+
+                <TextView
+                    android:gravity="center"
+                    android:layout_weight="2.3"
+                    android:id="@+id/vehicle_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:maxLines="2"
+                    android:text="@string/view_vehicle_details"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+
+
+
+            </LinearLayout>
+
+
+
+            <TextView
+                android:visibility="visible"
+                android:fontFamily="@font/poppins_regular"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:maxLines="1"
+                android:text="@string/vahan_duplicate_rc"
+                android:id="@+id/vahan_duplicate_rc"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14ssp"/>
+
+            <include
+                android:id="@+id/rc_ind"
+                layout="@layout/item_rc_indicator" />
+
+            <include
+                android:id="@+id/stepper_layout"
+                layout="@layout/vahan_step_layout" />
+
+
+            <com.nic.mparivahan.MyTextView
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:ellipsize="end"
+                android:gravity="center_vertical|center_horizontal"
+                android:maxLines="1"
+                android:text="@string/vahan_details_duplicate_rc"
+                android:id="@+id/vahan_details_duplicate_rc"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.nic.mparivahan.MyTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical|center_horizontal"
+                    android:text="@string/vahan_reason"
+                    android:id="@+id/vahan_reason"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.nic.mparivahan.MyTextView
+                    android:visibility="gone"
+                    android:layout_marginLeft="3dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical|center_horizontal"
+                    android:text="*"
+                    android:textColor="@color/reject"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+
+
+
+                <TextView
+                    android:id="@+id/reasonTV"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:digits="qwertyuioplkjhgfdsazxcvbnmAQWERTYUIOPLKJHGFDSAZXCVBNM "
+                    android:imeOptions="actionDone"
+                    android:inputType="textCapCharacters"
+                    android:maxLength="80"
+                    android:padding="@dimen/_10sdp"
+                    android:singleLine="true"
+                    android:textColor="@color/text_color"
+                    android:textSize="13dp" />
+
+            <LinearLayout
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.nic.mparivahan.MyTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical|center_horizontal"
+                    android:text="@string/vahan_remark"
+                    android:id="@+id/vahan_remark"
+                    android:textColor="@color/black"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <com.nic.mparivahan.MyTextView
+                    android:visibility="gone"
+
+                    android:layout_marginLeft="3dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical|center_horizontal"
+                    android:text="*"
+                    android:textColor="@color/reject"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/remarkTv"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:background="@drawable/edit_text_style"
+                android:digits="qwertyuioplkjhgfdsazxcvbnmAQWERTYUIOPLKJHGFDSAZXCVBNM "
+                android:hint="@string/vahan_remark"
+                android:imeOptions="actionDone"
+                android:inputType="textCapCharacters"
+                android:maxLength="80"
+                android:padding="@dimen/_10sdp"
+
+                android:singleLine="true"
+                android:textColor="@color/text_color"
+                android:textSize="13dp" />
+
+            <LinearLayout
+                android:id="@+id/police_fir_layout"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.nic.mparivahan.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="@string/vahan_report_no"
+                        android:id="@+id/vahan_report_no"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+
+                        android:layout_marginLeft="3dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="*"
+                        android:textColor="@color/reject"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+
+                </LinearLayout>
+                <TextView
+                    android:digits="qwertyuioplkjhgfdsazxcvbnmAQWERTYUIOPLKJHGFDSAZXCVBNM1234567890-. "
+                    android:maxLength="25"
+                    android:inputType="textCapCharacters"
+                    android:textSize="13dp"
+                    android:id="@+id/firNoTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:hint="@string/vahan_report_no"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/text_color" />
+                <LinearLayout
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.nic.mparivahan.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="@string/vahan_fir_date"
+                        android:id="@+id/vahan_fir_date"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+
+                        android:layout_marginLeft="3dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="*"
+                        android:textColor="@color/reject"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/firDateTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:drawableEnd="@drawable/c21"
+                    android:drawableRight="@drawable/c21"
+                    android:drawablePadding="@dimen/_20sdp"
+                    android:gravity="center_vertical"
+                    android:hint="@string/vahan_fir_date"
+                    android:maxLength="10"
+                    android:paddingVertical="@dimen/_5sdp"
+                    android:paddingStart="@dimen/_10sdp"
+                    android:paddingLeft="@dimen/_10sdp"
+                    android:paddingEnd="@dimen/_5sdp"
+                    android:paddingRight="@dimen/_5sdp"
+                    android:textColorHint="@color/dl_service_color"
+                    android:textSize="13dp"
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+                <LinearLayout
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.nic.mparivahan.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="@string/vahan_police_station"
+                        android:id="@+id/vahan_police_station"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+
+                        android:layout_marginLeft="3dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="*"
+                        android:textColor="@color/reject"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+
+                </LinearLayout>
+                <TextView
+                    android:singleLine="true"
+                    android:imeOptions="actionDone"
+                    android:maxLength="35"
+                    android:digits="qwertyuioplkjhgfdsazxcvbnmAQWERTYUIOPLKJHGFDSAZXCVBNM -1234567890"
+                    android:textSize="13dp"
+                    android:inputType="textCapCharacters"
+                    android:id="@+id/policeStationTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:hint="@string/vahan_police_station"
+                    android:padding="@dimen/_10sdp"
+                    android:textColor="@color/text_color" />
+
+
+            </LinearLayout>
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_16sdp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/nexgenttf"
+                android:text="@string/submit_request"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

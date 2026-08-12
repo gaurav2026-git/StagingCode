@@ -1,0 +1,55 @@
+package com.nic.mparivahan.VahanServices.VahanModel
+
+import androidx.annotation.Keep
+import com.nic.mparivahan.VahanServices.Model.VTHypthEntity
+import java.io.Serializable
+
+@Keep
+data class NrvDetails(
+        val rc_fit_upto: String?,
+        val rc_financer: String?,
+        val rc_insurance_upto: String?,
+        val rc_insurance_comp: String?,
+        val rc_insurance_policy_no: String?,
+        val rc_pucc_upto: String?,
+        val rc_pucc_no: String?,
+        val rc_np_upto: String?,
+        val rc_np_issued_by: String?,
+        val rc_np_no: String?,
+        val rc_permit_valid_upto: String?,
+        val rc_permit_valid_from: String?,
+        val rc_permit_type: String?,
+        val rc_permit_issue_dt: String?,
+        val rc_permit_no: String?,
+        val rc_tax_upto: String?,
+        val rc_norms_desc: String?,
+        val rc_fuel_desc: String?,
+        val rc_regn_dt: String?,
+        val rc_maker_model: String?,
+        val rc_maker_desc: String?,
+        val rc_vch_catg_desc: String?,
+        val rc_vh_class_desc: String?,
+        val rc_f_name: String?,
+        val rc_owner_name: String?,
+        val rc_c_state: String?,
+        val rc_chasi_no: String?,
+        val rc_eng_no: String?,
+        val rc_mobile_no: String?,
+        val rc_off_cd: String?,
+        val rc_owner_sr: String?,
+        val rc_permanent_address: String?,
+        val rc_present_address: String?,
+        val rc_regn_no: String?,
+        val state_cd: String?,
+        val rc_vch_catg: String?,
+        val rc_vh_class_cd: String?,
+        val vehType: String?,
+        val vehTypeAsInt: Int?,
+        val seat_cap:Int?,
+        val rc_owner_srNo:Int?,
+        val pmt_type_code: Any?,
+        val pmt_catg_code: Any?,
+        val rc_insurance_from: String?,
+        val vTHypthEntity: VTHypthEntity?,
+        val offName: String?
+):Serializable

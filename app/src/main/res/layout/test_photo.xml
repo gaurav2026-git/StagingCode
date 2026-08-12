@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:id="@+id/parent_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@color/light_gray"
+                        android:gravity="center|left"
+                        android:orientation="horizontal"
+                        android:padding="0dp">
+
+                        <ImageView
+                            android:id="@+id/mvvm_back"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:padding="1dp"
+                            android:src="@drawable/mvvm_back"></ImageView>
+
+                        <LinearLayout
+                            android:id="@+id/ll_home"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_marginLeft="25dp"
+                                android:src="@drawable/ic_launcher"></ImageView>
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center|left"
+                                android:orientation="vertical"
+                                android:padding="10dp">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="NextGen"
+                                    android:textSize="@dimen/new_normal_txt"></TextView>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/app_name"
+                                    android:textColor="@color/black"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold"></TextView>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@color/light_gray"
+                        android:gravity="right|center"
+                        android:padding="10dp">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginRight="10dp"
+                            android:gravity="right"
+                            android:padding="5dp"
+                            android:src="@drawable/mvvm_alarm"
+                            android:visibility="invisible"></ImageView>
+
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/mvvm_linear"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:visibility="gone"
+                        android:weightSum="2">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/lato"
+                            android:text="Upload Photo &amp; Signature"
+                            android:textColor="@color/vehicle_fit"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginRight="10dp"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/lato"
+                            android:gravity="center|right"
+                            android:paddingLeft="4dp"
+                            android:text="Step 3 of 5"
+                            android:textColor="@color/vehicle_fit"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/dl_no_txt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:gravity="center"
+                        android:textColor="@color/never_mix"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:layout_marginTop="@dimen/_1sdp"
+                        android:orientation="horizontal">
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/select_service_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="right|center"
+                            android:padding="1dp">
+
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/icon_image"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="20dp"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:src="@drawable/avtar_icon" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/round_card_view"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="0dp"
+                                android:visibility="visible"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:id="@+id/iv_report_traffic_violation_icon"
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp" />
+
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <include
+                        layout="@layout/phoo_signature_header"
+                        android:visibility="visible" />
+
+                    <LinearLayout
+                        android:layout_marginBottom="130dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="5dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/sarathi_text"
+                            android:backgroundTint="#DBE7EC"
+                            android:orientation="horizontal"
+                            android:padding="@dimen/_5sdp">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:padding="10dp"
+                                android:text="Applicant Details"
+                                android:textColor="@color/black"
+                                android:textSize="14sp"
+                                android:textStyle="bold"></TextView>
+
+                            <ImageView
+                                android:id="@+id/app_arrow_up"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_up"
+                                android:visibility="gone"></ImageView>
+
+                            <ImageView
+                                android:id="@+id/app_arrow_down"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_down"></ImageView>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_bottom_design"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#F1F6F8"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:orientation="vertical"
+                                android:padding="5dp">
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="Application Number "
+                                    android:textColor="@color/black" />
+
+                                <TextView
+                                    android:id="@+id/application_number"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="@dimen/_8sdp"
+                                    android:background="@drawable/edit_text_style"
+                                    android:backgroundTint="#FFFFFF"
+                                    android:padding="@dimen/_10sdp"
+                                    android:textColor="@color/gray" />
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="Application Date"
+                                    android:textColor="@color/black" />
+
+                                <TextView
+                                    android:id="@+id/application_date"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="@dimen/_8sdp"
+                                    android:layout_marginTop="@dimen/_5sdp"
+                                    android:background="@drawable/edit_text_style"
+                                    android:backgroundTint="#FFFFFF"
+                                    android:padding="@dimen/_10sdp"
+                                    android:textColor="@color/gray" />
+
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="Name"
+                                    android:textColor="@color/black" />
+
+                                <TextView
+                                    android:id="@+id/applicatn_name"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="@dimen/_8sdp"
+                                    android:layout_marginTop="@dimen/_5sdp"
+                                    android:background="@drawable/edit_text_style"
+                                    android:backgroundTint="#FFFFFF"
+                                    android:padding="@dimen/_10sdp"
+                                    android:textColor="@color/gray" />
+
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/relation_name"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="Son/Wife/Daughter of"
+                                    android:textColor="@color/black" />
+
+                                <TextView
+                                    android:id="@+id/fathers_name"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="@dimen/_8sdp"
+                                    android:layout_marginTop="@dimen/_5sdp"
+                                    android:background="@drawable/edit_text_style"
+                                    android:backgroundTint="#FFFFFF"
+                                    android:padding="@dimen/_10sdp"
+                                    android:textColor="@color/gray" />
+
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="Date of Birth"
+                                    android:textColor="@color/black" />
+
+                                <TextView
+                                    android:id="@+id/date_of_birth"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="@dimen/_8sdp"
+                                    android:layout_marginTop="@dimen/_5sdp"
+                                    android:background="@drawable/edit_text_style"
+                                    android:backgroundTint="#FFFFFF"
+                                    android:padding="@dimen/_10sdp"
+                                    android:textColor="@color/gray" />
+
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="RTO"
+                                    android:textColor="@color/black" />
+
+                                <TextView
+                                    android:id="@+id/rto_name"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="@dimen/_8sdp"
+                                    android:layout_marginTop="@dimen/_5sdp"
+                                    android:background="@drawable/edit_text_style"
+                                    android:backgroundTint="#FFFFFF"
+                                    android:padding="@dimen/_10sdp"
+                                    android:textColor="@color/gray" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:background="@drawable/sarathi_text"
+                            android:backgroundTint="#DBE7EC"
+                            android:padding="5dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentLeft="true"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:padding="10dp"
+                                android:text="Instructions"
+                                android:textColor="@color/black"
+                                android:textSize="14dp"
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:id="@+id/app_ins_arrow_up"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_up"
+                                android:visibility="gone"></ImageView>
+
+                            <ImageView
+                                android:id="@+id/app_ins_arrow_down"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_down"></ImageView>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_instructions"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#F1F6F8"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/_5sdp"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:padding="@dimen/_8sdp"
+                                android:justificationMode="inter_word"
+                                android:fontFamily="sans-serif-light"
+                                android:text="Step 1 : Capture Photo: On clicking 'CAPTURE' button, camera will be opened and after capturing the photo it will be displayed in the photo box."
+                                android:textColor="@color/mainTextColor"
+                                android:textStyle="bold" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="@dimen/_5sdp"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:padding="@dimen/_8sdp"
+                                android:justificationMode="inter_word"
+                                android:text="Step 2 : Upload Signature: By clicking 'Gallery' button, gallery will be opened and you will be able select the signature to upload, once select it will be displayed in the signature box."
+                                android:textColor="@color/mainTextColor"
+                                android:textStyle="bold" />
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-light"
+                                android:padding="@dimen/_8sdp"
+                                android:justificationMode="inter_word"
+                                android:layout_margin="@dimen/_5sdp"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:text="Step 3 : Upload Photo &amp; Signature: By clicking 'Upload Photo &amp; Signature' button, captured photo and selected scanned signature will be uploaded."
+                                android:textColor="@color/mainTextColor"
+                                android:textStyle="bold" />
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:background="@drawable/sarathi_text"
+                            android:backgroundTint="#DBE7EC"
+                            android:padding="5dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentLeft="true"
+                                android:layout_weight="1"
+                                android:gravity="center_vertical"
+                                android:minHeight="40dp"
+                                android:padding="10dp"
+                                android:text="Specification of Photo &amp; Signature"
+                                android:textColor="@color/black"
+                                android:textSize="14dp"
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:id="@+id/spec_arrow_up"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_up"
+                                android:visibility="gone"></ImageView>
+
+                            <ImageView
+                                android:id="@+id/spec_arrow_down"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_down"></ImageView>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_specifications"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#F1F6F8"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="5dp"
+                                android:fontFamily="sans-serif-light"
+                                android:padding="@dimen/_8sdp"
+                                android:justificationMode="inter_word"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:text="1) Photo Dimensions - will be auto adjusted.\n2) Signature Dimensions - Width 256 pixels x Height 64 pixels , Width 1.4 /3.5cm X Height 0.44/1.06cm (preferred).\n3) Size of these files should be between 10kb ~ 20kb.\n4) Allowed file types are - JPEG/JPG/jpeg/jpg."
+                                android:textColor="@color/mainTextColor"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-light"
+                                android:padding="@dimen/_8sdp"
+                                android:layout_margin="@dimen/_5sdp"
+                                android:justificationMode="inter_word"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:text="Warning: Please upload clear photograph and signature, required for printing on licence. In case of failure, the application may get rejected by the RTO &amp; will require a fresh process."
+                                android:textColor="@color/danger"
+                                android:textStyle="bold" />
+
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:background="@drawable/sarathi_text"
+                            android:backgroundTint="#DBE7EC"
+                            android:padding="5dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:padding="10dp"
+                                android:text="Upload Photo &amp; Signature"
+                                android:textColor="@color/black"
+                                android:textSize="14sp"
+                                android:textStyle="bold"></TextView>
+
+                            <ImageView
+                                android:id="@+id/app_photo_arrow_up"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_up"
+                                android:visibility="visible"></ImageView>
+
+                            <ImageView
+                                android:id="@+id/app_photo_arrow_down"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="10dp"
+                                android:background="@drawable/ic_arrow_down"
+                                android:visibility="gone"></ImageView>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_photo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/_60sdp"
+                            android:orientation="vertical"
+                            android:visibility="visible">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="100dp"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#F1F6F8"
+
+                                app:cardCornerRadius="4dp"
+                                app:cardElevation="3dp">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginBottom="5dp"
+                                    android:orientation="vertical"
+                                    android:visibility="visible">
+
+                                    <LinearLayout
+                                        android:minHeight="300dp"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="horizontal"
+                                        android:weightSum="3">
+
+                                        <LinearLayout
+                                            android:layout_width="0dp"
+                                            android:layout_height="match_parent"
+                                            android:layout_gravity="center"
+                                            android:layout_marginTop="20dp"
+                                            android:layout_weight="2"
+                                            android:gravity="top|center"
+                                            android:orientation="vertical">
+
+                                            <TextView
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:fontFamily="@font/robot_bold"
+                                                android:paddingLeft="10dp"
+                                                android:text="Applicant Photo"
+                                                android:textColor="@color/black">
+
+                                            </TextView>
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="50dp"
+                                                android:layout_marginLeft="5dp"
+                                                android:layout_marginTop="2dp"
+                                                android:layout_marginRight="5dp"
+                                                android:background="@drawable/rect_white_shape"
+                                                android:orientation="horizontal"
+                                                android:weightSum="3">
+
+                                                <TextView
+                                                    android:id="@+id/image_name"
+                                                    android:layout_width="0dp"
+                                                    android:layout_height="match_parent"
+                                                    android:layout_weight="2"
+                                                    android:gravity="center"
+                                                    android:textSize="12dp">
+
+                                                </TextView>
+
+
+                                                <TextView
+                                                    android:visibility="gone"
+                                                    android:id="@+id/image_browse"
+                                                    android:layout_width="0dp"
+                                                    android:layout_height="match_parent"
+                                                    android:layout_weight="1"
+                                                    android:background="@drawable/sarathi_text"
+                                                    android:backgroundTint="#DBE7EC"
+                                                    android:gravity="center"
+                                                    android:text="Capture"
+                                                    android:textColor="@color/black"
+                                                    android:textStyle="bold" />
+
+                                            </LinearLayout>
+
+                                            <LinearLayout
+                                                android:layout_marginRight="4dp"
+                                                android:background="@drawable/blue_drawable"
+                                                android:gravity="center"
+                                                android:orientation="horizontal"
+                                                android:layout_width="100dp"
+                                                android:layout_height="40dp">
+
+                                                <ImageView
+                                                    android:background="@drawable/cam"
+                                                    android:layout_width="25dp"
+                                                    android:layout_height="25dp">
+                                                </ImageView>
+
+                                                <TextView
+                                                    android:paddingLeft="4dp"
+                                                    android:fontFamily="@font/nexgenttf"
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="40dp"
+                                                    android:layout_marginRight="5dp"
+                                                    android:gravity="center"
+                                                    android:text="Capture"
+                                                    android:textColor="@color/white"
+                                                    android:textSize="12sp"
+                                                    android:textStyle="bold" />
+
+                                            </LinearLayout>
+
+
+
+
+
+                                            <TextView
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content"
+                                                android:layout_marginTop="20dp"
+                                                android:fontFamily="@font/robot_bold"
+                                                android:paddingLeft="10dp"
+                                                android:text="Applicant Signature"
+                                                android:textColor="@color/black">
+
+                                            </TextView>
+
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="50dp"
+                                                android:layout_marginLeft="5dp"
+                                                android:layout_marginTop="2dp"
+                                                android:layout_marginRight="5dp"
+                                                android:background="@drawable/rect_white_shape"
+                                                android:orientation="horizontal"
+                                                android:weightSum="3">
+
+                                                <TextView
+                                                    android:id="@+id/signature_name"
+                                                    android:layout_width="0dp"
+                                                    android:layout_height="match_parent"
+                                                    android:layout_weight="2"
+                                                    android:gravity="center"
+                                                    android:textSize="12dp">
+
+                                                </TextView>
+
+
+                                                <TextView
+                                                    android:visibility="gone"
+                                                    android:id="@+id/signature_browse"
+                                                    android:layout_width="0dp"
+                                                    android:layout_height="match_parent"
+                                                    android:layout_weight="1"
+                                                    android:background="@drawable/sarathi_text"
+                                                    android:backgroundTint="#DBE7EC"
+                                                    android:gravity="center"
+                                                    android:text="Capture/Gallery"
+                                                    android:textColor="@color/black"
+                                                    android:textStyle="bold" />
+
+                                            </LinearLayout>
+
+
+                                            <LinearLayout
+                                                android:layout_marginTop="5dp"
+                                                android:gravity="right|center"
+                                                android:orientation="horizontal"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="wrap_content">
+
+                                                <LinearLayout
+                                                    android:id="@+id/capture_button"
+                                                    android:layout_marginRight="4dp"
+                                                    android:background="@drawable/blue_drawable"
+                                                    android:gravity="center"
+                                                    android:orientation="horizontal"
+                                                    android:layout_width="100dp"
+                                                    android:layout_height="40dp">
+
+                                                    <ImageView
+                                                        android:background="@drawable/cam"
+                                                        android:layout_width="25dp"
+                                                        android:layout_height="25dp">
+                                                    </ImageView>
+
+                                                    <TextView
+                                                        android:paddingLeft="4dp"
+                                                        android:fontFamily="@font/nexgenttf"
+                                                        android:layout_width="wrap_content"
+                                                        android:layout_height="40dp"
+                                                        android:layout_marginRight="5dp"
+                                                        android:gravity="center"
+                                                        android:text="Capture"
+                                                        android:textColor="@color/white"
+                                                        android:textSize="12sp"
+                                                        android:textStyle="bold" />
+
+                                                </LinearLayout>
+
+                                                <TextView
+                                                    android:visibility="visible"
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="40dp"
+                                                    android:layout_marginRight="5dp"
+                                                    android:gravity="center"
+                                                    android:text="or"
+                                                    android:textColor="@color/black"
+                                                    android:textSize="14sp"
+                                                    android:textStyle="bold" />
+
+                                                <LinearLayout
+                                                    android:id="@+id/browse_button"
+                                                    android:layout_marginRight="4dp"
+                                                    android:background="@drawable/blue_drawable"
+                                                    android:gravity="center"
+                                                    android:orientation="horizontal"
+                                                    android:layout_width="100dp"
+                                                    android:layout_height="40dp">
+
+                                                    <ImageView
+                                                        android:background="@drawable/ga"
+                                                        android:layout_width="25dp"
+                                                        android:layout_height="25dp">
+                                                    </ImageView>
+
+                                                    <TextView
+                                                        android:paddingLeft="4dp"
+                                                        android:fontFamily="@font/nexgenttf"
+                                                        android:layout_width="wrap_content"
+                                                        android:layout_height="40dp"
+                                                        android:layout_marginRight="5dp"
+                                                        android:gravity="center"
+                                                        android:text="Gallery"
+                                                        android:textColor="@color/white"
+                                                        android:textSize="12sp"
+                                                        android:textStyle="bold" />
+
+                                                </LinearLayout>
+
+                                            </LinearLayout>
+
+
+
+                                        </LinearLayout>
+
+
+
+                                        <LinearLayout
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1"
+                                            android:orientation="vertical">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="140dp"
+                                                android:layout_marginLeft="10dp"
+                                                android:layout_marginTop="5dp"
+                                                android:layout_marginRight="10dp"
+                                                android:background="@drawable/photo_frame"
+                                                android:gravity="center"
+                                                android:orientation="vertical"
+                                                android:paddingTop="5dp">
+
+                                                <ImageView
+                                                    android:id="@+id/upload_image"
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="120dp"
+                                                    android:layout_margin="10dp"
+                                                    android:scaleType="fitXY" />
+
+                                            </LinearLayout>
+
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="60dp"
+                                                android:layout_marginLeft="10dp"
+                                                android:layout_marginTop="15dp"
+                                                android:layout_marginRight="10dp"
+                                                android:background="@drawable/sig_frame"
+                                                android:gravity="center"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:id="@+id/signature_image"
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="wrap_content"
+                                                    android:layout_margin="@dimen/_5sdp"
+                                                    android:scaleType="fitXY" />
+
+
+                                            </LinearLayout>
+                                        </LinearLayout>
+                                    </LinearLayout>
+                                </LinearLayout>
+
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_margin="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/upload_photos_and_sign"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                android:paddingTop="@dimen/_10sdp"
+                app:buttonText="Upload Photo &amp; Signature"
+                app:buttonTextColor="@color/white"
+                app:buttonTextSize="15dp"
+                app:progressColor="#ffffff"
+                app:progressWidth="1dp" />
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/skipped"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                android:paddingTop="@dimen/_10sdp"
+                android:visibility="gone"
+                app:buttonText="Next"
+                app:buttonTextColor="@color/white"
+                app:buttonTextSize="15dp"
+                app:progressColor="#ffffff"
+                app:progressWidth="1dp" />
+
+        </LinearLayout>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</layout>

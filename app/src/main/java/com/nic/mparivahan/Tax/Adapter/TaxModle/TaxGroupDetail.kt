@@ -1,0 +1,30 @@
+package com.nic.mparivahan.Tax.Adapter.TaxModle
+
+data class TaxGroupDetail(
+    val amount: Int,
+    val amount1: Int,
+    val amount2: Int,
+    val applicationstatus: String,
+    val fine: Int,
+    val g_TAX_UPTO: String,
+    val gamount: Int,
+    val interest: Int,
+    val pay_due_date: String,
+    val penalty: Int,
+    val prv_ADJ: Int,
+    val pur_CD: Int,
+    val rcpt_dt: String,
+    val rebate: Int,
+    val receipt_no: String,
+    val sr_no: Int,
+    val surcharge: Int,
+    val tax_EXAM_UPTO: String,
+    val tax_FROM: String,
+    val tax_HEAD: String,
+    val tax_MODE: String,
+    val tax_UPTO: String,
+    val tax_clear_upto: String,
+    val tax_from_date: String,
+    val tax_upto_date: String,
+    val transaction_no: String
+)

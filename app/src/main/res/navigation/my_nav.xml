@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/my_nav"
+    app:startDestination="@id/mainActivity">
+
+    <activity
+        android:id="@+id/mainActivity"
+        android:name="com.nic.mparivahan.MainActivity"
+        android:label="activity_main"
+        tools:layout="@layout/activity_main" />
+
+    <fragment
+        android:id="@+id/reportTrafficViolationFragment"
+        android:name="com.nic.mparivahan.ReportTrafficViolationFragment"
+        android:label="fragment_report_traffic_violation"
+        tools:layout="@layout/fragment_report_traffic_violation">
+        <action
+            android:id="@+id/action_reportTrafficViolationFragment_to_mainActivity"
+            app:destination="@id/mainActivity" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/complaintListFragment"
+        android:name="com.nic.mparivahan.ComplaintListFragment"
+        android:label="fragment_complaint_list"
+        tools:layout="@layout/fragment_complaint_list">
+        <action
+            android:id="@+id/action_complaintListFragment_to_reportTrafficViolationFragment"
+            app:destination="@id/reportTrafficViolationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/complaintDetailFragment"
+        android:name="com.nic.mparivahan.ComplaintDetailFragment"
+        android:label="fragment_complaint_detail"
+        tools:layout="@layout/fragment_complaint_detail">
+        <action
+            android:id="@+id/action_complaintDetailFragment_to_complaintListFragment"
+            app:destination="@id/complaintListFragment" />
+    </fragment>
+
+</navigation>

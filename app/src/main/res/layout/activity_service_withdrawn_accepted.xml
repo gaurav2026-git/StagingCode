@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:baselineAligned="false"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/mHeader"
+        layout="@layout/mvvm_header" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/mHeader"
+        android:background="@drawable/mvvm_linear"
+
+        android:gravity="center|left|top"
+        android:padding="@dimen/_8sdp">
+
+        <com.nic.mparivahan.MyTextView
+            android:id="@+id/txtServiceWithdrawnAccepted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/imgWithdrawAccepted"
+            android:fontFamily="@font/robot_bold"
+            android:gravity="center"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:text="Your request for service withdrawn is accepted"
+            android:textColor="#4D526B"
+            android:textSize="@dimen/_16ssp"
+            tools:ignore="HardcodedText" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgWithdrawAccepted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_8sdp"
+            app:srcCompat="@drawable/ic_withdraw_accept_terms" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOkay"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_alignParentBottom="true"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:layout_marginBottom="@dimen/_12sdp"
+            android:background="@drawable/button_cyan_theme"
+            android:gravity="center"
+            android:minHeight="50dp"
+            android:text="@string/ok_text"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+
+    </RelativeLayout>
+
+
+</RelativeLayout>

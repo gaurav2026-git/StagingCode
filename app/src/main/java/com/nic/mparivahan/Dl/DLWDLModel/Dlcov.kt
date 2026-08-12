@@ -1,0 +1,41 @@
+package com.nic.mparivahan.Dl.DLWDLModel
+
+import androidx.annotation.Keep
+
+@Keep
+
+data class Dlcov(
+    val badgeIssuedAuth: Any,
+    val badgeIssuedt: Any,
+    val badgeNo: Any,
+    val covIssueAuthCode: Any,
+    val covIssuedt: Any,
+    val covabbrv: String,
+    val covdesc: String,
+    val dbcImvDesig: Any,
+    val dbcImvName: Any,
+    val dcApplno: Int,
+    val dcAuthDt: Any,
+    val dcAuthNo: Any,
+    val dcCovStatus: String,
+    val dcCovcd: Int,
+    val dcEndorseNo: String,
+    val dcEndorsedt: String,
+    val dcEndorsetime: String,
+    val dcInvcrgNo: Any,
+    val dcInvrgdesc: Any,
+    val dcIssRtocode: Any,
+    val dcIssuedt: String,
+    val dcLicno: String,
+    val dcReflicNo: Any,
+    val dcReflicType: Any,
+    val dcTokenId: Any,
+    val dlBacklogCovEndtime: Any,
+    val dlTestdate: Any,
+    val endouserid: Int,
+    val olaName: String,
+    val olacd: String,
+    val veBadgeIssue: Any,
+    val veShortdesc: String,
+    val vecatg: String
+)

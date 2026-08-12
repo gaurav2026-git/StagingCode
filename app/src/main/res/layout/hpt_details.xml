@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/mvvm_linear"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_weight="2.7"
+                    android:id="@+id/vehicleNumberTv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:text="@string/vehicle_no_dlyyxx0000"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+
+
+                <TextView
+                    android:gravity="center"
+                    android:layout_weight="2.3"
+                    android:id="@+id/vehicle_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:maxLines="2"
+                    android:text="@string/view_vehicle_details"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:visibility="visible"
+                android:fontFamily="@font/poppins_regular"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:maxLines="1"
+                android:text="@string/vahan_hypothecation_termination"
+                android:id="@+id/vahan_hypothecation_termination"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14ssp"/>
+
+            <include
+                android:id="@+id/rc_ind"
+                layout="@layout/item_rc_indicator" />
+
+            <include
+                android:id="@+id/stepper_layout"
+                layout="@layout/vahan_step_layout" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_20sdp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/hypoDetailsCv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_style"
+                    android:backgroundTint="#DBE7EC"
+                    android:padding="@dimen/_10sdp"
+                    android:translationZ="0.1dp"
+                    app:cardBackgroundColor="#DBE7EC"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="0dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/header_title_hypo_details"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="14dp"
+                            android:layout_marginBottom="14dp"
+                            android:text="@string/vahan_hypothecation_details"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_10sdp"
+                            android:textStyle="bold"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <ImageView
+                            android:visibility="invisible"
+                            android:id="@+id/downArrowHypoDetails"
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:srcCompat="@drawable/ic_arrow_down" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:id="@+id/layoutHypoDetails"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_style"
+                    android:backgroundTint="#F1F6F8"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:targetApi="lollipop">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_30sdp"
+                        android:text="@string/vahan_type"
+                        android:id="@+id/vahan_type"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:textColor="@color/black"
+                        android:id="@+id/typeTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:focusable="false"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vahan_financer_name"
+                        android:id="@+id/vahan_financer_name"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:textColor="@color/black"
+                        android:id="@+id/financerNameTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:focusable="false"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:visibility="gone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vahan_financer_branch"
+                        android:id="@+id/vahan_financer_branch"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:visibility="gone"
+                        android:id="@+id/financerBranchTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:focusable="false"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vahan_financer_add"
+                        android:id="@+id/vahan_financer_add"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+
+                        android:id="@+id/financer_Add_Tv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:textColor="@color/black"
+                        android:focusable="false"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vahan_finance_from_date"
+                        android:id="@+id/vahan_finance_from_date"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <TextView
+                        android:textColor="@color/black"
+                        android:backgroundTint="#FFFFFF"
+                        android:id="@+id/financeFromDateTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:maxLength="10"
+                        android:paddingVertical="@dimen/_5sdp"
+                        android:paddingStart="@dimen/_10sdp"
+                        android:paddingLeft="@dimen/_10sdp"
+                        android:paddingEnd="@dimen/_5sdp"
+                        android:paddingRight="@dimen/_5sdp"
+                        android:textColorHint="@color/dl_service_color"
+                        android:textSize="13sp"
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/finance_upto_date"
+                        android:id="@+id/finance_upto_date2"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <TextView
+                        android:hint="@string/select_date"
+                        android:id="@+id/finance_upto_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:backgroundTint="#FFFFFF"
+                        android:background="@drawable/edit_text_style"
+                        android:drawableEnd="@drawable/c21"
+                        android:drawableRight="@drawable/c21"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:maxLength="10"
+                        android:paddingVertical="@dimen/_5sdp"
+                        android:paddingStart="@dimen/_10sdp"
+                        android:paddingLeft="@dimen/_10sdp"
+                        android:paddingEnd="@dimen/_5sdp"
+                        android:paddingRight="@dimen/_5sdp"
+                        android:textColorHint="@color/dl_service_color"
+                        android:textSize="13sp"
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+
+
+
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_20sdp">
+
+                <androidx.cardview.widget.CardView
+                    android:visibility="gone"
+
+                    android:id="@+id/hypoTermDetailsCv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_style"
+                    android:backgroundTint="#DBE7EC"
+                    android:padding="@dimen/_10sdp"
+                    android:translationZ="0.1dp"
+                    app:cardBackgroundColor="#DBE7EC"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="0dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/header_title_hypo_termination"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="14dp"
+                            android:layout_marginBottom="14dp"
+                            android:text="@string/vahan_hypothecation_termination_details"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_10sdp"
+                            android:textStyle="bold"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <ImageView
+                            android:id="@+id/downArrowHypoTermination"
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:srcCompat="@drawable/ic_arrow_down" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:id="@+id/layoutHypoTerm"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_style"
+                    android:backgroundTint="#F1F6F8"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:targetApi="lollipop">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_30sdp"
+                        android:text="@string/vahan_termination_bank_name"
+                        android:id="@+id/vahan_termination_bank_name"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/terminationBankNameTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:focusable="false"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vahan_term_branch_name"
+                        android:id="@+id/vahan_term_branch_name"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/terminationBranchNameTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:focusable="false"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vahan_term_branch_add"
+                        android:id="@+id/vahan_term_branch_add"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/branchAddTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:focusable="false"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_10sdp" />
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/vahan_term_noc_date"
+                        android:id="@+id/vahan_term_noc_date"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <TextView
+                        android:id="@+id/bankNocDateTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:backgroundTint="#FFFFFF"
+                        android:background="@drawable/edit_text_style"
+                        android:drawableEnd="@drawable/c21"
+                        android:drawableRight="@drawable/c21"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:maxLength="10"
+                        android:paddingVertical="@dimen/_5sdp"
+                        android:paddingStart="@dimen/_10sdp"
+                        android:paddingLeft="@dimen/_10sdp"
+                        android:paddingEnd="@dimen/_5sdp"
+                        android:paddingRight="@dimen/_5sdp"
+                        android:textColorHint="@color/dl_service_color"
+                        android:textSize="13sp"
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/nexgenttf"
+                android:text="@string/submit_request"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

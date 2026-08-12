@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/light_gray"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/mHeader"
+            layout="@layout/mvvm_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/mHeader"
+            android:layout_marginTop="-2dp"
+            android:background="@drawable/mvvm_linear"
+            android:gravity="center|left|top"
+            android:orientation="vertical"
+            tools:ignore="RtlHardcoded">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                tools:ignore="UselessParent">
+
+                <!--                <LinearLayout-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:orientation="vertical"-->
+                <!--                    android:padding="@dimen/_6sdp">-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:layout_marginVertical="@dimen/_16sdp"
+                    android:backgroundTint="#F1F6F8"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_2sdp"
+                    android:visibility="visible">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#DBE7EC"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_5sdp">
+
+                        <TextView
+                            android:id="@+id/state_rto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_1sdp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:text="@string/state_rto"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#F1F6F8"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:visibility="visible">
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/txt_req_submit"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:text="@string/state"
+                            android:fontFamily="@font/roboto_medium"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:visibility="visible"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:visibility="visible">
+
+                            <Spinner
+                                android:id="@+id/current_state"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:minHeight="@dimen/_35sdp"
+                                android:textAllCaps="true" />
+
+                        </RelativeLayout>
+
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/txt_req_submit_rto"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:text="@string/rto"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:visibility="visible"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:visibility="visible">
+
+                            <Spinner
+                                android:id="@+id/current_rto"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:minHeight="@dimen/_35sdp"
+                                android:textAllCaps="true" />
+
+
+                        </FrameLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#DBE7EC"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_5sdp">
+
+                        <TextView
+                            android:id="@+id/txtappdetails"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:text="@string/personal_details"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#F1F6F8"
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        android:visibility="visible">
+
+
+                        <TextView
+                            android:id="@+id/txtApplicantName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:text="@string/first_name"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etApplicantName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_first_name"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="17"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtApplicantmdlName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:text="@string/middle_name"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etApplicantmdlName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_middle_name"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="6"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtApplicantlastName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:text="@string/last_name"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etApplicantlastName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_last_name"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="17"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtRelation"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:text="@string/relation_is"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:padding="4dp">
+
+                            <Spinner
+                                android:id="@+id/spnRelation"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_30sdp"
+                                android:textAllCaps="true" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/txtrelfname"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="10dp"
+                            android:text="@string/first_name"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/txtrelfnameval"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_first_name"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="17"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtrelmname"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="05dp"
+                            android:text="@string/middle_name"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/txtrelmnameval"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_middle_name"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="6"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtrellname"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="05dp"
+                            android:text="@string/last_name"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/txtrellnameval"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_last_name"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="17"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+
+                        <TextView
+                            android:id="@+id/txtGender"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/gender"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <RadioGroup
+                            android:id="@+id/genderRg"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:orientation="horizontal"
+                            android:weightSum="3">
+
+                            <RadioButton
+                                android:id="@+id/maleRb"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight=".75"
+                                android:checked="true"
+                                android:fontFamily="@font/roboto_medium"
+                                android:text="@string/male"
+                                android:textSize="14sp" />
+
+                            <RadioButton
+                                android:id="@+id/femaleRb"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight=".75"
+                                android:fontFamily="@font/roboto_medium"
+                                android:text="@string/female"
+                                android:textSize="14sp" />
+
+                            <RadioButton
+                                android:id="@+id/transgenderRb"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_5sdp"
+                                android:layout_weight="1.25"
+                                android:fontFamily="@font/roboto_medium"
+                                android:text="@string/transgender"
+                                android:textSize="14sp" />
+
+                        </RadioGroup>
+
+                        <TextView
+                            android:id="@+id/txtDob"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/dob"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <TextView
+                            android:id="@+id/dl_dob"
+                            android:layout_width="match_parent"
+                            android:layout_height="45dp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:drawablePadding="@dimen/_20sdp"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_date_of_birth"
+                            android:maxLength="10"
+                            android:paddingLeft="15dp"
+                            android:paddingRight="10dp"
+                            android:text=""
+                            android:textSize="14sp"
+                            app:drawableRightCompat="@drawable/c21" />
+
+                        <TextView
+                            android:id="@+id/txtBirthPlace"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/birth_place_cl"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etBirthPlace"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_birth_place"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="30"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtReligion"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/religion"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF">
+
+                            <Spinner
+                                android:id="@+id/spnReligion"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_30sdp"
+                                android:textAllCaps="true" />
+
+
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/txtEducationQ"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/education_qualification"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF">
+
+                            <Spinner
+                                android:id="@+id/spnEduQual"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_30sdp"
+                                android:textAllCaps="true" />
+
+
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/txtBloodGroup"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/blood_group"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF">
+
+                            <Spinner
+                                android:id="@+id/spnBloodGroup"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:minHeight="@dimen/_30sdp"
+                                android:textAllCaps="true" />
+
+
+                        </FrameLayout>
+
+
+                        <TextView
+                            android:id="@+id/txtPhoneNo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/phone_number1"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etPhoneNo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_phone_no"
+                            android:importantForAutofill="no"
+                            android:inputType="phone"
+                            android:maxLength="11"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtEmailId"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/email_id"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etEmailId"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_email"
+                            android:maxLength="30"
+                            android:importantForAutofill="no"
+                            android:inputType="textEmailAddress"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtMobileNo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/mobile_number_txt"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etMobileNo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_mobile_number_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="phone"
+                            android:maxLength="10"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtAltMobileNo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/alt_mobile_no"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etAltMobileNo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_alt_mobile_number_hint"
+                            android:importantForAutofill="no"
+                            android:inputType="phone"
+                            android:maxLength="10"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtIdentificationMark1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/identification_mark_1"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etIdentificationMark1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_identification_mark_1"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="30"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                        <TextView
+                            android:id="@+id/txtIdentificationMark2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_2sdp"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:text="@string/identification_mark_2"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:fontFamily="@font/roboto_medium" />
+
+                        <EditText
+                            android:id="@+id/etIdentificationMark2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_4sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:gravity="center|left"
+                            android:hint="@string/enter_identification_mark_1"
+                            android:importantForAutofill="no"
+                            android:inputType="text"
+                            android:maxLength="30"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TouchTargetSizeCheck" />
+
+                    </LinearLayout>
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnNext"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_marginHorizontal="5dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginBottom="30dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/button_style"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/next"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_12ssp"
+                        android:textStyle="bold"
+                        android:visibility="visible" />
+
+
+                </LinearLayout>
+
+
+            </ScrollView>
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+</layout>

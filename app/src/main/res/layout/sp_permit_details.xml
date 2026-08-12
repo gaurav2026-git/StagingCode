@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/layerlistexample"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header" />
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/topHolder"
+            android:layout_above="@+id/btnHolder"
+            android:background="@drawable/mvvm_linear"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="@dimen/_10sdp"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/topTitleTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/poppins_semi_bold"
+                    android:gravity="start"
+                    android:maxLines="1"
+                    android:text="@string/fill_special_permit_detail"
+                    android:textColor="@color/firefly"
+                    android:textSize="18sp" />
+
+                <RelativeLayout
+                    android:id="@+id/paymentStatusRl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp">
+
+                    <CheckedTextView
+                        android:id="@+id/routeLengthCb"
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="true"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:maxLines="2"
+                        android:minLines="2"
+                        android:text="@string/route_length_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/firefly"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:id="@+id/paymentView"
+                        android:layout_width="match_parent"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_toStartOf="@+id/routeLengthCb"
+                        android:layout_toEndOf="@+id/basicDetailsCb"
+                        android:background="@color/geyser" />
+
+
+                    <CheckedTextView
+                        android:id="@+id/basicDetailsCb"
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="true"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:maxLines="2"
+                        android:minLines="2"
+                        android:text="@string/special_basic_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/firefly"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:id="@+id/receiptView"
+                        android:layout_width="match_parent"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_toStartOf="@+id/specialDetailCb"
+                        android:layout_toEndOf="@+id/routeLengthCb"
+                        android:background="@color/geyser" />
+
+
+                    <CheckedTextView
+                        android:id="@+id/specialDetailCb"
+                        android:layout_width="70dp"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="false"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:maxLines="2"
+                        android:minLines="2"
+                        android:text="@string/special_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="#B3071219"
+                        android:textSize="12sp"
+                        android:textStyle="normal" />
+
+
+                </RelativeLayout>
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txt_instruction"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@drawable/red_edit_text_style"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="10dp"
+                    android:text="@string/leave_section"
+                    android:textColor="@color/red_new"
+                    android:textSize="11sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/routeLengthTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_18sdp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:text="@string/route_length"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/routeLengthValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:gravity="center_vertical"
+                    android:hint="@string/route_length"
+                    android:inputType="number"
+                    android:maxLines="1"
+                    android:padding="12dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/text_color"
+                    android:textSize="14sp"
+                    android:textStyle="normal" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/serviceTypeTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:text="@string/camp_service_type_txt"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp">
+
+                    <Spinner
+                        android:id="@+id/serviceTypeSpn"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@drawable/edit_text_style"
+                        android:spinnerMode="dialog"
+                        tools:ignore="TouchTargetSizeCheck" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:id="@+id/rightReasonPin"
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/down_arrow"
+                            tools:ignore="ContentDescription" />
+
+                    </LinearLayout>
+
+                </FrameLayout>
+
+
+            </LinearLayout>
+
+
+        </ScrollView>
+
+
+        <LinearLayout
+            android:id="@+id/btnHolder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="@dimen/_7sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/reset"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_weight="1"
+                android:background="@drawable/button_white_theme"
+                app:buttonText="@string/back"
+                app:buttonTextColor="@color/never_mix"
+                app:buttonTextSize="14sp"
+                app:progressColor="#ffffff"
+                app:progressWidth="1dp" />
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/id_next_service"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                app:buttonText="@string/next"
+                app:buttonTextColor="@color/white"
+                app:buttonTextSize="14sp"
+                app:progressColor="#ffffff"
+                app:progressWidth="1dp" />
+
+        </LinearLayout>
+    </RelativeLayout>
+</layout>

@@ -1,0 +1,9 @@
+package com.nic.mparivahan.LLMainScreen.UpdatedFetchDetails
+
+import java.io.Serializable
+
+data class Covobj(
+    val covAbbr: String,
+    val covCd: Int,
+    val covType: String
+): Serializable

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:background="#60000000">
+
+    <ImageView
+        android:id="@+id/id_statusDocumentCancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="@dimen/_10sdp"
+        android:background="@drawable/ic_download_status_cancel"
+        tools:ignore="ContentDescription" />
+
+    <com.nic.mparivahan.MyTextView
+        android:id="@+id/id_download_fee_receipt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/id_statusDocumentCancel"
+        android:layout_alignParentEnd="true"
+        android:layout_marginHorizontal="@dimen/_25sdp"
+        android:layout_marginVertical="@dimen/_20sdp"
+        android:drawableEnd="@drawable/ic_download_open_file"
+        android:drawablePadding="@dimen/_12sdp"
+        android:fontFamily="@font/nexgenttf"
+        android:gravity="right"
+        android:text="Fee Receipt"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_14ssp"
+        android:textStyle="bold"/>
+
+    <com.nic.mparivahan.MyTextView
+        android:id="@+id/id_download_slot_receipt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/id_download_fee_receipt"
+        android:layout_alignParentEnd="true"
+        android:layout_marginHorizontal="@dimen/_25sdp"
+        android:layout_marginVertical="@dimen/_10sdp"
+        android:drawableEnd="@drawable/ic_download_open_file"
+        android:drawablePadding="@dimen/_12sdp"
+        android:fontFamily="@font/nexgenttf"
+        android:gravity="right"
+        android:text="@string/slot_receipt"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_14ssp"
+        android:textStyle="bold"/>
+
+
+</RelativeLayout>

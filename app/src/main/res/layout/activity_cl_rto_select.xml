@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dashboard"
+    android:gravity="center|top"
+    android:minWidth="350dp"
+    android:orientation="vertical">
+
+    <!--
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+    -->
+
+    <!--
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+    -->
+
+    <include
+        layout="@layout/mvvm_header"
+        android:visibility="gone"></include>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+
+            <com.nic.mparivahan.dlservices.widget.MyTextView
+                android:id="@+id/dl_number_new"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_regular"
+                android:gravity="center|left"
+                android:textColor="@color/never_mix"
+                android:textSize="18sp"
+                android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+
+            <TextView
+                android:id="@+id/dl_no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/edit_text_style"
+                android:padding="10dp"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:visibility="gone" />
+
+
+            <com.nic.mparivahan.dlservices.widget.MyTextView
+                android:id="@+id/txt_req_submit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="@string/current_state"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/edit_text_style">
+
+                <Spinner
+                    android:id="@+id/current_state"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/_35sdp"
+                    android:textAllCaps="true" />
+
+            </RelativeLayout>
+
+
+            <com.nic.mparivahan.dlservices.widget.MyTextView
+                android:id="@+id/txt_req_submit_rto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="@string/current_rto"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:background="@drawable/edit_text_style">
+
+                <Spinner
+                    android:id="@+id/current_rto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="@dimen/_35sdp"
+                    android:textAllCaps="true" />
+
+                <ImageView
+                    android:layout_width="@dimen/_15sdp"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_gravity="right|center"
+                    android:layout_marginRight="@dimen/_5sdp"
+                    android:src="@drawable/a1"></ImageView>
+
+            </FrameLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                    android:id="@+id/txt_service_cancel"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_gravity="bottom"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginTop="@dimen/_25sdp"
+                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/shape_red"
+                    android:gravity="center"
+                    app:buttonText="@string/cancel"
+                    app:buttonTextColor="@color/white"
+                    app:buttonTextSize="12sp"
+                    app:progressColor="#ffffff"
+                    app:progressWidth="1dp" />
+
+
+                <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                    android:id="@+id/txt_service_submit"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_gravity="bottom"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="@dimen/_25sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/sign_in_new"
+                    android:gravity="center"
+                    app:buttonText="@string/next"
+                    app:buttonTextColor="@color/white"
+                    app:buttonTextSize="12sp"
+                    app:progressColor="#ffffff"
+                    app:progressWidth="1dp" />
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
+

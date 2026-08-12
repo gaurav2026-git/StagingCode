@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:minWidth="325dp"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#EAEDEF"
+        android:gravity="center|left"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <ImageView
+            android:id="@+id/mvvm_back"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:padding="1dp"
+            android:src="@drawable/mvvm_back" />
+
+        <LinearLayout
+            android:id="@+id/ll_home"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/ll_homee"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:paddingTop="@dimen/_2sdp"
+                    android:id="@+id/service_label"
+                    style="@style/TextAppearance.AppCompat.Body2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="5dp"
+                    android:layout_toRightOf="@+id/mvvm_back"
+                    android:fontFamily="@font/poppins_regular"
+                    android:gravity="center|left"
+                    android:layout_gravity="center"
+                    android:maxLines="1"
+                    android:layout_weight="1.4"
+                    android:text="DL Services"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+
+
+                <TextView
+                    android:paddingTop="@dimen/_2sdp"
+                    android:id="@+id/service_label_dl"
+                    style="@style/TextAppearance.AppCompat.Body2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="5dp"
+                    android:layout_toRightOf="@+id/mvvm_back"
+                    android:fontFamily="@font/poppins_regular"
+                    android:gravity="center|right"
+                    android:layout_gravity="center"
+                    android:maxLines="1"
+                    android:layout_weight="1.4"
+                    android:textColor="@color/never_mix"
+                    android:textSize="@dimen/_11ssp"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/service_label_two"
+                style="@style/TextAppearance.AppCompat.Body2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="@dimen/_5sdp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:layout_toRightOf="@+id/mvvm_back"
+                android:fontFamily="@font/poppins_regular"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:text="REN, DUP, CA, Change in Name/DOB &amp; others"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_10ssp"
+                android:visibility="gone" />
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/cancelIv"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:layout_gravity="end"
+        android:layout_margin="5dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/cross"
+        android:visibility="gone"
+        tools:ignore="ContentDescription" />
+
+    <com.nic.mparivahan.dlservices.widget.MyTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_regular"
+        android:gravity="center|left"
+        android:textColor="@color/never_mix"
+        android:textSize="5sp"
+        android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+
+    <com.nic.mparivahan.dlservices.widget.MyTextView
+        android:id="@+id/dl_number_new"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:fontFamily="@font/poppins_regular"
+        android:gravity="center|left"
+        android:text="WB01 20010110681"
+        android:textColor="@color/never_mix"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:visibility="gone"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="70dp"
+        android:background="@drawable/bg_style"
+        android:orientation="vertical">
+
+
+        <com.nic.mparivahan.MyTextView
+	    android:id="@+id/select_Service_apply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="40dp"
+            android:gravity="center|left"
+            android:text="Select the service to apply"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/service_selection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_weight="0"
+            android:padding="@dimen/_5sdp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dip"
+            android:layout_weight="1"
+            android:gravity="center|bottom"
+            android:orientation="horizontal">
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/pop_up_reset"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                android:gravity="center"
+                android:padding="15dp"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:buttonText="@string/cancel" />
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/pop_up_proceed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                android:gravity="center"
+                android:padding="15dp"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:buttonText="@string/Proceed" />
+
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

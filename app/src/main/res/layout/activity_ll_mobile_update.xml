@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/mHeader"
+            layout="@layout/mvvm_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/mHeader"
+
+            android:layout_marginTop="-2dp"
+            android:background="@drawable/mvvm_linear"
+            android:gravity="center|left|top"
+            android:orientation="vertical">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/dl_no_txt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:gravity="center"
+                        android:textColor="@color/never_mix"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:layout_marginTop="@dimen/_1sdp"
+                        android:visibility="gone"
+                        android:orientation="horizontal">
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/select_service"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:text="Update Mobile Number"
+                            android:textColor="@color/black"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="right|center"
+                            android:padding="1dp">
+
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/icon_image"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="20dp"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:src="@drawable/avtar_icon" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/round_card_view"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="0dp"
+                                android:visibility="visible"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:id="@+id/iv_report_traffic_violation_icon"
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp" />
+
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:visibility="gone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/_8sdp"
+                        android:layout_marginRight="@dimen/_8sdp"
+                        android:orientation="horizontal">
+
+                        <include layout="@layout/photo_signature_link" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/edit_text_layout_ca_details"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_10sdp"
+                        android:visibility="visible"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0.0"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_old_mob_no"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="Old Mobile Number"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_marginStart="@dimen/_5sdp"/>
+
+
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/old_mob_number"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/edit_text_style"
+                            android:hint="NA"
+                            android:focusableInTouchMode="false"
+                            android:padding="10dp"
+                            android:textSize="14dp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_new_mob_no"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="New Mobile Number"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_12sdp"
+                            android:layout_marginStart="@dimen/_5sdp" />
+
+
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/new_mob_number"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="8dp"
+                            android:background="@drawable/edit_text_style"
+                            android:hint="Enter your mobile no."
+                            android:inputType="number"
+                            android:maxLength="10"
+                            android:padding="10dp"
+                            android:textSize="14dp" />
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginTop="@dimen/_10sdp">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:id="@+id/tv_remark_reason"
+                                android:fontFamily="@font/roboto_medium"
+                                android:text="Remark / Reason"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_12sdp"
+                                android:layout_marginStart="@dimen/_5sdp"/>
+
+                            <EditText
+                                android:id="@+id/remark_reason_et"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/_80sdp"
+                                android:layout_marginTop="@dimen/_8sdp"
+                                android:layout_marginBottom="@dimen/_8sdp"
+                                android:background="@drawable/edit_text_style"
+                                android:gravity="left|top"
+                                android:hint="Enter Reason"
+                                android:inputType="textCapCharacters"
+                                android:padding="@dimen/_10sdp"
+                                android:textSize="@dimen/_10sdp" />
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </ScrollView>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginRight="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:layout_alignParentBottom="true"
+            android:orientation="horizontal">
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/cancel_cwl"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_weight="1"
+                android:background="@drawable/button_white_theme"
+                app:buttonText="Cancel"
+                app:buttonTextColor="@color/never_mix"
+                app:buttonTextSize="14sp"
+                app:progressColor="#ffffff"
+                app:progressWidth="1dp" />
+
+            <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                android:id="@+id/submit_cwl"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                app:buttonText="Submit"
+                android:layout_marginLeft="@dimen/_5sdp"
+                app:buttonTextColor="@color/white"
+                app:buttonTextSize="14sp"
+                app:progressColor="#ffffff"
+                app:progressWidth="1dp" />
+
+        </LinearLayout>
+    </RelativeLayout>
+</layout>

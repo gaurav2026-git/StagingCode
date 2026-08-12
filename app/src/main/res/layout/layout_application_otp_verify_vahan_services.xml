@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/layerlistexample"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tools:ignore="UselessParent">
+
+            <include
+                android:id="@+id/applicationStatusHeader"
+                layout="@layout/vahan_echallan_header" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/mvvm_linear"
+                android:gravity="center|left|top"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <com.nic.mparivahan.MyTextView
+                        android:visibility="gone"
+                        android:id="@+id/idLayoutTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="Application Status"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_14ssp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="@dimen/_15sdp">
+
+                        <com.nic.mparivahan.MyTextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/nexgenttf"
+                            android:text="@string/application_no"
+                            android:textColor="@color/gray"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/txt_application_no_value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/nexgenttf"
+                            android:gravity="right"
+                            android:text="XXXXXXXXXX"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="@dimen/_8sdp">
+
+                        <com.nic.mparivahan.MyTextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/nexgenttf"
+                            android:text="@string/registration_no"
+                            android:textColor="@color/gray"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/txt_engine_no_value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/nexgenttf"
+                            android:gravity="right"
+                            android:text="XXXX"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="@dimen/_8sdp">
+
+                        <com.nic.mparivahan.MyTextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/nexgenttf"
+                            android:text="@string/chassis_no"
+                            android:textColor="@color/gray"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/txt_chassis_no_value"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/nexgenttf"
+                            android:gravity="right"
+                            android:text="XXXXX"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/defaultOtpTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:gravity="center"
+                        android:layout_marginHorizontal="8dp"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="Enter OTP in below field that was sent to registered mobile number."
+                        android:textColor="@color/black"
+                        android:textSize="14sp"/>
+
+                    <com.nic.mparivahan.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/enter_otp"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="15dp">
+
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/et_otp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/sign_in_back"
+                            android:fontFamily="@font/nexgenttf"
+                            android:gravity="center_vertical"
+                            android:hint="Enter OTP"
+                            android:textIsSelectable="false"
+                            android:longClickable="false"
+                            android:maxLength="6"
+                            android:inputType="numberPassword"
+                            android:padding="15dp"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_12ssp" />
+
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center|right"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/showPassword"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_gravity="center|right"
+                                android:layout_marginRight="5dp"
+                                android:padding="15dp"
+                                android:src="@drawable/mvvm_visibility"
+                                tools:ignore="ContentDescription" />
+
+
+                        </LinearLayout>
+
+
+                    </FrameLayout>
+
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginTop="20dp"
+                        android:visibility="gone"
+                        android:layout_marginRight="10dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/wait_for_otp"
+                        android:textColor="@color/gray"
+                        android:textSize="16sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:visibility="gone"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/ref_close"
+                        android:textColor="@color/gray"
+                        android:textSize="16sp"/>
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/txt_resend_otp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:gravity="center"
+                        android:text="@string/resend_otp"
+                        android:textColor="@color/light_cyan"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        tools:ignore="RtlHardcoded" />
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/time_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:gravity="center"
+                        android:textColor="@color/never_mix"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnVerify"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/_30sdp"
+                        android:background="@drawable/button_cyan_theme"
+                        android:gravity="center"
+                        android:minHeight="50dp"
+                        android:text="@string/verify"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnCancel"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/_20sdp"
+                        android:background="@drawable/button_cyan_border_theme"
+                        android:gravity="center"
+                        android:minHeight="50dp"
+                        android:shadowColor="@color/dark_grey"
+                        android:text="@string/cancel"
+                        android:textAllCaps="false"
+                        android:textColor="@color/light_cyan"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+</ScrollView>
+

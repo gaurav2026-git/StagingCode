@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/layerlistexample"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/mHeader"
+            layout="@layout/sarathi_header" />
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:background="@drawable/bg_style"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+
+                <com.nic.mparivahan.dlservices.widget.MyTextView
+                    android:id="@+id/txt_dl_service"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="@string/conductor_license_services"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+
+                <TextView
+                    android:id="@+id/btn_my_vehicle_two"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    android:background="@drawable/button_style"
+                    android:fontFamily="@font/nexgenttf"
+                    android:gravity="center"
+                    android:padding="14dp"
+                    android:visibility="gone"
+                    android:text="@string/enter_ll_driving_license"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="13sp"
+                    android:textStyle="normal" />
+
+
+                <LinearLayout
+                    android:id="@+id/other_New_VehicleLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="visible">
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_dl_no"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="30dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/learner_licence_no"
+                        android:textColor="#071219"
+                        android:textSize="13sp"
+                        android:textStyle="bold"/>
+
+                    <EditText
+                        android:id="@+id/cl_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890-/ "
+                        android:hint="@string/enter_ll_license_number"
+                        android:inputType="textCapCharacters"
+                        android:maxLength="18"
+                        android:padding="10dp"
+                        android:imeOptions="actionDone"
+                        android:textSize="13sp"
+                        tools:ignore="TextFields"
+                        android:importantForAutofill="no" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/chassi_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="@font/nexgenttf"
+                        android:text="@string/date_of_birth"
+                        android:textColor="#071219"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/dl_dob"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_marginTop="@dimen/_2sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:hint="@string/enter_date_of_birth"
+                        android:maxLength="10"
+                        android:paddingStart="15dp"
+                        android:paddingEnd="15dp"
+                        android:textSize="13sp"
+                        app:drawableRightCompat="@drawable/c21" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:orientation="horizontal"
+                android:paddingLeft="0dp"
+                android:paddingRight="0dp"
+                tools:ignore="UselessParent">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btn_reset"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_style"
+                    android:fontFamily="@font/nexgenttf"
+                    android:text="@string/reset"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:visibility="visible" />
+
+                <androidx.appcompat.widget.AppCompatButton
+
+                    android:id="@+id/btn_submit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_style"
+                    android:fontFamily="@font/nexgenttf"
+                    android:text="@string/submit"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:visibility="visible" />
+
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</layout>
+

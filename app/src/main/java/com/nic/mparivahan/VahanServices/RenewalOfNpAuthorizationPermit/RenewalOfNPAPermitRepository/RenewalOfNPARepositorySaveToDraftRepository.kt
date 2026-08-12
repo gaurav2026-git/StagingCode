@@ -1,0 +1,9 @@
+package com.nic.mparivahan.VahanServices.RenewalOfNpAuthorizationPermit.RenewalOfNPAPermitRepository
+
+import com.nic.mparivahan.VahanServices.RenewalOfNpAuthorizationPermit.RenewalOfNPAPermitService.RenewalOfNPARepositorySaveToDraftService
+import okhttp3.RequestBody
+
+class RenewalOfNPARepositorySaveToDraftRepository constructor(private val retrofitService: RenewalOfNPARepositorySaveToDraftService)
+{
+    fun saveToDraft(requestBody: RequestBody,currentTime: String) = retrofitService.savetoDraftPermit(requestBody,currentTime)
+}

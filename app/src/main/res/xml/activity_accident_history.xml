@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/light_gray"
+        android:orientation="vertical">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+                <include
+                    android:id="@+id/header_acc_history"
+                    layout="@layout/mvvm_header"></include>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/mvvm_linear"
+                    android:gravity="center|left|top"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_margin="5dp"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="10dp"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:paddingTop="3dp"
+                            android:paddingBottom="3dp"
+                            android:visibility="visible">
+
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/cv_report_complaint"
+                                android:layout_width="match_parent"
+                                android:layout_height="110dp"
+                                android:layout_gravity="center"
+                                android:layout_marginLeft="15dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginRight="10dp"
+                                android:layout_marginBottom="10dp"
+                                android:layout_weight="1"
+                                app:cardCornerRadius="20dp">
+
+                                <com.google.android.material.card.MaterialCardView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:layout_weight="1"
+                                    app:cardCornerRadius="20dp"
+                                    app:elevation="0dp"
+                                    app:strokeColor="@color/gray"
+                                    app:strokeWidth="2dp">
+
+                                    <LinearLayout
+                                        android:id="@+id/ll_reg_complaint"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:background="@color/white"
+                                        android:gravity="center"
+                                        android:orientation="vertical">
+
+                                        <ImageView
+                                            android:layout_width="@dimen/_30sdp"
+                                            android:layout_height="@dimen/_30sdp"
+                                            android:layout_marginBottom="5dp"
+                                            app:srcCompat="@drawable/ic_report_accident" />
+
+                                        <TextView
+                                            android:id="@+id/logo_reg_acc_repo"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_gravity="center"
+                                            android:fontFamily="@font/poppins_regular"
+                                            android:gravity="center"
+                                            android:paddingLeft="4dp"
+                                            android:paddingRight="4dp"
+                                            android:text="@string/reg_account"
+                                            android:textColor="@color/black"
+                                            android:textSize="12dp" />
+
+
+                                    </LinearLayout>
+
+                                </com.google.android.material.card.MaterialCardView>
+
+
+                            </androidx.cardview.widget.CardView>
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:layout_width="match_parent"
+                                android:layout_height="110dp"
+                                android:layout_marginLeft="15dp"
+                                android:layout_marginRight="10dp"
+                                android:layout_weight="1"
+                                android:visibility="gone"
+                                app:cardCornerRadius="20dp"
+                                app:elevation="0dp"
+                                app:strokeColor="@color/gray"
+                                app:strokeWidth="2dp">
+
+                                <LinearLayout
+                                    android:id="@+id/ll_dashboard"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="@color/white"
+                                    android:gravity="center"
+                                    android:orientation="vertical">
+
+                                    <ImageView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginBottom="10dp"
+                                        app:srcCompat="@drawable/ic_report_accident" />
+
+                                    <TextView
+                                        android:id="@+id/logo_dashboard"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:fontFamily="@font/poppins_regular"
+                                        android:gravity="center"
+                                        android:paddingLeft="4dp"
+                                        android:paddingRight="4dp"
+                                        android:text="Dashboard"
+                                        android:textColor="@color/black"
+                                        android:textSize="12dp" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/cv_complaint_status"
+                                android:layout_width="match_parent"
+                                android:layout_height="110dp"
+                                android:layout_marginLeft="10dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginRight="15dp"
+                                android:layout_marginBottom="10dp"
+                                android:layout_weight="1"
+                                app:cardCornerRadius="20dp"
+                                app:elevation="0dp"
+                                app:strokeWidth="2dp">
+
+                                <LinearLayout
+                                    android:id="@+id/ll_comp_history"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="@color/never_mix"
+                                    android:gravity="center"
+                                    android:orientation="vertical">
+
+                                    <ImageView
+                                        android:layout_width="@dimen/_35sdp"
+                                        android:layout_height="@dimen/_35sdp"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        app:srcCompat="@drawable/newicon" />
+
+                                    <TextView
+                                        android:id="@+id/logo_repo_acc_hist"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:fontFamily="@font/poppins_regular"
+                                        android:gravity="center"
+                                        android:paddingLeft="4dp"
+                                        android:paddingRight="4dp"
+                                        android:text="@string/registered_account"
+                                        android:textColor="@color/white"
+                                        android:textSize="12dp" />
+
+
+                                </LinearLayout>
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:layout_width="match_parent"
+                                android:layout_height="110dp"
+                                android:layout_marginLeft="15dp"
+                                android:layout_marginRight="10dp"
+                                android:layout_weight="1"
+                                android:visibility="visible"
+                                app:cardCornerRadius="20dp"
+                                app:elevation="0dp"
+                                app:strokeColor="@color/gray"
+                                app:strokeWidth="2dp">
+
+                                <LinearLayout
+                                    android:id="@+id/ll_hosp"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:background="@color/white"
+                                    android:gravity="center"
+                                    android:orientation="vertical">
+
+                                    <ImageView
+                                        android:layout_width="@dimen/_25sdp"
+                                        android:layout_height="@dimen/_25sdp"
+                                        android:layout_marginBottom="10dp"
+                                        app:srcCompat="@drawable/hospital" />
+
+                                    <TextView
+                                        android:id="@+id/txt_hosp"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:fontFamily="@font/poppins_regular"
+                                        android:gravity="center"
+                                        android:paddingLeft="4dp"
+                                        android:paddingRight="4dp"
+                                        android:text="Hospitals Nearby"
+                                        android:textColor="@color/black"
+                                        android:textSize="12dp" />
+
+                                </LinearLayout>
+
+                            </com.google.android.material.card.MaterialCardView>
+
+                        </LinearLayout>
+
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:id="@+id/tv_acc_repo_hist"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginTop="20dp"
+                                    android:text="Registered Account History"
+                                    android:textColor="@color/black"
+                                    android:textSize="17dp" />
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="50dp"
+                                    android:layout_marginStart="23dp"
+                                    android:layout_marginTop="18dp"
+                                    android:layout_marginEnd="23dp"
+                                    android:layout_marginBottom="25dp"
+                                    android:visibility="gone"
+                                    app:cardCornerRadius="10dp">
+
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+
+                                        android:layout_height="match_parent"
+                                        android:orientation="horizontal">
+
+                                        <androidx.appcompat.widget.AppCompatButton
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1"
+                                            android:background="@drawable/gradient_background"
+                                            android:text="In Progress"
+                                            android:textColor="@color/white" />
+
+                                        <androidx.appcompat.widget.AppCompatButton
+                                            android:layout_width="0dp"
+                                            android:layout_height="wrap_content"
+                                            android:layout_weight="1"
+                                            android:background="@color/white"
+                                            android:text="Done"
+                                            android:textColor="@color/black" />
+
+
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="10dp"
+                                    android:orientation="horizontal">
+
+                                    <TextView
+                                        android:id="@+id/ev_start_date"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:background="@drawable/edit_text_style"
+                                        android:drawableRight="@drawable/c21"
+                                        android:gravity="left|center"
+                                        android:hint="Start Date"
+                                        android:minHeight="50dp"
+                                        android:padding="10dp"
+                                        android:textColor="@color/black"
+                                        android:textSize="14sp" />
+
+                                    <TextView
+                                        android:id="@+id/ev_end_date"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginLeft="10dp"
+                                        android:layout_weight="1"
+                                        android:background="@drawable/edit_text_style"
+                                        android:drawableRight="@drawable/c21"
+                                        android:gravity="left|center"
+                                        android:hint="End Date"
+                                        android:minHeight="50dp"
+                                        android:padding="10dp"
+                                        android:textColor="@color/black"
+                                        android:textSize="14sp" />
+
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/txt_view_details"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginTop="10dp"
+                                    android:layout_marginRight="10dp"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/sign_in_new"
+                                    android:gravity="center"
+                                    android:minHeight="50dp"
+                                    android:text="@string/show"
+                                    android:textColor="@color/white"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold" />
+
+                                <ProgressBar
+                                    android:id="@+id/acc_hist_progress"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:visibility="gone"></ProgressBar>
+
+                                <androidx.recyclerview.widget.RecyclerView
+                                    android:id="@+id/lv_acc_list"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="10dp" />
+
+                            </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</LinearLayout>

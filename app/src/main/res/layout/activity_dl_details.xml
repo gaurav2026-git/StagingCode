@@ -1,0 +1,1090 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable
+            name="data"
+            type="com.nic.mparivahan.dlservices.data.model.DlRenewalResponse" /> <variable
+            name="presentAddress"
+            type="com.nic.mparivahan.dlservices.data.model.DlAddress" /> <variable
+            name="permanentAddress"
+            type="com.nic.mparivahan.dlservices.data.model.DlAddress" />
+        <import type="android.view.View"/>
+    </data>
+
+    <LinearLayout
+        android:id="@+id/submit_tv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/header_layout"
+            layout="@layout/mvvm_header" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/mvvm_linear">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/dl_details_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginLeft="12dp"
+                    android:layout_marginTop="16dp"
+                    android:padding="@dimen/_10sdp"
+                    android:text="Driving Licence Details"
+                    android:textColor="@color/black"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/dl_details_checked"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_marginTop="8dp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.14"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_details_title"
+                    app:srcCompat="@drawable/active_circle" />
+
+                <View
+                    android:id="@+id/view"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_4sdp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginLeft="4dp"
+                    android:visibility="visible"
+                    android:background="@color/light_gray"
+                    app:layout_constraintBottom_toBottomOf="@+id/dl_details_checked"
+                    app:layout_constraintStart_toEndOf="@+id/dl_details_checked"
+                    app:layout_constraintTop_toTopOf="@+id/dl_details_checked" />
+
+                <ImageView
+                    android:id="@+id/dl_details_unchecked1"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginLeft="4dp"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@+id/view"
+                    app:layout_constraintStart_toEndOf="@+id/view"
+                    app:layout_constraintTop_toTopOf="@+id/view"
+                    app:srcCompat="@drawable/deactive_circle" />
+
+                <View
+                    android:id="@+id/view2"
+                    android:layout_width="@dimen/_60sdp"
+                    android:layout_height="@dimen/_4sdp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginLeft="4dp"
+                    android:visibility="visible"
+                    android:background="@color/light_gray"
+                    app:layout_constraintBottom_toBottomOf="@+id/dl_details_unchecked1"
+                    app:layout_constraintStart_toEndOf="@+id/dl_details_unchecked1"
+                    app:layout_constraintTop_toTopOf="@+id/dl_details_unchecked1" />
+
+
+                <ImageView
+                    android:id="@+id/dl_details_unchecked2"
+                    android:layout_width="@dimen/_30sdp"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginLeft="4dp"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@+id/view2"
+                    app:layout_constraintStart_toEndOf="@+id/view2"
+                    app:layout_constraintTop_toTopOf="@+id/view2"
+                    app:srcCompat="@drawable/deactive_circle" />
+
+                <TextView
+                    android:id="@+id/dl_details_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="11dp"
+                    android:text="DL Detail"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="@+id/dl_details_checked"
+                    app:layout_constraintHorizontal_bias="0.777"
+                    app:layout_constraintStart_toStartOf="@+id/dl_details_checked"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_details_checked" />
+
+                <TextView
+                    android:id="@+id/textView5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="11dp"
+                    android:text="Submit"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="@+id/dl_details_unchecked1"
+                    app:layout_constraintStart_toEndOf="@+id/view"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_details_unchecked1" />
+
+                <TextView
+                    android:id="@+id/acknowledgemnet_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="11dp"
+                    android:text="Acknowledgemnet"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="@+id/dl_details_unchecked2"
+                    app:layout_constraintStart_toStartOf="@+id/dl_details_unchecked2"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_details_unchecked2" />
+
+                <com.nic.mparivahan.dlservices.widget.CircleImageView
+                    android:id="@+id/dl_profile_img"
+                    android:layout_width="@dimen/_80sdp"
+                    android:layout_height="@dimen/_85sdp"
+                    android:layout_marginTop="@dimen/_40sdp"
+                    android:src="@drawable/ic_profile"
+                    android:visibility="visible"
+                    app:imageUrl="@{data.dlresponse.dldetobj.get(0).bioImgObj.biPhoto}"
+                    app:layout_constraintStart_toStartOf="@+id/dl_details_title"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_details_tv"
+                    />
+
+                <TextView
+                    android:id="@+id/dl_num_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_12sdp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:visibility="visible"
+                    android:text="DL Numer"
+                    app:layout_constraintStart_toEndOf="@+id/dl_profile_img"
+                    app:layout_constraintTop_toTopOf="@+id/dl_profile_img" />
+
+                <TextView
+                    android:id="@+id/dl_no_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="8dp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).dlobj.dlLicno}"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_num_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_num_label" />
+
+                <ImageView
+                    android:id="@+id/signature_dl_owner_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_58sdp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:visibility="visible"
+                    android:layout_marginTop="8dp"
+                    app:imageUrl="@{data.dlresponse.dldetobj.get(0).bioImgObj.biSignature}"
+                    app:layout_constraintBottom_toBottomOf="@+id/dl_profile_img"
+                    app:layout_constraintStart_toEndOf="@+id/dl_profile_img"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_no_tv"
+                    />
+
+                <TextView
+                    android:id="@+id/dl_holder_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_13sdp"
+                    android:layout_marginTop="32dp"
+                    android:text="Driving Licence Holder Name"
+                    android:textStyle="bold"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_profile_img"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_profile_img" />
+
+                <TextView
+                    android:id="@+id/dl_holder_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="8dp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).bioObj.bioFullName}"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_holder_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_holder_label" />
+
+                <TextView
+                    android:id="@+id/dl_holder_s_d_w_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_13sdp"
+                    android:layout_marginTop="20dp"
+                    android:textStyle="bold"
+                    android:visibility="visible"
+                    android:text="Son / Daughter / Wife of"
+                    app:layout_constraintStart_toStartOf="@+id/dl_holder_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_holder_tv" />
+
+                <TextView
+                    android:id="@+id/dl_holder_s_d_w_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="8dp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).bioObj.bioSwdFullName}"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_holder_s_d_w_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_holder_s_d_w_label" />
+
+
+                <TextView
+                    android:id="@+id/dl_holder_dob_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_13sdp"
+                    android:layout_marginTop="20dp"
+                    android:textStyle="bold"
+                    android:visibility="visible"
+                    android:text="Date of Birth"
+                    app:layout_constraintStart_toStartOf="@+id/dl_holder_s_d_w_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_holder_s_d_w_tv" />
+
+                <TextView
+                    android:id="@+id/dl_holder_dob_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="8dp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).bioObj.bioDob}"
+                    app:layout_constraintStart_toStartOf="@+id/dl_holder_dob_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_holder_dob_label" />
+
+
+                <TextView
+                    android:id="@+id/dl_blood_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_13sdp"
+                    android:text="Blood Group"
+                    android:visibility="visible"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/dl_holder_dob_label"
+                    app:layout_constraintTop_toTopOf="@+id/dl_holder_dob_label" />
+
+                <TextView
+                    android:id="@+id/dl_blood_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="8dp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).bioObj.bioBloodGroupname}"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_blood_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_blood_label" />
+
+
+                <TextView
+                    android:id="@+id/dl_present_add_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_13sdp"
+                    android:layout_marginTop="20dp"
+                    android:textStyle="bold"
+                    android:visibility="visible"
+                    android:text="Present Address"
+                    app:layout_constraintStart_toStartOf="@+id/dl_holder_dob_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_holder_dob_tv" />
+
+                <TextView
+                    android:id="@+id/dl_present_add_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="8dp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).bioObj.bioTempAdd1 + ` ` + data.dlresponse.dldetobj.get(0).bioObj.bioTempAdd2 + ` `+data.dlresponse.dldetobj.get(0).bioObj.bioTempAdd3}"
+                    app:layout_constraintStart_toStartOf="@+id/dl_present_add_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_present_add_label" />
+
+                <View
+                    android:id="@+id/view3"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_2sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@color/light_gray"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_present_add_tv" />
+
+                <TextView
+                    android:id="@+id/dl_vehicle_class_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="20dp"
+                    android:text="VEHICLE CLASS"
+                    android:visibility="visible"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="@+id/dl_present_add_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/view3" />
+
+                <TextView
+                    android:id="@+id/dl_cov_abbr_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_18sdp"
+                    android:text="COV Abbr."
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_vehicle_class_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_vehicle_class_label" />
+
+                <TextView
+                    android:id="@+id/dl_issuing_authority_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:text="Issuing Authority"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@+id/dl_cov_abbr_tv"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="1.0"
+                    app:layout_constraintStart_toEndOf="@+id/dl_cov_abbr_tv"
+                    app:layout_constraintTop_toTopOf="@+id/dl_cov_abbr_tv" />
+
+                <View
+                    android:id="@+id/view4"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_1sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@color/light_gray"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="@+id/dl_issuing_authority_label"
+                    app:layout_constraintStart_toStartOf="@+id/dl_cov_abbr_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_cov_abbr_tv" />
+
+                <TextView
+                    android:id="@+id/lmv_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="LMV"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/view4"
+                    app:layout_constraintTop_toBottomOf="@+id/view4" />
+
+                <TextView
+                    android:id="@+id/dl_lmv_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@+id/lmv_label"
+                    app:layout_constraintEnd_toEndOf="@+id/dl_issuing_authority_label"
+                    app:layout_constraintTop_toTopOf="@+id/lmv_label"
+                    tools:text="RTO, Kolkata, West Bengal" />
+
+
+                <TextView
+                    android:id="@+id/trans_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Trans"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/lmv_label"
+                    app:layout_constraintTop_toBottomOf="@+id/lmv_label" />
+
+                <TextView
+                    android:id="@+id/dl_trans_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@+id/trans_label"
+                    app:layout_constraintEnd_toEndOf="@+id/dl_issuing_authority_label"
+                    app:layout_constraintTop_toTopOf="@+id/trans_label"
+                    tools:text="RTO, Kolkata, West Bengal" />
+
+
+                <View
+                    android:id="@+id/view5"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_1sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@color/light_gray"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="@+id/dl_issuing_authority_label"
+                    app:layout_constraintStart_toStartOf="@+id/dl_cov_abbr_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/trans_label" />
+
+                <TextView
+                    android:id="@+id/valid_period_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Validity Period"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/view5"
+                    app:layout_constraintTop_toBottomOf="@+id/view5" />
+
+                <TextView
+                    android:id="@+id/dl_valid_period_tv"
+                    android:layout_width="63dp"
+                    android:layout_height="23dp"
+                    android:textColor="#FC5050"
+                    android:visibility="visible"
+                    app:dlValidity="@{data.dlresponse.dldetobj.get(0).dlobj.dlTrValdtoDt}"
+                    app:layout_constraintBottom_toBottomOf="@+id/valid_period_label"
+                    app:layout_constraintEnd_toEndOf="@+id/view5"
+                    app:layout_constraintTop_toTopOf="@+id/valid_period_label" />
+
+
+                <View
+                    android:id="@+id/view6"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_1sdp"
+                    android:background="@color/light_gray"
+                    android:visibility="visible"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    app:layout_constraintEnd_toEndOf="@+id/view5"
+                    app:layout_constraintStart_toStartOf="@+id/view5"
+                    app:layout_constraintTop_toBottomOf="@+id/valid_period_label" />
+
+                <TextView
+                    android:id="@+id/non_tranport_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:visibility="visible"
+                    android:text="Non - Transport Validity"
+                    app:layout_constraintStart_toStartOf="@+id/view6"
+                    app:layout_constraintTop_toBottomOf="@+id/view6" />
+
+                <TextView
+                    android:id="@+id/dl_non_tranport_tv"
+                    android:visibility="visible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintBottom_toBottomOf="@+id/non_tranport_label"
+                    app:layout_constraintEnd_toEndOf="@+id/view6"
+                    app:layout_constraintTop_toTopOf="@+id/non_tranport_label"
+                    android:text="@{data.dlresponse.dldetobj.get(0).dlobj.dlNtValdfrDt + ` to ` + data.dlresponse.dldetobj.get(0).dlobj.dlNtValdtoDate}" />
+
+
+                <TextView
+                    android:id="@+id/trans_validity_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:visibility="visible"
+                    android:text="Transport Validity"
+                    app:layout_constraintStart_toStartOf="@+id/non_tranport_label"
+                    app:layout_constraintTop_toBottomOf="@+id/non_tranport_label" />
+
+                <TextView
+                    android:id="@+id/dl_trans_validity_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="@+id/trans_validity_label"
+                    app:layout_constraintEnd_toEndOf="@+id/view6"
+                    app:layout_constraintTop_toTopOf="@+id/trans_validity_label"
+                    android:text="@{data.dlresponse.dldetobj.get(0).dlobj.dlTrValdfrDt + ` to ` + data.dlresponse.dldetobj.get(0).dlobj.dlTrValdtoDt}" />
+
+
+                <TextView
+                    android:id="@+id/review_all_details_label"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="@dimen/_25sdp"
+                    android:layout_marginEnd="32dp"
+                    android:layout_marginRight="32dp"
+                    android:text="Please review all the details carefully before submitting the request."
+                    android:textStyle="bold"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="1.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/trans_validity_label" />
+
+
+                <TextView
+                    android:id="@+id/dl_licence_holder_label"
+                    android:layout_width="0dp"
+                    android:visibility="visible"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_23sdp"
+                    android:text="Driving Licence Holder No."
+                    app:layout_constraintStart_toStartOf="@+id/review_all_details_label"
+                    app:layout_constraintTop_toBottomOf="@+id/review_all_details_label" />
+
+                <TextView
+                    android:id="@+id/dl_licence_holder_tv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/_12sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).dlobj.dlLicno}"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_licence_holder_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_licence_holder_label" />
+
+
+                <View
+                    android:id="@+id/view7"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_1sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:visibility="visible"
+                    android:background="@color/light_gray"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="@+id/dl_licence_holder_tv"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_licence_holder_tv" />
+
+                <TextView
+                    android:id="@+id/dl_licence_holder_name_label"
+                    android:layout_width="0dp"
+                    android:visibility="visible"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:text="Driving Licence Holder Name"
+                    app:layout_constraintStart_toStartOf="@+id/view7"
+                    app:layout_constraintTop_toBottomOf="@+id/view7" />
+
+                <TextView
+                    android:id="@+id/dl_licence_holder_name_tv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/_12sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:text="@{data.dlresponse.dldetobj.get(0).bioObj.bioFullName}"
+                    android:visibility="visible"
+                    app:layout_constraintStart_toStartOf="@+id/dl_licence_holder_name_label"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_licence_holder_name_label" />
+
+                <EditText
+                    android:id="@+id/dl_state_et"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerEditText"
+                    android:textSize="@dimen/_12sdp"
+                    android:background="@drawable/sign_in_back"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:hint="Select State"
+                    android:padding="@dimen/_13sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_licence_holder_name_tv" />
+
+
+                <EditText
+                    android:id="@+id/dl_state_rto_et"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SpinnerEditText"
+                    android:textSize="@dimen/_12sdp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:background="@drawable/sign_in_back"
+                    android:hint="Select RTO"
+                    android:visibility="visible"
+                    android:padding="@dimen/_10sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_state_et" />
+
+                <com.nic.mparivahan.dlservices.widget.CircleImageView
+                    android:id="@+id/dl_current_pic_img"
+                    android:layout_width="@dimen/_80sdp"
+                    android:layout_height="@dimen/_85sdp"
+                    android:layout_marginTop="@dimen/_18sdp"
+                    app:layout_constraintStart_toStartOf="@+id/dl_state_rto_et"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_state_rto_et"
+                    android:src="@drawable/camera_renewal" />
+
+                <ImageView
+                    android:id="@+id/delete_verification_img"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_15sdp"
+                    app:layout_constraintEnd_toEndOf="@id/dl_current_pic_img"
+                    app:layout_constraintHorizontal_bias="1.0"
+                    app:layout_constraintStart_toStartOf="@+id/dl_current_pic_img"
+                    app:layout_constraintTop_toTopOf="@+id/dl_current_pic_img"
+                    app:srcCompat="@drawable/recyclebin" />
+
+                <TextView
+                    android:id="@+id/aplicant_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:text="Applicant's Photo"
+                    app:layout_constraintStart_toEndOf="@+id/dl_current_pic_img"
+                    app:layout_constraintTop_toTopOf="@+id/dl_current_pic_img" />
+
+                <TextView
+                    android:id="@+id/tab_to_click_label"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:visibility="visible"
+                    android:text="Tap to click the image to be uploaded for verification of your identity"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="@+id/aplicant_label"
+                    app:layout_constraintTop_toBottomOf="@+id/aplicant_label" />
+
+                <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                    android:id="@+id/upload_img_for_verify_bt"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/sign_in_new"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="4dp"
+                    android:padding="@dimen/_8sdp"
+                    app:buttonText="Upload"
+                    app:buttonTextColor="@color/white"
+                    app:progressColor="#ffffff"
+                    app:progressWidth="1dp"
+                    app:layout_constraintStart_toEndOf="@+id/dl_current_pic_img"
+                    app:layout_constraintTop_toBottomOf="@+id/tab_to_click_label" />
+
+                <CheckBox
+                    android:id="@+id/want_to_change_add_cb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:checked="false"
+                    android:layout_marginTop="@dimen/_22sdp"
+                    android:text="I want to change my address"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/dl_current_pic_img" />
+
+
+                <LinearLayout
+                    android:id="@+id/want_to_change_add_ll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="@{wantToChangeAddCb.checked ? View.VISIBLE : View.GONE}"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="1.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/want_to_change_add_cb">
+
+                    <TextView
+                        android:id="@+id/current_address_to_be_printed_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_25sdp"
+                        android:layout_marginEnd="32dp"
+                        android:layout_marginRight="32dp"
+                        android:text="Current Address - To be Printed on Smartcard"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/dl_current_address_state_et"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/sign_in_back"
+                        android:text="@={presentAddress.state}"
+                        android:hint="Select State"
+                        android:textSize="@dimen/_12sdp"
+                        android:visibility="visible"
+                        android:padding="@dimen/_10sdp" />
+
+                    <EditText
+                        android:id="@+id/dl_current_address_dist_et"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="Select District"
+                        android:textSize="@dimen/_12sdp"
+                        android:visibility="visible"
+                        android:padding="@dimen/_10sdp" />
+
+                    <EditText
+                        android:id="@+id/dl_current_address_city_et"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="Select Taluka"
+                        android:textSize="@dimen/_12sdp"
+                        android:visibility="visible"
+                        android:padding="@dimen/_10sdp" />
+
+                    <RadioGroup
+                        android:id="@+id/village_town_rg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:visibility="visible"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/village_rb"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true"
+                            android:text="Village" />
+
+                        <RadioButton
+                            android:id="@+id/town_rb"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/_20sdp"
+                            android:layout_marginLeft="@dimen/_20sdp"
+                            android:text="Town" />
+
+                    </RadioGroup>
+
+                    <EditText
+                        android:id="@+id/dl_select_villa_town_et"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="Select Village/Town"
+                        android:textSize="@dimen/_12sdp"
+                        android:padding="@dimen/_10sdp"
+                        android:visibility="visible" />
+
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/dl_select_house_number_et"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:textSize="@dimen/_11sdp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="House/Door/FlatNo(Address 1)"
+                        android:text="@={presentAddress.houseNo}"
+                        android:padding="@dimen/_10sdp"
+                        android:visibility="visible" />
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/dl_select_villa_town_street_et"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="Street/Locality/Police Station(Address 2)"
+                        android:text="@={presentAddress.street}"
+                        android:textSize="@dimen/_11sdp"
+                        android:padding="@dimen/_10sdp"
+                        android:visibility="visible" />
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/dl_select_villa_town_landmark_et"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="Landmark(Address 3)"
+                        android:text="@={presentAddress.location}"
+                        android:textSize="@dimen/_11sdp"
+                        android:padding="@dimen/_10sdp"
+                        android:visibility="visible" />
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/dl_select_villa_town_pincode_et"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:background="@drawable/sign_in_back"
+                        android:hint="Pincode"
+                        android:text="@={presentAddress.pinCode}"
+                        android:textSize="@dimen/_11sdp"
+                        android:padding="@dimen/_10sdp"
+                        android:visibility="visible" />
+
+                    <TextView
+                        android:id="@+id/parmanent_address_to_be_printed_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginTop="@dimen/_18sdp"
+                        android:layout_marginEnd="32dp"
+                        android:layout_marginRight="32dp"
+                        android:text="Permanent Address"
+                        android:textStyle="bold" />
+
+                    <CheckBox
+                        android:id="@+id/same_as_current_address_cb"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:checked="true"
+                        android:layout_marginTop="@dimen/_16sdp"
+                        android:text="Same as Current Address" />
+
+                </LinearLayout>
+                <FrameLayout
+                    android:id="@+id/want_to_change_permanent_add_ll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="@{wantToChangeAddCb.checked ? View.VISIBLE : View.GONE}"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="1.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/want_to_change_add_ll">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="@{sameAsCurrentAddressCb.checked ? View.GONE : View.VISIBLE}">
+
+                        <EditText
+                            android:id="@+id/dl_permanent_address_state_et"
+                            style="@style/SpinnerEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_15sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:background="@drawable/sign_in_back"
+                            android:text="@={permanentAddress.state}"
+                            android:hint="Select State"
+                            android:textSize="@dimen/_12sdp"
+                            android:visibility="visible"
+                            android:padding="@dimen/_10sdp" />
+
+                        <EditText
+                            android:id="@+id/dl_permanent_address_dist_et"
+                            style="@style/SpinnerEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:background="@drawable/sign_in_back"
+                            android:hint="Select District"
+                            android:textSize="@dimen/_12sdp"
+                            android:visibility="visible"
+                            android:padding="@dimen/_10sdp" />
+
+                        <EditText
+                            android:id="@+id/dl_permanent_address_city_et"
+                            style="@style/SpinnerEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:background="@drawable/sign_in_back"
+                            android:hint="Select Taluka"
+                            android:visibility="visible"
+                            android:padding="@dimen/_10sdp" />
+
+                        <RadioGroup
+                            android:id="@+id/dl_permanent_village_town_rg"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:visibility="visible"
+                            android:orientation="horizontal">
+
+                            <RadioButton
+                                android:id="@+id/dl_permanent_village_rb"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="true"
+                                android:text="Village" />
+
+                            <RadioButton
+                                android:id="@+id/dl_permanent_town_rb"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/_20sdp"
+                                android:layout_marginLeft="@dimen/_20sdp"
+                                android:text="Town" />
+
+                        </RadioGroup>
+
+                        <EditText
+                            android:id="@+id/dl_permanent_select_villa_town_et"
+                            style="@style/SpinnerEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:background="@drawable/sign_in_back"
+                            android:hint="Select Village/Town"
+                            android:textSize="@dimen/_12sdp"
+                            android:padding="@dimen/_10sdp"
+                            android:visibility="visible" />
+
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/dl_parmanent_house_number_et"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:textSize="@dimen/_11sdp"
+                            android:background="@drawable/sign_in_back"
+                            android:hint="House/Door/FlatNo(Address 1)"
+                            android:text="@={permanentAddress.houseNo}"
+                            android:padding="@dimen/_10sdp"
+                            android:visibility="visible" />
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/dl_parmanent_villa_town_street_et"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:background="@drawable/sign_in_back"
+                            android:hint="Street/Locality/Police Station(Address 2)"
+                            android:text="@={permanentAddress.street}"
+                            android:textSize="@dimen/_11sdp"
+                            android:padding="@dimen/_10sdp"
+                            android:visibility="visible" />
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/dl_parmanent__villa_town_landmark_et"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:background="@drawable/sign_in_back"
+                            android:hint="Landmark(Address 3)"
+                            android:text="@={permanentAddress.location}"
+                            android:textSize="@dimen/_11sdp"
+                            android:padding="@dimen/_10sdp"
+                            android:visibility="visible" />
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/dl_parmanent__villa_town_pincode_et"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginEnd="16dp"
+                            android:layout_marginRight="16dp"
+                            android:background="@drawable/sign_in_back"
+                            android:hint="Pincode"
+                            android:text="@={permanentAddress.pinCode}"
+                            android:textSize="@dimen/_11sdp"
+                            android:padding="@dimen/_10sdp"
+                            android:visibility="visible" />
+
+                    </LinearLayout>
+
+                </FrameLayout>
+
+
+                <CheckBox
+                    android:id="@+id/i_have_decleare_all_details_cb"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginLeft="16dp"
+                    android:layout_marginTop="@dimen/_18sdp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginRight="16dp"
+                    android:checked="false"
+                    android:gravity="top"
+                    android:text="I hereby declare that the details furnished above are true and correct to the best of my knowledge. I undertake to inform you of any changes therein, immediately."
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/want_to_change_permanent_add_ll" />
+
+                <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                    android:id="@+id/save_continue_to_next"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_45sdp"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:layout_marginEnd="@dimen/_10sdp"
+                    android:layout_marginTop="@dimen/_30sdp"
+                    android:background="@drawable/sign_in_new"
+                    app:buttonText="Submit &amp; Continue To Next Step"
+                    app:buttonTextColor="@color/white"
+                    app:buttonTextSize="14sp"
+                    app:progressColor="#ffffff"
+                    app:progressWidth="1dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/i_have_decleare_all_details_cb"/>
+
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </ScrollView>
+    </LinearLayout>
+</layout>

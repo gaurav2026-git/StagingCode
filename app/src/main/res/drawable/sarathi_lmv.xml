@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <!--  res/drawable/edittext_rounded_corners.xml -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_pressed="true" android:state_focused="true">
+        <shape>
+            <solid android:color="#FFFFFF"/>
+            <stroke
+                android:width="0dp"
+                android:color="#FFFFFF" />
+            <corners
+                android:radius="5dp" />
+        </shape>
+    </item>
+
+    <item android:state_pressed="true" android:state_focused="false">
+        <shape>
+            <solid android:color="#DBE7EC"/>
+            <stroke
+                android:width="0dp"
+                android:color="#DBE7EC" />
+            <corners
+                android:radius="5dp" />
+        </shape>
+    </item>
+
+    <item android:state_pressed="false" android:state_focused="true">
+        <shape>
+            <solid android:color="#FFFFFF"/>
+            <stroke
+                android:width="0dp"
+                android:color="#FFFFFF" />
+            <corners
+                android:radius="5dp" />
+        </shape>
+    </item>
+
+    <item android:state_pressed="false" android:state_focused="false">
+        <shape>
+            <solid android:color="#FFFFFF"/>
+
+            <stroke
+                android:width="0dp"
+                android:color="#FFFFFF" />
+            <corners
+                android:radius="5dp" />
+        </shape>
+    </item>
+
+    <item android:state_enabled="true">
+        <shape>
+
+        </shape>
+    </item>
+
+</selector>

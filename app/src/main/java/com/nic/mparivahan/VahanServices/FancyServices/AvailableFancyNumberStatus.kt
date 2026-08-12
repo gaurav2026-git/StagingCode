@@ -1,0 +1,367 @@
+package com.nic.mparivahan.VahanServices.FancyServices
+
+import android.app.Dialog
+import android.app.ProgressDialog
+import android.content.Intent
+import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
+import androidx.appcompat.app.AppCompatActivity
+import android.os.Bundle
+import android.util.Log
+import android.view.View
+import android.widget.AdapterView
+import android.widget.ImageView
+import android.widget.TextView
+import android.widget.Toast
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.Observer
+import androidx.lifecycle.ViewModelProvider
+import com.nic.mparivahan.Conts.LanguageChange.Companion.available_fancy_number_status
+import com.nic.mparivahan.Conts.LanguageConstants
+import com.nic.mparivahan.DLServicesAuth.Model.GetCurrentRTO.RtosMaster
+import com.nic.mparivahan.DLServicesAuth.ViewModel.DlServicesViewModel
+import com.nic.mparivahan.R
+import com.nic.mparivahan.Session.LanguageKeySession
+import com.nic.mparivahan.VahanServices.FancyServices.AvailableFancyRepository.AvailableFancyNumberFactory
+import com.nic.mparivahan.VahanServices.FancyServices.AvailableFancyRepository.AvailableFancyRepository
+import com.nic.mparivahan.VahanServices.FancyServices.AvailableFancyService.AvailableFancyService
+import com.nic.mparivahan.VahanServices.FancyServices.AvailableFancyViewModel.AvailableFancyViewModel
+import com.nic.mparivahan.VahanServices.HPTModel.HTPModel.HptDetailsModle
+import com.nic.mparivahan.VahanServices.VahanAdapter.VahanNocRtoNameAdapter
+import com.nic.mparivahan.VahanServices.VahanAdapter.VahanStateAdapter
+import com.nic.mparivahan.VahanServices.VahanConst.VContant
+import com.nic.mparivahan.VahanServices.VahanModel.*
+import com.nic.mparivahan.VahanServices.VahanRespository.VahanProRespository
+import com.nic.mparivahan.VahanServices.VahanService.VahanProService
+import com.nic.mparivahan.VahanServices.VahanView.VahanCommonConfirmationScreen
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanProViewFactory
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanProViewModle
+import com.nic.mparivahan.databinding.ActivityAvailableFancyNumberStatusBinding
+import java.util.*
+import java.util.function.Predicate
+
+
+
+class AvailableFancyNumberStatus :  AppCompatActivity() {
+
+    lateinit var binding: ActivityAvailableFancyNumberStatusBinding
+    lateinit var viewModel: VahanProViewModle
+    lateinit var retrofitService: VahanProService
+    lateinit var pDialog: ProgressDialog
+//    lateinit var rc_number: String
+    lateinit var back_image: ImageView
+    var off_code: String? = "0"
+    var isFaceless: Boolean = false
+    lateinit var mRtosMaster: ArrayList<RtosMaster>
+    lateinit var dlServicesViewModel: DlServicesViewModel
+    lateinit var langSession: LanguageKeySession
+
+
+    private lateinit var retrofitServicefancy: AvailableFancyService
+    private lateinit var viewModelfancy: AvailableFancyViewModel
+
+    lateinit var stateCode:String
+    lateinit var rtoCode:String
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+       // setContentView(R.layout.vahan_noc)
+        binding = ActivityAvailableFancyNumberStatusBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        //    LanguageChange.vahan_noc_activity(this, binding)
+
+        retrofitService = VahanProService.getInstance(this)
+        back_image = findViewById(R.id.mvvm_back)
+        langSession = LanguageKeySession(this)
+        available_fancy_number_status(this,binding)
+        binding.topHolder.vahanServiceLable.text=intent.getStringExtra("ServiceName")
+
+        pDialog = ProgressDialog(this)
+        pDialog.setMessage(langSession.getPrefsData(
+            LanguageConstants.label_challan_please_wait, this.getString(
+                R.string.loading_msg
+            )
+        )
+        )
+        pDialog.setCancelable(false)
+        pDialog.setCanceledOnTouchOutside(false)
+        viewModel =
+            ViewModelProvider(this, VahanProViewFactory(VahanProRespository(retrofitService))).get(
+                VahanProViewModle::class.java
+            )
+        retrofitServicefancy = AvailableFancyService.getInstanceForEchallan(this)
+        viewModelfancy = ViewModelProvider(
+            this,
+            AvailableFancyNumberFactory(AvailableFancyRepository(retrofitServicefancy))
+        ).get(AvailableFancyViewModel::class.java)
+
+        back_image.setOnClickListener(View.OnClickListener {
+            finish()
+        })
+
+        try
+        {
+            pDialog.show()
+            viewModel.getStateMaster(this)
+        } catch (e: Exception) {
+
+        }
+
+        viewModel.StateMaster.observe(this, Observer {
+            pDialog.dismiss()
+            Log.e("got state", it.toString())
+            try {
+                var state = VahanStateModleSubList()
+                state.clear()
+                state.add("Select State")
+                state.add("Select State")
+                state.add("Select State")
+                state.add("Select State")
+                val state_list: VahanStateModle = it
+                state_list.add(0, state)
+                val adapter = VahanStateAdapter(this, state_list)
+                binding.stateSpinner.adapter = adapter
+            }
+            catch (e: Exception)
+            {
+                e.printStackTrace()
+            }
+
+        })
+
+
+        // on click  select spinner -- >
+        binding.stateSpinner?.onItemSelectedListener =
+            object : AdapterView.OnItemSelectedListener {
+                override fun onNothingSelected(parent: AdapterView<*>?) {
+
+                }
+                override fun onItemSelected(
+                    parent: AdapterView<*>?,
+                    view: View?,
+                    position: Int,
+                    id: Long
+                ) {
+
+                    if (binding.stateSpinner.selectedItemPosition == 0)
+                    {
+
+                    }
+                    else
+                    {
+                        pDialog.show()
+                        val value = binding.stateSpinner.selectedItem as VahanStateModleSubList
+       Toast.makeText(this@AvailableFancyNumberStatus,value.toString(),Toast.LENGTH_LONG).show()
+                        viewModel.getRtoName2(value[0].toString())
+                    }
+
+                }
+
+            }
+
+        // for getting the rto list -->
+        viewModel.getRtoNameLiveData.observe(this, Observer {
+            pDialog.dismiss()
+            try {
+                // var String = rcdetails.rc_off_cd.toString()
+                var rto_name = RtoNameModleItem(
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "Select RTO",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                )
+                val rto_name_list: RtoNameModle = it
+                rto_name_list.add(0, rto_name)
+                try {
+                    //   val index = getObjectIndexFromList(rto_name_list) { a -> a.state_cd.equals(rcdetails.state_cd?.trim())}
+                    stateCode=RtoNameModleItem("0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "Select RTO",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "0"
+                    ).state_cd
+
+
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+
+
+                val adapter = VahanNocRtoNameAdapter(this, rto_name_list)
+                binding.rtoSpinner.adapter = adapter
+            } catch (e: Exception)
+            {
+                e.printStackTrace()
+            }
+
+        })
+        binding.rtoSpinner?.onItemSelectedListener =
+            object : AdapterView.OnItemSelectedListener {
+                override fun onNothingSelected(parent: AdapterView<*>?) {
+
+                }
+
+                override fun onItemSelected(
+                    parent: AdapterView<*>?,
+                    view: View?,
+                    position: Int,
+                    id: Long
+                ) {
+
+                    if (binding.rtoSpinner.selectedItemPosition == 0) {
+
+                    } else {
+                       // pDialog.show()
+                        var value = binding.rtoSpinner.selectedItem as RtoNameModleItem
+                      //  Log.e("rtoselect",value.toString())
+
+                        rtoCode=value.off_cd
+                     //   Log.e("rtoselect",rtoCode)
+
+
+                    }
+
+                }
+
+            }
+
+        viewModelfancy.availableFancyNumberError.observe(this)
+        {
+             if(it.equals("SUCCESS"))
+             {
+                 var intent:Intent=Intent(this,AvailableFancyNumberList::class.java)
+                 intent.putExtra("stateCode",stateCode)
+                 intent.putExtra("rtoCode",rtoCode)
+                 startActivity(intent)
+             }
+            else
+            {
+                 showErrorMsg(it)
+            }
+
+        }
+
+        viewModel.disLiveData_Error.observe(this)
+        {
+            pDialog.show()
+
+        }
+
+
+
+        binding.btnSubmit.setOnClickListener(View.OnClickListener {
+            if(binding.stateSpinner.selectedItemPosition==0)
+            {
+                Toast.makeText(this,langSession.getPrefsData(
+                    LanguageConstants.LABEL_LOG_SEL_STATE, this.getString(
+                        R.string.please_selecr_State
+                    )
+                ),Toast.LENGTH_LONG).show()
+            }
+            else if(binding.rtoSpinner.selectedItemPosition==0)
+            {
+                Toast.makeText(this,langSession.getPrefsData(LanguageConstants.SELECT_RTO, this.getString(
+                        R.string.please_select_rto
+                    )),Toast.LENGTH_LONG).show()
+            }
+            else
+            {
+                var array: ArrayList<Any?>
+                array = binding.stateSpinner.selectedItem as ArrayList<Any?>
+                Log.e("stateInfo2", array[0] as String)
+                stateCode = array[0] as String
+
+                Log.e("statertoinfo", stateCode)
+                Log.e("statertoinfor", rtoCode)
+
+                if (validateAvail())
+                {
+                    viewModelfancy.getAvailbleFancyNumber(stateCode, rtoCode, "10", "1")
+                }
+                else
+                {
+
+                }
+
+            }
+        }
+
+
+        )
+
+
+    }
+
+    private fun validateAvail(): Boolean {
+        return when {
+            binding.stateSpinner.selectedItemPosition == 0 -> {
+                Toast.makeText(this, langSession.getPrefsData(
+                    LanguageConstants.LABEL_LOG_SEL_STATE, this.getString(
+                        R.string.please_selecr_State
+                    )
+                ), Toast.LENGTH_SHORT).show()
+
+                false
+            }
+            binding.rtoSpinner.selectedItemPosition == 0 -> {
+                Toast.makeText(this, langSession.getPrefsData(
+                    LanguageConstants.SELECT_RTO, this.getString(
+                        R.string.please_select_rto
+                    )
+                ), Toast.LENGTH_SHORT).show()
+
+                false
+            }
+
+            else->
+            true
+
+        }
+    }
+    private fun showErrorMsg(it: String?) {
+        val d = Dialog(this)
+        d.setContentView(R.layout.exit_app_diloge)
+        d.setCanceledOnTouchOutside(false)
+        d.setCancelable(false)
+        d.window!!.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+
+        val txt_dialog = d.findViewById(R.id.pop_up_msg) as TextView
+        val ok_button = d.findViewById(R.id.pop_up_close) as TextView
+        val cancle = d.findViewById(R.id.cancle) as TextView
+        cancle.visibility = View.GONE
+        ok_button.text = langSession.getPrefsData(
+            LanguageConstants.BTN_OK, this.getString(
+                R.string.ok_txt
+            )
+        )
+
+        ok_button.background = ContextCompat.getDrawable(this, R.drawable.shape_red)
+        ok_button.setTextColor(ContextCompat.getColor(this, R.color.white))
+        txt_dialog.text = it
+
+        ok_button.setOnClickListener {
+            d.dismiss()
+        }
+
+        cancle.setOnClickListener {
+            d.dismiss()
+        }
+        d.show()
+    }
+}

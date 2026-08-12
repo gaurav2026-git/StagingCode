@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:baselineAligned="false"
+    android:keepScreenOn="true"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/mHeader"
+        layout="@layout/mvvm_header" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/mHeader"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/mvvm_linear"
+        android:fillViewport="true"
+        android:gravity="center|left|top"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_8sdp"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:visibility="gone"
+                android:id="@+id/topTitleTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:gravity="start"
+                android:maxLines="1"
+                android:text="Verify Payment Status"
+                android:textColor="@color/firefly"
+                android:textSize="18sp"
+                tools:ignore="HardcodedText" />
+
+            <LinearLayout
+                android:id="@+id/transactionNoLl"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/corner_circle_14_selected">
+
+                <RadioButton
+                    android:id="@+id/transactionNoRb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:checked="true"
+                    android:paddingHorizontal="20dp"
+                    android:text="Application Number"
+                    android:textColor="@color/firefly"
+                    android:textSize="14sp"
+                    tools:ignore="RtlHardcoded" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rcNoLl"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/corner_circle_bg_14">
+
+                <RadioButton
+                    android:id="@+id/rcNoRb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:checked="false"
+                    android:paddingHorizontal="20dp"
+                    android:text="Registration Number"
+                    android:textColor="@color/firefly"
+                    android:textSize="14sp"
+                    tools:ignore="HardcodedText,RtlHardcoded" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/firstInputTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/nexgenttf"
+                android:text="Application Number"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+
+            <EditText
+                android:digits="QWERTYUIOPLKJHGFDSAZXCVBNM1234567890"
+                android:id="@+id/inputEt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/circle_bg_corner_14_catskill_white"
+                android:cursorVisible="true"
+                android:fontFamily="@font/robot_bold"
+                android:hint="Enter Application Number"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="textCapCharacters"
+                android:maxLength="30"
+                android:maxLines="1"
+                android:padding="16dp"
+                android:textColorHint="#AAB7BF"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/chassisTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:fontFamily="@font/nexgenttf"
+                android:text="Chassis No. (Last 5 digits)"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:visibility="gone"
+                android:textStyle="bold"
+                tools:ignore="HardcodedText" />
+
+
+            <EditText
+                android:digits="0987654321qwertyuioplkjhgfdsazxcvbnmQWERTYUIOPLKJHGFDSAZXCVBNM*~"
+                android:id="@+id/inputChasisEt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/circle_bg_corner_14_catskill_white"
+                android:cursorVisible="true"
+                android:fontFamily="@font/robot_bold"
+                android:hint="Enter Chassis Number"
+                android:imeOptions="actionDone"
+                android:inputType="textCapCharacters"
+                android:maxLength="5"
+                android:maxLines="1"
+                android:visibility="gone"
+                android:padding="16dp"
+                android:textColorHint="#AAB7BF"
+                android:textSize="14sp" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/getDetailsTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="30dp"
+                android:background="@drawable/corner_rectangle_bg_17"
+                android:elevation="3dp"
+                android:fontFamily="@font/robot_bold"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingVertical="16dp"
+                android:text="@string/get_details"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                tools:targetApi="lollipop" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</RelativeLayout>

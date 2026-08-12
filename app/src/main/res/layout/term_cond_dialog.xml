@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ImageView
+        android:layout_margin="5dp"
+        android:id="@+id/cancelIv"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/cross"
+        android:scaleType="fitCenter"
+        android:layout_gravity="end"
+        tools:ignore="ContentDescription" />
+
+    <WebView
+        android:id="@+id/termConditionWv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

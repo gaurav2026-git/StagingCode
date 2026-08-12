@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.nic.mparivahan.MyTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/nexgenttf"
+        android:text="@string/driving_license_no"
+        android:textColor="#071219"
+        android:textSize="13dp"
+        android:textStyle="normal" />
+
+    <EditText
+        android:id="@+id/dl_number"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/edit_text_style"
+        android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890-/ "
+        android:hint="@string/enter_driving_license_no"
+        android:inputType="textCapCharacters"
+        android:maxLength="16"
+        android:padding="10dp"
+        android:text="WB01 20010113523"
+        android:textColorHint="@color/dl_service_color"
+        android:textSize="13dp" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/chassi_number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/nexgenttf"
+        android:text="@string/date_of_birth"
+        android:textColor="#071219"
+        android:textSize="13dp"
+        android:textStyle="normal" />
+
+    <EditText
+        android:id="@+id/dl_dob"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/edit_text_style"
+        android:hint="@string/enter_date_of_birth"
+        android:maxLength="10"
+        android:padding="10dp"
+        android:text="1979-10-06"
+        android:textColorHint="@color/dl_service_color"
+        android:textSize="13dp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/edit_text_style"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:weightSum="1">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="01"
+            android:orientation="horizontal"
+            android:weightSum="1">
+
+            <EditText
+                android:id="@+id/dobDateMain"
+                style="@style/TextAppearance.AppCompat.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:hint="@string/dd"
+                android:inputType="number"
+                android:maxLength="2"
+                android:padding="10dp"
+                android:textColor="@color/text_color"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.05"
+                android:text="-"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/dobMonthMain"
+                style="@style/TextAppearance.AppCompat.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                android:gravity="center_vertical"
+                android:hint="@string/mm"
+                android:inputType="number"
+                android:maxLength="2"
+                android:padding="10dp"
+                android:textColor="@color/text_color"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.05"
+                android:text="-"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/dobYearMain"
+                style="@style/TextAppearance.AppCompat.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                android:gravity="center_vertical"
+                android:hint="@string/yyyy"
+                android:inputType="number"
+                android:maxLength="4"
+                android:padding="10dp"
+                android:textColor="@color/text_color"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

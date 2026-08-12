@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/mvvm_linear"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/myTransactions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/nexgenttf"
+                android:gravity="center_vertical"
+                android:padding="20dp"
+                android:text="My Transactions"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14ssp"
+                android:textStyle="bold">
+
+            </TextView>
+
+
+            <androidx.cardview.widget.CardView
+
+                android:id="@+id/rcSearchHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="25dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/rc_history"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_virtual_rc"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/rc_history_txt"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/rc_historyclick"
+                        android:layout_toLeftOf="@+id/rc_historyclick"
+                        android:layout_toEndOf="@+id/rc_history"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Vehicle Search History"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/rc_historyclick"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/dlSearchHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/dl_history"
+
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_virtual_dl"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/lic_histor_txt"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/dl_search_click"
+                        android:layout_toLeftOf="@+id/dl_search_click"
+                        android:layout_toEndOf="@+id/dl_history"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Driving Licence Search History"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/dl_search_click"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_marginTop="10dp"
+                android:id="@+id/card_vahan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/img_vt"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_virtual_rc"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/vehicle_transaction"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/vt_click"
+                        android:layout_toLeftOf="@+id/vt_click"
+                        android:layout_toEndOf="@+id/img_vt"
+                        android:layout_toRightOf="@+id/img_vt"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Vehicle Transactions"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/vt_click"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_dl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/dl_img"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:src="@drawable/doc_virtual_dl"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/dl_transaction"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/dl_click"
+                        android:layout_toLeftOf="@+id/dl_click"
+                        android:layout_toEndOf="@+id/dl_img"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Driving Licence Transactions"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/dl_click"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_challan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/challan_img"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_fee_receipt"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/chlln_transaction"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/challan_click"
+                        android:layout_toLeftOf="@+id/challan_click"
+                        android:layout_toEndOf="@+id/challan_img"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Challan Transactions"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/challan_click"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/rcImg"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_virtual_rc"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/virtualRcTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/virtualRcTv_viewall"
+                        android:layout_toLeftOf="@+id/virtualRcTv_viewall"
+                        android:layout_toEndOf="@+id/rcImg"
+                        android:layout_toRightOf="@+id/rcImg"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Virtual RC"
+                        android:textColor="@color/black"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/virtualRcTv_viewall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/dlImg"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_virtual_dl"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/virtualDLTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/virtualDLTv_viewall"
+                        android:layout_toLeftOf="@+id/virtualDLTv_viewall"
+                        android:layout_toEndOf="@+id/dlImg"
+                        android:layout_toRightOf="@+id/dlImg"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Virtual DL"
+                        android:textColor="@color/black"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/virtualDLTv_viewall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/feeVehicleImg"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_fee_receipt"
+                        tools:ignore="ContentDescription" />
+
+
+                    <TextView
+                        android:id="@+id/feeReceiptTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toEndOf="@+id/feeVehicleImg"
+                        android:layout_toRightOf="@+id/feeVehicleImg"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Fee Receipt (Vehicle)"
+                        android:textColor="@color/black"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/feeReceiptTv_viewall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/feeDlImg"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_fee_receipt"
+                        tools:ignore="ContentDescription" />
+
+
+                    <TextView
+                        android:id="@+id/feeReceiptDlTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_toRightOf="@+id/feeDlImg"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingLeft="10dp"
+                        android:layout_toStartOf="@+id/feeReceiptDlTv_viewall"
+                        android:text="Fee Receipt (Driving Licence)"
+                        android:textColor="@color/black"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:layout_toEndOf="@+id/feeDlImg"
+                        tools:ignore="HardcodedText,RtlSymmetry"
+                        android:paddingStart="10dp"
+                        android:layout_toLeftOf="@+id/feeReceiptDlTv_viewall" />
+
+                    <ImageView
+                        android:id="@+id/feeReceiptDlTv_viewall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/feeChallanImg"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_fee_receipt"
+                        tools:ignore="ContentDescription" />
+
+
+                    <TextView
+                        android:id="@+id/challanReceiptTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/challanReceiptTv_viewall"
+                        android:layout_toLeftOf="@+id/challanReceiptTv_viewall"
+                        android:layout_toEndOf="@+id/feeChallanImg"
+                        android:layout_toRightOf="@+id/feeChallanImg"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Challan Receipt"
+                        android:textColor="@color/black"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/challanReceiptTv_viewall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/new_doc_bg"
+                app:cardCornerRadius="@dimen/_9sdp"
+                app:cardElevation="@dimen/_6sdp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <ImageView
+                        android:id="@+id/feeTaxImg"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/doc_tax_receipt"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:id="@+id/taxReceiptTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@+id/taxReceiptTv_viewall"
+                        android:layout_toLeftOf="@+id/taxReceiptTv_viewall"
+                        android:layout_toEndOf="@+id/feeTaxImg"
+                        android:layout_toRightOf="@+id/feeTaxImg"
+                        android:ellipsize="end"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_10sdp"
+                        android:paddingStart="10dp"
+                        android:paddingLeft="10dp"
+                        android:text="Tax Receipt"
+                        android:textColor="@color/black"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        tools:ignore="HardcodedText,RtlSymmetry" />
+
+                    <ImageView
+                        android:id="@+id/taxReceiptTv_viewall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/doc_right"
+                        tools:ignore="ContentDescription" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</ScrollView>

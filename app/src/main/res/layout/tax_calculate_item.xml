@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_marginBottom="10dp"
+    android:layout_marginTop="10dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:id="@+id/taxhead"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="@font/poppins_semi_bold"
+            android:gravity="start"
+            android:maxLines="1"
+            android:text="@string/mv_tax"
+            android:textColor="@color/firefly"
+            android:textSize="@dimen/_13sdp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:weightSum="2">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_5sdp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/taxmode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/poppins_semi_bold"
+                    android:gravity="start"
+                    android:maxLines="1"
+                    android:text="@string/tax_mode"
+                    android:textColor="@color/firefly"
+                    android:textSize="@dimen/_10sdp" />
+
+
+
+                <FrameLayout
+                    android:layout_below="@+id/taxmode"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_gravity="center">
+
+                    <Spinner
+                        android:id="@+id/tax_mode_spinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/sign_in_back"
+                        android:padding="8dp"
+                        android:paddingVertical="@dimen/_7sdp"
+                        android:spinnerMode="dialog"
+                        tools:ignore="TouchTargetSizeCheck,SpeakableTextPresentCheck" />
+
+                    <LinearLayout
+                        android:padding="8dp"
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:id="@+id/tax_mode_icon"
+                            android:layout_width="35dp"
+                            android:layout_height="35dp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/ic_arrow_down" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+            </LinearLayout>
+
+
+
+
+            <LinearLayout
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/taxmode">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/myc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/poppins_semi_bold"
+                        android:gravity="start"
+                        android:maxLines="1"
+                        android:text="Select No.of M/Y/Q"
+                        android:textColor="@color/firefly"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <FrameLayout
+                        android:layout_below="@+id/myc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center">
+
+                        <Spinner
+                            android:spinnerMode="dialog"
+                            android:padding="8dp"
+                            android:id="@+id/purposeSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/sign_in_back"
+                            android:paddingVertical="@dimen/_7sdp" />
+
+                        <LinearLayout
+                            android:padding="8dp"
+                            android:layout_width="@dimen/_40sdp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center|right"
+                            android:gravity="center"
+                            android:paddingVertical="@dimen/_7sdp">
+
+                            <ImageView
+                                android:id="@+id/rightPurposePin"
+                                android:layout_width="35dp"
+                                android:layout_height="35dp"
+                                android:layout_gravity="center_vertical"
+                                android:src="@drawable/ic_arrow_down" />
+
+                        </LinearLayout>
+                    </FrameLayout>
+
+
+                </RelativeLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linear_account"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/view"
+            tools:ignore="MissingConstraints"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:id="@+id/llcaldetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:weightSum="2">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_weight="1">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/taxfrom"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:text="@string/tax_from_date"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:paddingLeft="4dp"
+                                android:gravity="center_vertical"
+                                android:layout_height="45dp"
+                                android:id="@+id/selecttaxfrom"
+                                android:layout_width="match_parent"
+                                android:background="@drawable/sign_in_back"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:id="@+id/tax_amount_txt"
+                                android:text="@string/tax_amount"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:gravity="center_vertical"
+
+                                android:layout_height="45dp"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:id="@+id/taxamount"
+                                android:layout_width="match_parent"
+                                android:layout_below="@+id/receiptdate"
+                                android:background="@drawable/sign_in_back"
+                                android:digits="0123456789"
+                                android:hint="@string/amount"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:id="@+id/surcharge_txt"
+                                android:text="@string/surcharge"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:gravity="center_vertical"
+                                android:layout_height="45dp"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:id="@+id/surcharge"
+                                android:layout_width="match_parent"
+                                android:layout_below="@+id/receiptdate"
+                                android:background="@drawable/sign_in_back"
+                                android:digits="0123456789"
+                                android:hint="@string/amount"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:id="@+id/interest_txt"
+                                android:text="@string/interest"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+
+                                android:gravity="center_vertical"
+                                android:layout_height="45dp"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:id="@+id/interest"
+                                android:layout_width="match_parent"
+                                android:layout_below="@+id/receiptdate"
+                                android:background="@drawable/sign_in_back"
+                                android:digits="0123456789"
+                                android:hint="@string/amount"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp"/>
+
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:id="@+id/total_amount_txt"
+                                android:text="@string/total_amount"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:gravity="center_vertical"
+
+                                android:layout_height="45dp"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:id="@+id/total_amount"
+                                android:layout_width="match_parent"
+                                android:layout_below="@+id/receiptdate"
+                                android:background="@drawable/sign_in_back"
+                                android:digits="0123456789"
+                                android:hint="@string/amount"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp" />
+
+
+
+
+                        </LinearLayout>
+
+
+                    </RelativeLayout>
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_5sdp"
+                        android:layout_weight="1">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:text="@string/tax_upto"
+                                android:id="@+id/tax_upto_txt"
+
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:gravity="center_vertical"
+                                android:layout_height="45dp"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:id="@+id/selectcalcultaxupto"
+                                android:layout_width="match_parent"
+                                android:layout_below="@+id/myc"
+                                android:background="@drawable/sign_in_back"
+                                android:hint="@string/tax_upto"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:id="@+id/penality_txt"
+                                android:text="@string/penalty"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:gravity="center_vertical"
+
+                                android:id="@+id/penality"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_below="@+id/receiptdate"
+                                android:background="@drawable/sign_in_back"
+                                android:digits="0123456789"
+                                android:hint="@string/amount"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLines="1"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:id="@+id/rebate_txt"
+                                android:text="@string/rebate"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:gravity="center_vertical"
+
+                                android:layout_height="45dp"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:id="@+id/rebate"
+                                android:layout_width="match_parent"
+                                android:layout_below="@+id/receiptdate"
+                                android:background="@drawable/sign_in_back"
+                                android:digits="0123456789"
+                                android:hint="@string/amount"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/poppins_semi_bold"
+                                android:gravity="start"
+                                android:maxLines="1"
+                                android:id="@+id/additionalamount_txt"
+                                android:text="@string/additional_amount1"
+                                android:textColor="@color/firefly"
+                                android:textSize="@dimen/_10sdp" />
+
+                            <TextView
+                                android:gravity="center_vertical"
+
+                                android:layout_height="45dp"
+                                android:paddingLeft="15dp"
+                                android:paddingRight="15dp"
+                                android:id="@+id/additionalamount"
+                                android:layout_width="match_parent"
+                                android:layout_below="@+id/receiptdate"
+                                android:background="@drawable/sign_in_back"
+                                android:digits="0123456789"
+                                android:hint="@string/amount"
+                                android:imeOptions="actionDone"
+                                android:inputType="number"
+                                android:maxLines="1"
+                                android:textSize="@dimen/_10sdp" />
+                        </LinearLayout>
+
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:background="@color/grey"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"></TextView>
+
+    </LinearLayout>
+
+
+
+
+
+</RelativeLayout>
+
+
+
+

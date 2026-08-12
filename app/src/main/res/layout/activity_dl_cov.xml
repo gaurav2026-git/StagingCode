@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/mHeader"
+            layout="@layout/sarathi_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/mvvm_linear"
+            android:gravity="center|left|top"
+            android:orientation="vertical">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fillViewport="true"
+                tools:ignore="UselessParent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#F1F6F8"
+                        android:baselineAligned="false"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_10sdp">
+
+                        <TextView
+                            android:id="@+id/stateTv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:text="@string/state"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_12ssp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/stateEt"
+                            style="@style/SpinnerNonEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:background="@drawable/circle_bg_corner_14_catskill_white"
+                            android:backgroundTint="#FFFFFF"
+                            android:hint="@string/select_state"
+                            android:importantForAutofill="no"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TextFields" />
+
+                        <TextView
+                            android:id="@+id/rtoTv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:gravity="center_vertical"
+                            android:text="@string/rto"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_12ssp"
+                            android:textStyle="bold" />
+
+                        <EditText
+                            android:id="@+id/rtoEt"
+                            style="@style/SpinnerNonEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:background="@drawable/circle_bg_corner_14_catskill_white"
+                            android:backgroundTint="#FFFFFF"
+                            android:hint="@string/please_select_rto"
+                            android:importantForAutofill="no"
+                            android:padding="@dimen/_10sdp"
+                            android:textSize="14sp"
+                            tools:ignore="TextFields" />
+
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp">
+
+                            <TextView
+                                android:id="@+id/txt_app_category"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:gravity="center_vertical"
+                                android:text="@string/select_class_of_vehcile"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_12ssp"
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:id="@+id/infoIv"
+                                android:layout_width="@dimen/_14sdp"
+                                android:layout_height="@dimen/_14sdp"
+                                android:layout_centerVertical="true"
+                                android:layout_marginStart="@dimen/_8sdp"
+                                android:layout_toEndOf="@+id/txt_app_category"
+                                android:scaleType="fitCenter"
+                                android:src="@drawable/info"
+                                tools:ignore="ContentDescription" />
+
+
+                        </RelativeLayout>
+
+
+                        <LinearLayout
+                            android:id="@+id/selectLearnerClassLl"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="#FFFFFF"
+                            android:baselineAligned="false"
+                            android:orientation="vertical" />
+
+                        <TextView
+                            android:id="@+id/selectedVehicleClassTv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:ellipsize="end"
+                            android:fontFamily="@font/roboto_medium"
+                            android:maxLines="2"
+                            android:text="@string/selected_following_learner_class"
+                            android:textColor="#071219"
+                            android:textSize="@dimen/_14ssp"
+                            android:visibility="gone" />
+
+
+                        <LinearLayout
+                            android:id="@+id/selectedVehicleClassLl"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/circle_bg_corner_14_catskill_white"
+                            android:backgroundTint="#FFFFFF"
+                            android:baselineAligned="false"
+                            android:orientation="vertical"
+                            android:paddingVertical="@dimen/_10sdp"
+                            android:visibility="gone" />
+
+                        <RelativeLayout
+                            android:id="@+id/applicantTrainedFromDSchoolRl"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="#FFFFFF">
+
+                            <CheckBox
+                                android:id="@+id/applicantTrainedFromCb"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:visibility="gone"
+                                android:checked="false" />
+
+                            <TextView
+                                android:id="@+id/addDrivingSchoolTv"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_toEndOf="@+id/applicantTrainedFromCb"
+                                android:fontFamily="@font/roboto_medium"
+                                android:gravity="start"
+                                android:maxLines="2"
+                                android:text="@string/add_driving_school"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_12ssp" />
+                        </RelativeLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/rectangle_bg_white"
+                            android:baselineAligned="false"
+                            android:orientation="vertical"
+                            android:padding="@dimen/_10sdp">
+
+                            <com.nic.mparivahan.dlservices.widget.MyTextView
+                                android:id="@+id/tv_note_organ_donate"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/roboto_medium"
+                                android:text="@string/willing_to_donate"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_13ssp" />
+
+                            <RadioGroup
+                                android:id="@+id/willToDonateRg"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:background="@color/white"
+                                android:orientation="horizontal">
+
+                                <RadioButton
+                                    android:id="@+id/willing_to_donate"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:checked="true"
+                                    android:text="@string/yes" />
+
+                                <RadioButton
+                                    android:id="@+id/not_willing_to_donate"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/_20sdp"
+                                    android:text="@string/no" />
+
+                            </RadioGroup>
+
+
+                        </LinearLayout>
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp">
+
+                            <CheckBox
+                                android:id="@+id/selfDeclartionCb"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:checked="false" />
+
+                            <TextView
+                                android:id="@+id/selfFormTv"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_toEndOf="@+id/selfDeclartionCb"
+                                android:fontFamily="@font/roboto_medium"
+                                android:gravity="start"
+                                android:maxLines="4"
+                                android:text="@string/self_declartion"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_12ssp" />
+                        </RelativeLayout>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
+
+
+                        <TextView
+                            android:id="@+id/cancelTv"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:background="@drawable/button_white_theme"
+                            android:gravity="center"
+                            android:text="@string/cancel"
+                            android:textColor="@color/never_mix"
+                            android:textSize="18sp" />
+
+
+                        <TextView
+                            android:id="@+id/nextTv"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginStart="5dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/sign_in_new"
+                            android:gravity="center"
+                            android:text="@string/submit"
+                            android:textColor="@color/white"
+                            android:textSize="18sp" />
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+            </ScrollView>
+        </LinearLayout>
+
+
+    </LinearLayout>
+</layout>

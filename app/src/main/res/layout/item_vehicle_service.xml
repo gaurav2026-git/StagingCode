@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="45dp"
+    android:orientation="horizontal"
+    android:layout_margin="5dp"
+    android:id="@+id/vehicle_linear"
+    android:gravity="center_vertical"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:background="@drawable/edit_text_style">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:gravity="center_vertical"
+                android:paddingLeft="4dp"
+                android:textAllCaps="true"
+                android:id="@+id/rc_number"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:textStyle="bold"
+                android:text="@string/vehicle_no_1"
+                android:textSize="12dp"
+                android:textColor="@color/black"
+                />
+
+            <TextView
+                android:gravity="right"
+                android:layout_marginRight="3dp"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="@string/go_for_available_services"
+                android:textSize="12dp"
+                android:textColor="@color/blue_color"
+                android:id="@+id/txtGoForAvailable"
+                android:textStyle="bold"/>
+
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:layout_gravity="center"
+            android:id="@+id/progress_bar"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerInParent="true"
+            android:progressTintMode="src_in"
+            android:visibility="gone" />
+
+    </RelativeLayout>
+
+
+
+
+</LinearLayout>

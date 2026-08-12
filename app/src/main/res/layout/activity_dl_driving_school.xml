@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/mHeader"
+            layout="@layout/sarathi_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/mvvm_linear"
+            android:gravity="center|left|top"
+            android:orientation="vertical">
+
+            <ScrollView
+                tools:ignore="UselessParent"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#F1F6F8"
+                        android:baselineAligned="false"
+                        android:orientation="vertical"
+                        android:padding="@dimen/_10sdp">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/addedLearningDataRv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <LinearLayout
+                            android:id="@+id/applicantTrainedFromLl"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/rectangle_bg_white"
+                            android:baselineAligned="false"
+                            android:orientation="vertical"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:padding="@dimen/_10sdp">
+
+                            <TextView
+                                android:id="@+id/classOfVehicleForTrainingTv"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_8sdp"
+                                android:ellipsize="end"
+                                android:fontFamily="@font/roboto_medium"
+                                android:maxLines="2"
+                                android:text="@string/class_of_vehicle_for_which_training_taken"
+                                android:textColor="#071219"
+                                android:textSize="@dimen/_14ssp" />
+
+                            <RelativeLayout
+                                android:id="@+id/trainingVehicleSpinnerRl"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_8sdp">
+
+                                <EditText
+                                    android:id="@+id/trainingVehicleSpinner"
+                                    style="@style/SpinnerEditText"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/_35sdp"
+                                    android:background="@drawable/circle_bg_corner_14_catskill_white"
+                                    android:backgroundTint="#FFFFFF"
+                                    android:hint="@string/select_class_of_vehcile"
+                                    android:importantForAutofill="no"
+                                    android:paddingStart="@dimen/_5sdp"
+                                    android:spinnerMode="dialog"
+                                    android:textSize="14sp"
+                                    tools:ignore="RtlSymmetry,TextFields" />
+
+
+                            </RelativeLayout>
+
+                            <LinearLayout
+                                android:id="@+id/secondHolderLl"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:baselineAligned="false"
+                                android:orientation="vertical"
+                                android:visibility="gone">
+
+                                <RelativeLayout
+                                    android:id="@+id/stateWiseDrivingSchoolRl"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/_8sdp"
+                                    android:background="@color/white">
+
+                                    <CheckBox
+                                        android:id="@+id/stateWiseDrivingSchoolCb"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_centerVertical="true"
+                                        android:checked="false"
+                                        tools:ignore="TooDeepLayout" />
+
+                                    <TextView
+                                        android:id="@+id/stateWiseDSchoolListTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_centerVertical="true"
+                                        android:layout_toEndOf="@+id/stateWiseDrivingSchoolCb"
+                                        android:fontFamily="@font/roboto_medium"
+                                        android:gravity="start"
+                                        android:maxLines="2"
+                                        android:text="@string/state_wise_driving_school"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/_12ssp" />
+                                </RelativeLayout>
+
+                                <RelativeLayout
+                                    android:id="@+id/drivingSchoolRl"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/_8sdp"
+                                    android:visibility="gone">
+
+                                    <EditText
+                                        android:id="@+id/drivingSchoolSpinner"
+                                        style="@style/SpinnerEditText"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="@dimen/_35sdp"
+                                        android:background="@drawable/circle_bg_corner_14_catskill_white"
+                                        android:backgroundTint="#FFFFFF"
+                                        android:hint="@string/select_d_school"
+                                        android:importantForAutofill="no"
+                                        android:paddingStart="@dimen/_5sdp"
+                                        android:spinnerMode="dialog"
+                                        android:textSize="14sp"
+                                        tools:ignore="RtlSymmetry,TextFields" />
+
+
+                                </RelativeLayout>
+
+                                <LinearLayout
+                                    android:id="@+id/enrollmentDetailsLl"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/_10sdp"
+                                    android:baselineAligned="false"
+                                    android:orientation="vertical"
+                                    android:visibility="gone">
+
+                                    <TextView
+                                        android:id="@+id/enrollmentNoTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:ellipsize="end"
+                                        android:fontFamily="@font/roboto_medium"
+                                        android:maxLines="1"
+                                        android:text="@string/enrollment_no"
+                                        android:textColor="#071219"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <androidx.appcompat.widget.AppCompatEditText
+                                        android:id="@+id/enrollmentNoEt"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:background="@drawable/edit_text_style"
+                                        android:backgroundTint="#FFFFFF"
+                                        android:ellipsize="end"
+                                        android:gravity="start"
+                                        android:inputType="textCapCharacters"
+                                        android:hint="@string/enter_enrollment_no"
+                                        android:maxLines="1"
+                                        android:paddingHorizontal="@dimen/_10sdp"
+                                        android:paddingVertical="@dimen/_12sdp"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <TextView
+                                        android:id="@+id/enrollmentDateTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:ellipsize="end"
+                                        android:fontFamily="@font/roboto_medium"
+                                        android:maxLines="1"
+                                        android:text="@string/enrollment_date"
+                                        android:textColor="#071219"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <androidx.appcompat.widget.AppCompatEditText
+                                        android:id="@+id/enrollmentDateEt"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:background="@drawable/edit_text_style"
+                                        android:backgroundTint="#FFFFFF"
+                                        android:ellipsize="end"
+                                        android:gravity="start"
+                                        android:hint="@string/enter_enrollment_date"
+                                        android:maxLines="1"
+                                        android:paddingHorizontal="@dimen/_10sdp"
+                                        android:paddingVertical="@dimen/_12sdp"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <TextView
+                                        android:id="@+id/certificateNoTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:ellipsize="end"
+                                        android:fontFamily="@font/roboto_medium"
+                                        android:maxLines="1"
+                                        android:text="@string/certificate_no"
+                                        android:textColor="#071219"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <androidx.appcompat.widget.AppCompatEditText
+                                        android:id="@+id/certificateNoEt"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:background="@drawable/edit_text_style"
+                                        android:backgroundTint="#FFFFFF"
+                                        android:ellipsize="end"
+                                        android:gravity="start"
+                                        android:inputType="textCapCharacters"
+                                        android:hint="@string/enter_certificate_number"
+                                        android:maxLines="1"
+                                        android:paddingHorizontal="@dimen/_10sdp"
+                                        android:paddingVertical="@dimen/_12sdp"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <TextView
+                                        android:id="@+id/certificateDateTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:ellipsize="end"
+                                        android:fontFamily="@font/roboto_medium"
+                                        android:maxLines="1"
+                                        android:text="@string/certificate_date"
+                                        android:textColor="#071219"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <androidx.appcompat.widget.AppCompatEditText
+                                        android:id="@+id/certificateDateEt"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:background="@drawable/edit_text_style"
+                                        android:backgroundTint="#FFFFFF"
+                                        android:ellipsize="end"
+                                        android:gravity="start"
+                                        android:hint="@string/enter_certificate_date"
+                                        android:maxLines="1"
+                                        android:paddingHorizontal="@dimen/_10sdp"
+                                        android:paddingVertical="@dimen/_12sdp"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <TextView
+                                        android:id="@+id/trainedFromTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:ellipsize="end"
+                                        android:fontFamily="@font/roboto_medium"
+                                        android:maxLines="1"
+                                        android:text="@string/trained_from"
+                                        android:textColor="#071219"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <androidx.appcompat.widget.AppCompatEditText
+                                        android:id="@+id/trainedFromEt"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:background="@drawable/edit_text_style"
+                                        android:backgroundTint="#FFFFFF"
+                                        android:ellipsize="end"
+                                        android:gravity="start"
+                                        android:hint="@string/enter_trained_from"
+                                        android:maxLines="1"
+                                        android:paddingHorizontal="@dimen/_10sdp"
+                                        android:paddingVertical="@dimen/_12sdp"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <TextView
+                                        android:id="@+id/trainedToTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:ellipsize="end"
+                                        android:fontFamily="@font/roboto_medium"
+                                        android:maxLines="1"
+                                        android:text="@string/trained_to"
+                                        android:textColor="#071219"
+                                        android:textSize="@dimen/_12ssp" />
+
+                                    <androidx.appcompat.widget.AppCompatEditText
+                                        android:id="@+id/trainedToEt"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/_5sdp"
+                                        android:background="@drawable/edit_text_style"
+                                        android:backgroundTint="#FFFFFF"
+                                        android:ellipsize="end"
+                                        android:gravity="start"
+                                        android:hint="@string/enter_trained_to"
+                                        android:maxLines="1"
+                                        android:paddingHorizontal="@dimen/_10sdp"
+                                        android:paddingVertical="@dimen/_12sdp"
+                                        android:textSize="@dimen/_12ssp" />
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:id="@+id/doubleBtnHolder"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/_35sdp"
+                                    android:orientation="horizontal"
+                                    android:layout_marginTop="@dimen/_10sdp"
+                                    android:weightSum="1"
+                                    android:visibility="gone">
+
+                                    <TextView
+                                        android:id="@+id/saveBtn"
+                                        android:layout_width="0dp"
+                                        android:layout_height="match_parent"
+                                        android:layout_marginStart="@dimen/_5sdp"
+                                        android:layout_weight="1"
+                                        android:background="@drawable/sign_in_new"
+                                        android:gravity="center"
+                                        android:text="@string/save_add_more"
+                                        android:textColor="@color/white"
+                                        android:textSize="18sp" />
+
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/saveSingleBtn"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/_35sdp"
+                                    android:layout_marginStart="@dimen/_5sdp"
+                                    android:layout_marginTop="@dimen/_10sdp"
+                                    android:background="@drawable/sign_in_new"
+                                    android:gravity="center"
+                                    android:text="@string/save"
+                                    android:textColor="@color/white"
+                                    android:textSize="18sp"
+                                    android:visibility="gone" />
+
+
+                            </LinearLayout>
+
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/backBtn"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginStart="@dimen/_5sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:background="@drawable/sign_in_new"
+                        android:gravity="center"
+                        android:layout_gravity="bottom"
+                        android:text="@string/back"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:visibility="visible" />
+                </LinearLayout>
+            </ScrollView>
+
+        </LinearLayout>
+    </LinearLayout>
+</layout>

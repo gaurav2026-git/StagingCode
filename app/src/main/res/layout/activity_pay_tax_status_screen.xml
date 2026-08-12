@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header"/>
+
+        <LinearLayout
+            android:visibility="gone"
+            android:id="@+id/parent_payment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/mvvm_linear"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:visibility="gone"
+                android:id="@+id/paymentResponseIv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="50dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/verified" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/transactionStatusTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/robot_bold"
+                android:gravity="center"
+                android:text="@string/transaction_status"
+                android:textColor="@color/green_new"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:id="@+id/liner_rec"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="16dp"
+                android:background="@drawable/circle_bg_corner_12_catskill_white"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="30dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/registrationNo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="@string/vehicle_number"
+                        android:textColor="#CC5A5A5A"
+                        android:textSize="14sp"
+                        android:maxLines="2"
+                        android:ellipsize="end"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/registrationNoTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@+id/registrationNo"
+                        android:layout_toRightOf="@+id/registrationNo"
+                        android:gravity="end"
+                        android:textColor="#CC071219"
+                        android:ellipsize="end"
+                        android:maxLines="2"/>
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="10dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/applicationNoTv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="@string/application_no"
+                        android:textColor="#CC5A5A5A"
+                        android:textSize="14sp"
+                        android:maxLines="2"
+                        android:ellipsize="end"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/applicationNoValueTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@+id/applicationNoTv"
+                        android:layout_toRightOf="@+id/applicationNoTv"
+                        android:textColor="#CC071219"
+                        android:gravity="end"
+                        android:ellipsize="end"
+                        android:maxLines="2"/>
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="10dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/amountTv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="@string/amount"
+                        android:textColor="#CC5A5A5A"
+                        android:textSize="14sp"
+                        android:maxLines="2"
+                        android:ellipsize="end"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/amountValueTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@+id/amountTv"
+                        android:layout_toRightOf="@+id/amountTv"
+                        android:ellipsize="end"
+                        android:gravity="end"
+                        android:maxLines="2"
+                        android:textColor="#CC071219" />
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/receipt_relative"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="10dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/receiptNoTv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="@string/receipt_no"
+                        android:textColor="#CC5A5A5A"
+                        android:textSize="14sp"
+                        android:maxLines="2"
+                        android:ellipsize="end"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/receiptNoValueTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@+id/receiptNoTv"
+                        android:layout_toRightOf="@+id/receiptNoTv"
+                        android:gravity="end"
+                        android:textColor="#CC071219"
+                        android:ellipsize="end"
+                        android:maxLines="2" />
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="30dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/ownerNameTv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:fontFamily="@font/poppins_regular"
+                        android:text="@string/owner_name"
+                        android:textColor="#CC5A5A5A"
+                        android:textSize="14sp"
+                        android:maxLines="2"
+                        android:ellipsize="end"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/ownerNameValueTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_toEndOf="@+id/ownerNameTv"
+                        android:layout_toRightOf="@+id/ownerNameTv"
+                        android:gravity="end"
+                        android:textColor="#CC071219"
+                        android:ellipsize="end"
+                        android:maxLines="2" />
+
+
+                </RelativeLayout>
+
+
+            </LinearLayout>
+
+
+            <com.nic.mparivahan.MyTextView
+                android:id="@+id/buttonTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="20dp"
+                android:background="@drawable/sign_in_new"
+                android:fontFamily="sans-serif-light"
+                android:gravity="center"
+                android:layout_marginVertical="10dp"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="10dp"
+                android:text="@string/reprint_receipt"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <com.nic.mparivahan.MyTextView
+                android:visibility="gone"
+                android:id="@+id/downloadFormsTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="20dp"
+                android:background="@drawable/sign_in_new"
+                android:fontFamily="sans-serif-light"
+                android:gravity="center"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="10dp"
+                android:text="Download Forms"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+            <com.nic.mparivahan.MyTextView
+                android:layout_marginRight="20dp"
+                android:layout_marginLeft="20dp"
+                android:id="@+id/next_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/sign_in_new"
+                android:fontFamily="sans-serif-light"
+                android:gravity="center"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:paddingVertical="10dp"
+                android:text="Done"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+            <com.nic.mparivahan.MyTextView
+                android:visibility="gone"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginLeft="20dp"
+                android:id="@+id/try_again"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/sign_in_new"
+                android:fontFamily="sans-serif-light"
+                android:gravity="center"
+                android:paddingVertical="10dp"
+                android:text="Try Again"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

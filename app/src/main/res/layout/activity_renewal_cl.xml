@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/multi_head"
+            layout="@layout/multiheader"
+            android:visibility="visible"></include>
+
+        <include
+            android:visibility="gone"
+            android:id="@+id/mHeader"
+            layout="@layout/mvvm_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/multi_head"
+            android:background="@drawable/mvvm_linear"
+            android:gravity="center|left|top"
+            android:orientation="vertical">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:orientation="horizontal">
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/select_service"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textColor="@color/black"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="left|center"
+                        android:orientation="horizontal"
+                        android:padding="1dp">
+
+                        <LinearLayout
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="gone"
+                            android:layout_marginRight="@dimen/_2sdp">
+
+                            <TextView
+                                android:id="@+id/tv_cl_Details"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginRight="@dimen/_1sdp"
+                                android:layout_weight="1"
+                                android:layout_marginTop="@dimen/_1sdp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textColor="@color/never_mix"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/tv_view_details"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginRight="@dimen/_10sdp"
+                                android:layout_marginTop="@dimen/_1sdp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center|right"
+                                android:text="@string/view_cl_details"
+                                android:textColor="@color/never_mix"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:visibility="visible" />
+
+                        </LinearLayout>
+
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/round_card_view"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginLeft="0dp"
+                            android:layout_marginRight="@dimen/_5sdp"
+                            android:visibility="gone"
+                            app:cardCornerRadius="30dp">
+
+                            <ImageView
+                                android:id="@+id/iv_image"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp" />
+
+                        </androidx.cardview.widget.CardView>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <com.nic.mparivahan.dlservices.widget.MyTextView
+                    android:id="@+id/tv_detail_dupl_dl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/renewal_cl"
+                    android:visibility="gone"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13sdp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/edit_text_layout_ca_details"
+                    android:layout_width="match_parent"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp"
+                    android:visibility="visible"
+                    android:gravity="center"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_reason"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/roboto_medium"
+                        android:gravity="center|bottom"
+                        android:text="@string/renewal_cl_app"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+
+                    <ImageView
+                        android:layout_width="@dimen/_120sdp"
+                        android:layout_height="@dimen/_120sdp"
+                        android:layout_gravity="center"
+                        android:gravity="center|bottom"
+                        android:src="@drawable/renewalcl" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:layout_marginBottom="@dimen/_8sdp"
+                    android:gravity="bottom"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+                    <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                        android:id="@+id/id_cancel_service"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginLeft="@dimen/_6sdp"
+                        android:layout_weight="1"
+                        android:background="@drawable/sign_in_new"
+                        app:buttonText="@string/cancel"
+                        app:buttonTextColor="@color/white"
+                        app:buttonTextSize="14sp"
+                        app:progressColor="#ffffff"
+                        app:progressWidth="1dp" />
+
+                    <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                        android:id="@+id/id_next_service"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginLeft="@dimen/_6sdp"
+                        android:layout_weight="1"
+                        android:background="@drawable/sign_in_new"
+                        app:buttonText="@string/submit"
+                        app:buttonTextColor="@color/white"
+                        app:buttonTextSize="14sp"
+                        app:progressColor="#ffffff"
+                        app:progressWidth="1dp" />
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+    </RelativeLayout>
+</layout>

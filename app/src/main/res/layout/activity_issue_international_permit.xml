@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="data"
+            type="Boolean" />
+
+        <import type="android.view.View" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/header_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include
+                android:id="@+id/multi_head"
+                layout="@layout/multiheader"
+                android:visibility="gone"></include>
+
+            <include
+                android:id="@+id/mHeader"
+                layout="@layout/mvvm_header"
+                android:visibility="visible" />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/header_layout"
+            android:layout_marginTop="-2dp"
+            android:background="@drawable/mvvm_linear"
+            android:gravity="center|left|top"
+            android:orientation="vertical">
+
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginEnd="@dimen/_12sdp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/dl_no_txt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_weight="1"
+                            android:textStyle="bold"
+                            android:gravity="center|left"
+                            android:textColor="@color/never_mix"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/txt_view_details"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginRight="@dimen/_5sdp"
+
+                            android:textStyle="bold"
+                            android:gravity="center|right"
+                            android:text="@string/view_dl_details"
+                            android:textColor="@color/never_mix"
+                            android:textSize="14sp"
+                            android:visibility="visible" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_5sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/select_service"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:fontFamily="@font/poppins_regular"
+                            android:text="International Driving Permit"
+                            android:textColor="@color/black"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="right|center"
+                            android:padding="1dp">
+
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/icon_image"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="20dp"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:src="@drawable/avtar_icon" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/round_card_view"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginLeft="0dp"
+                                android:visibility="visible"
+                                app:cardCornerRadius="30dp">
+
+                                <ImageView
+                                    android:id="@+id/iv_report_traffic_violation_icon"
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp" />
+
+                            </androidx.cardview.widget.CardView>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:layout_marginEnd="@dimen/_8sdp"
+                        android:layout_marginRight="@dimen/_8sdp"
+                        android:orientation="horizontal">
+
+                        <include
+                            android:id="@+id/psl"
+                            layout="@layout/idp_signature_link" />
+
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/multi_steps"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:gravity="center"
+                        android:visibility="visible" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/txtAppCategory"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/app_category"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_8sdp">
+
+                        <Spinner
+                            android:id="@+id/spn_app_cat"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/edit_text_style"
+                            android:minHeight="@dimen/_35sdp"
+                            android:textAllCaps="true" />
+
+                        <ImageView
+                            android:layout_width="@dimen/_30sdp"
+                            android:layout_height="@dimen/_30sdp"
+                            android:layout_gravity="right|center"
+                            android:layout_marginRight="@dimen/_5sdp"
+                            android:padding="@dimen/_5sdp"
+                            android:src="@drawable/a1"></ImageView>
+
+                    </FrameLayout>
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/idpRto"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/rto"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <TextView
+                        android:id="@+id/id_rto"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:gravity="center|left"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_birth_place"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_20sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/birth_place"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/idp_birth_place"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginTop="@dimen/_7sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:digits=" ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 "
+                        android:hint="Enter your birth place"
+                        android:inputType="textCapCharacters"
+                        android:maxLength="20"
+                        android:maxLines="1"
+                        android:paddingStart="@dimen/_5sdp"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textColor="@color/txt_color_address"
+                        android:textSize="@dimen/_12ssp" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_birth_country"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/birth_country"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/id_iidp_birthCountry"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:hint="Select Country"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_passport_no"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_20sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/passport_no"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/passport_et"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:hint="Enter your passport no."
+                        android:inputType="textCapCharacters"
+                        android:maxLength="15"
+                        android:maxLines="1"
+                        android:paddingStart="@dimen/_5sdp"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textColor="@color/txt_color_address"
+                        android:textSize="@dimen/_12ssp" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_valid_upto"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_20sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/pass_valid_to"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/possport_valid_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:drawableRight="@drawable/ic_calendar"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:hint="Select your passport validity"
+                        android:inputType="textCapCharacters"
+                        android:maxLines="1"
+                        android:paddingStart="@dimen/_5sdp"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:paddingRight="@dimen/_10sdp"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textColor="@color/txt_color_address"
+                        android:textSize="@dimen/_12ssp" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_note_disqualified_dl"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/txt_issue_international_disquilified_for_dl"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <RadioGroup
+                        android:id="@+id/iidp_yesNoType"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/iidp_yes"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="@{data.booleanValue()? false : false}"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/yes"
+                            android:textSize="@dimen/_10sdp"
+
+                            />
+
+                        <RadioButton
+                            android:id="@+id/iidp_no"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_120sdp"
+                            android:checked="@{data.booleanValue()? true : true}"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/no"
+                            android:textSize="@dimen/_10sdp" />
+
+                    </RadioGroup>
+
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/id_disqualify_et"
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#EBF2F5"
+                        android:gravity="left|top"
+                        android:hint="@string/if_so_what_reason"
+                        android:inputType="textCapCharacters"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_11sdp"
+                        android:visibility="gone" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_note_barred_curr_country"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/txt_iidp_reasonSecond"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <RadioGroup
+                        android:id="@+id/iidp_yesNoTypeSecond"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <RadioButton
+                            android:id="@+id/iidp_yes_second"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="@{data.booleanValue()? false : false}"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/yes"
+                            android:textSize="@dimen/_10sdp" />
+
+                        <RadioButton
+                            android:id="@+id/iidp_no_second"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/_120sdp"
+                            android:checked="@{data.booleanValue()? true : true}"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/no"
+                            android:textSize="@dimen/_10sdp" />
+
+                    </RadioGroup>
+
+                    <androidx.appcompat.widget.AppCompatEditText
+                        android:id="@+id/id_iidp_barred"
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#EBF2F5"
+                        android:hint="@string/if_so_what_reason"
+                        android:inputType="textCapCharacters"
+                        android:padding="@dimen/_10sdp"
+                        android:textSize="@dimen/_11sdp"
+                        android:visibility="gone" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_count_visa"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_16sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/country_for_which_visa_is_granted"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/id_iidp_visaCountry"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:hint="Select country"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <TextView
+                        android:id="@+id/id_iidp_restricteCountry"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_12sdp"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:text="@string/click_here_to_view_the_list_of_restricted_countries"
+                        android:textColor="@color/never_mix"
+                        android:textSize="@dimen/_12sdp"
+                        android:textStyle="italic" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_visa_no"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_20sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="Visa No."
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/visa_et"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginTop="@dimen/_7sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:ellipsize="end"
+                        android:hint="Enter your visa no."
+                        android:inputType="textCapCharacters"
+                        android:maxLength="25"
+                        android:maxLines="1"
+                        android:paddingStart="@dimen/_5sdp"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textColor="@color/txt_color_address"
+                        android:textSize="@dimen/_12ssp" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_visa_valid_upto"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_20sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="Valid Upto"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/visa_validate_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_40sdp"
+                        android:layout_marginTop="@dimen/_7sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:drawableRight="@drawable/ic_calendar"
+                        android:ellipsize="end"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:hint="Select your visa validity"
+                        android:maxLines="1"
+                        android:paddingStart="@dimen/_5sdp"
+                        android:paddingLeft="@dimen/_5sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:paddingRight="@dimen/_10sdp"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textColor="@color/txt_color_address"
+                        android:textSize="@dimen/_12ssp" />
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/tv_cov_grades_idp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/cov_grades_for_which_idp_is_requested"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp" />
+
+                    <EditText
+                        android:id="@+id/id_iidp_cov_grades"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginEnd="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_10sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:hint="Select COV Grades"
+                        android:text="@{data.booleanValue()? `` : ``}"
+                        android:textSize="@dimen/_12sdp" />
+
+
+                    <LinearLayout
+                        android:id="@+id/formIndianEmbassyLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:orientation="vertical">
+
+                        <!--<CheckBox
+                            android:id="@+id/formIndianEmbassy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:checked="@{data.booleanValue()? false : false}"
+                            android:text="I am from Indian Embassy" />-->
+
+                        <CheckBox
+                            android:id="@+id/formIndianEmbassy"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:text="I am from Indian Embassy"
+                            android:visibility="gone" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_embassy_name"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/ind_emm_name"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_indian_embassy_name"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter your indian embassy name"
+                            android:inputType="textCapCharacters"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_embassy_place"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/ind_emm_place"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_indian_embassy_place"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter your embassy place"
+                            android:inputType="textCapCharacters"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_8sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_foren_nation_mob"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/for_nat_mn"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_mobile"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter your foreign nation mobile no."
+                            android:inputType="phone"
+                            android:maxLength="15"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_email_id"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/idp_email"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_email"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter your email id"
+                            android:inputType="textEmailAddress"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_date_verif_embassy"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/var_date_emb"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_date_of_verification"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:drawableRight="@drawable/ic_calendar"
+                            android:ellipsize="end"
+                            android:hint="Enter date of verification by the embassy"
+                            android:inputType="textCapCharacters"
+                            android:maxLines="1"
+                            android:padding="2dp"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_embassy_endor_no"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/emb_end_nm"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_endo_num"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter embassy endorsement no."
+                            android:inputType="textCapCharacters"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_idp_applied_from"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="IDP Applied From"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_iidp_applied_form"
+                            style="@style/SpinnerEditText"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:layout_marginEnd="@dimen/_5sdp"
+                            android:layout_marginRight="@dimen/_10sdp"
+                            android:layout_marginBottom="@dimen/_8sdp"
+                            android:hint="@string/applied_from"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textSize="@dimen/_12sdp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_note_enter_addr_foren"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_12sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="Please enter the Address at the foreign Nation to which the IDP Document has to be dispatched"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_12sdp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_addr_one"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/idp_add_one"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_address_1"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter your address"
+                            android:inputType="textCapCharacters"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_addr_two"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/idp_add_two"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_address_2"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter your address"
+                            android:inputType="textCapCharacters"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_addr_three"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="Address 3"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_address_3"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:ellipsize="end"
+                            android:hint="Enter your address"
+                            android:inputType="textCapCharacters"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/tv_pincode"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:fontFamily="@font/roboto_medium"
+                            android:text="@string/idp_pin"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_13sdp" />
+
+                        <EditText
+                            android:id="@+id/id_ind_embassy_pincode"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_40sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="@drawable/edit_text_style"
+                            android:hint="Enter your pin code"
+                            android:inputType="number"
+                            android:maxLength="6"
+                            android:maxLines="1"
+                            android:paddingStart="@dimen/_5sdp"
+                            android:paddingLeft="@dimen/_5sdp"
+                            android:text="@{data.booleanValue()? `` : ``}"
+                            android:textColor="@color/txt_color_address"
+                            android:textSize="@dimen/_12ssp" />
+
+                    </LinearLayout>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tv_click_desc_cov"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:fontFamily="@font/roboto_medium"
+                        android:text="@string/click_here_to_view_the_description_of_cov_grades"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_13sdp"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_18sdp"
+                        android:layout_marginBottom="@dimen/_8sdp"
+                        android:orientation="horizontal">
+
+
+                        <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                            android:id="@+id/reset"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginStart="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:background="@drawable/button_white_theme"
+                            app:buttonText="Reset"
+                            app:buttonTextColor="@color/never_mix"
+                            app:buttonTextSize="14sp"
+                            app:progressColor="#ffffff"
+                            app:progressWidth="1dp" />
+
+                        <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                            android:id="@+id/id_submit"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_35sdp"
+                            android:layout_marginLeft="@dimen/_5sdp"
+                            android:layout_weight="1"
+                            android:background="@drawable/sign_in_new"
+                            app:buttonText="Submit"
+                            app:buttonTextColor="@color/white"
+                            app:buttonTextSize="14sp"
+                            app:progressColor="#ffffff"
+                            app:progressWidth="1dp" />
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </ScrollView>
+
+        </LinearLayout>
+
+
+    </RelativeLayout>
+</layout>

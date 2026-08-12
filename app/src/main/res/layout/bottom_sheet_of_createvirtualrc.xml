@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottom"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="500dp"
+    android:layout_marginTop="@dimen/_50sdp"
+    app:behavior_hideable="true"
+    app:behavior_peekHeight="0dp"
+    app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+			    android:id="@+id/tv_chassi_no"
+                android:paddingLeft="5dp"
+                android:textColor="@color/black"
+                android:text="Chassis No. (Enter last four digits)"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="13dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+            </TextView>
+
+            <LinearLayout
+                android:layout_marginTop="10dp"
+                android:background="@drawable/sign_in_back"
+
+                android:minHeight="38dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="10">
+
+                <TextView
+                    android:visibility="gone"
+                    android:paddingLeft="10dp"
+                    android:paddingBottom="3dp"
+                    android:id="@+id/chassis_no_txt"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="4"
+                    android:text="@string/nil"
+                    android:textColor="#1AA7E9"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:layout_marginRight="5dp"
+                    android:id="@+id/chassis_no_et"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="2dp"
+                    android:layout_weight="5"
+                    android:focusable="true"
+                    android:gravity="left"
+                    android:digits="1234567890QWERTYUIOPASDFGHJKLZXCVBNM.*~-/ "
+                    android:inputType="textCapCharacters"
+                    android:hint="*     *     *     *     * "
+                    android:imeOptions="actionNext"
+                    android:maxLength="5"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginLeft="20dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:paddingLeft="10dp"
+                android:id="@+id/tv_engine_no"
+                android:textColor="@color/black"
+                android:text="@string/enter_five_engine_no"
+                android:fontFamily="@font/poppins_regular"
+                android:textSize="13dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+            </TextView>
+
+            <LinearLayout
+                android:layout_marginTop="10dp"
+
+                android:background="@drawable/sign_in_back"
+
+                android:minHeight="38dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="10">
+
+                <TextView
+                    android:visibility="gone"
+
+                    android:paddingLeft="10dp"
+                    android:id="@+id/engine_no_txt"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="6"
+                    android:text="@string/nil"
+                    android:textColor="#1AA7E9"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+
+                <EditText
+                    android:digits="1234567890QWERTYUIOPASDFGHJKLZXCVBNM.*~- "
+                    android:layout_marginRight="5dp"
+                    android:id="@+id/engine_no_et"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="2dp"
+                    android:layout_weight="5"
+                    android:focusable="true"
+                    android:gravity="left"
+                    android:hint="*     *     *     *     * "
+                    android:imeOptions="actionDone"
+                    android:inputType="textCapCharacters"
+
+                    android:maxLength="5"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/createvirtualrcbutton"
+                android:textSize="14dp"
+                android:gravity="center"
+                android:fontFamily="@font/nexgenttf"
+                android:textColor="@color/white"
+                android:text="Create Virtual RC"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/round_shape_kotlin"></TextView>
+
+            <TextView
+                android:id="@+id/closebutton"
+                android:textSize="14dp"
+                android:gravity="center"
+                android:fontFamily="@font/nexgenttf"
+                android:textColor="@color/white"
+                android:text="Close"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/round_shape_kotlin"></TextView>
+
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

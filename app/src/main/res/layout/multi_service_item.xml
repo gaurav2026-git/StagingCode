@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_es_sarathi"
+    android:layout_width="100dp"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:maxWidth="50dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/round_shape_multi_selection"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <ImageView
+        android:src="@drawable/duplicate_rc"
+        android:id="@+id/es_image"
+        android:layout_width="30dp"
+        android:layout_height="30dp" />
+
+    <TextView
+        android:id="@+id/es_sarathi_service_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|right"
+        android:layout_marginTop="5dp"
+        android:fontFamily="sans-serif-light"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="@dimen/dashboard_txt"
+        android:textStyle="bold" />
+
+</LinearLayout>

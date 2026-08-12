@@ -1,0 +1,43 @@
+package com.nic.mparivahan.Tax.Adapter.TaxModle
+
+import com.nic.mparivahan.Tax.Model.Beforepayment
+
+data class BeforePaymentRequestItem(
+    val applNo: String,
+    val appl_no: String,
+    val deal_cd: String,
+    val finalTaxAmount: Double?,
+    val finalTaxFrom: String,
+    val finalTaxUpto: String,
+    val no_adv_units: Int,
+    val off_cd: Int?,
+    val op_dt: String,
+    val ownerName: String?,
+    val payMode: String,
+    val paymentMode: String,
+    val paymntCollectionBean: ArrayList<Beforepayment.PaymntCollectionBean>,
+    val previousAdjustment: Double,
+    val pur_cd: Int,
+    val rcptDate: String,
+    val rcptNo: String,
+    val rcpt_dt: String,
+    val regnNo: String,
+    val state_cd: String,
+    val status: String,
+    val taxBreakDetails: ArrayList<Beforepayment.TaxBreakDetail>,
+    val taxGroupDetails: ArrayList<Beforepayment.TaxGroupDetail>,
+    val taxMode: String,
+    val taxPurcdDesc: String,
+    val taxhead: String,
+    val totalAmount: Double?,
+    val totalPaybaleInterest: Double,
+    val totalPaybalePenalty: Double,
+    val totalPaybaleRebate: Double,
+    val totalPaybaleSurcharge: Double,
+    val totalPaybaleTax: Double?,
+    val totalPaybaleTax1: Double,
+    val totalPaybaleTax2: Double,
+    val userID: String,
+    val vtTaxFinalFine: Double,
+    val vtTaxFinalTax: Double?
+)

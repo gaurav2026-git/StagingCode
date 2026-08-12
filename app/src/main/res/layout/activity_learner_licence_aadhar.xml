@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:orientation="vertical">
+
+
+    <include
+        android:id="@+id/mHeader"
+        layout="@layout/sarathi_header" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/mvvm_linear"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="vertical"
+            android:padding="@dimen/_10sdp">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_above="@+id/buttonHolder"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:baselineAligned="false"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_style"
+                    android:backgroundTint="#F1F6F8"
+                    android:baselineAligned="false"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_10sdp">
+
+                    <TextView
+                        android:id="@+id/stateTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/state"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_11ssp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/stateEt"
+                        style="@style/SpinnerEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:background="@drawable/circle_bg_corner_14_catskill_white"
+                        android:backgroundTint="#FFFFFF"
+                        android:hint="@string/select_state"
+                        android:importantForAutofill="no"
+                        android:paddingStart="@dimen/_5sdp"
+                        android:spinnerMode="dialog"
+                        android:textSize="@dimen/_11ssp"
+                        tools:ignore="RtlSymmetry,TextFields" />
+
+
+                    <TextView
+                        android:id="@+id/rtoTv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:text="@string/rto"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_11ssp"
+                        android:textStyle="bold" />
+
+
+                    <RelativeLayout
+                        android:id="@+id/rtoRl"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF">
+
+                        <Spinner
+                            android:id="@+id/rtoSpn"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="@dimen/_35sdp"
+                            android:textAllCaps="true" />
+
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:id="@+id/campLLGJ"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="@dimen/_10sdp"
+                        android:baselineAligned="false"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/authorizedCampTv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:ellipsize="end"
+                            android:maxLines="5"
+                            android:text="@string/authorize_camp_txt"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_11ssp"
+                            android:textStyle="bold" />
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/campRv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:clipToPadding="true" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/allOtherLL"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rectangle_bg_white"
+                        android:orientation="vertical"
+                        android:visibility="gone"
+                        android:padding="@dimen/_10sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:baselineAligned="false">
+
+                        <RadioGroup
+                            android:id="@+id/aadharRg"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8sdp"
+                            android:background="#FFFFFF"
+                            android:orientation="vertical">
+
+                            <RadioButton
+                                android:id="@+id/withAadharRb"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="true"
+                                android:fontFamily="@font/roboto_medium"
+                                android:text="@string/submit_via_aadhaar_authentication"
+                                android:textSize="14sp" />
+
+                            <RadioButton
+                                android:id="@+id/withoutAadharRb"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="false"
+                                android:fontFamily="@font/roboto_medium"
+                                android:text="@string/submit_without_aadhaar_authentication"
+                                android:textSize="14sp" />
+
+                        </RadioGroup>
+
+                        <LinearLayout
+                            android:id="@+id/linear_mob"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginBottom="@dimen/_10sdp">
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/mobileNoTv"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:text="@string/applicant_mobile_no"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_11ssp"
+                                android:textStyle="bold" />
+
+                            <androidx.appcompat.widget.AppCompatEditText
+                                android:id="@+id/mobileNoEt"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/_30sdp"
+                                android:layout_marginTop="@dimen/_5sdp"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:hint="@string/mobile_no"
+                                android:inputType="phone"
+                                android:maxLength="10"
+                                android:padding="10dp"
+                                android:textSize="14sp"
+                                android:visibility="visible" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/aadharLL"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:baselineAligned="false"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/enterAadharOrVidTv"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:gravity="left|center"
+                                android:justificationMode="inter_word"
+                                android:padding="5dp"
+                                android:text="@string/enter_adhar_vid"
+                                android:textColor="@color/black"
+                                tools:targetApi="o" />
+
+
+                            <RadioGroup
+                                android:id="@+id/radioGroup_id"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="horizontal">
+
+                                    <RadioButton
+                                        android:id="@+id/adharRadio"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:checked="true"
+                                        android:text="@string/aadhar_no"
+                                        android:textSize="14sp"
+                                        tools:ignore="TooDeepLayout" />
+
+                                    <RadioButton
+                                        android:id="@+id/vidRadio"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:checked="false"
+                                        android:text="@string/vid"
+                                        android:textSize="14sp" />
+                                </LinearLayout>
+                            </RadioGroup>
+
+                            <EditText
+                                android:id="@+id/et_otp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:background="@drawable/edit_text_style"
+                                android:backgroundTint="#FFFFFF"
+                                android:hint="@string/enter_vid"
+                                android:inputType="numberPassword"
+                                android:padding="10dp"
+                                android:textAllCaps="true"
+                                android:textColor="@color/black"
+                                tools:ignore="TextFields" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:orientation="horizontal"
+                                android:paddingBottom="5dp">
+
+                                <CheckBox
+                                    android:id="@+id/decKyc"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="5dp"
+                                    android:gravity="center" />
+
+                                <com.nic.mparivahan.dlservices.widget.MyTextView
+                                    android:id="@+id/adhar_term"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginTop="5dp"
+                                    android:gravity="center|left"
+                                    android:text="@string/agree_with_terms"
+                                    android:textColor="#008ed8"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold"
+                                    tools:ignore="RtlHardcoded" />
+
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </ScrollView>
+
+
+            <LinearLayout
+                android:id="@+id/buttonHolder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginBottom="@dimen/_8sdp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:id="@+id/reset"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_white_theme"
+                    android:gravity="center"
+                    android:text="@string/reset"
+                    android:textColor="@color/never_mix"
+                    android:textSize="18sp" />
+
+
+                <TextView
+                    android:id="@+id/generateOtp"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_marginStart="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/sign_in_new"
+                    android:gravity="center"
+                    android:text="@string/submit"
+                    android:textColor="@color/white"
+                    android:textSize="18sp" />
+
+
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+
+</LinearLayout>

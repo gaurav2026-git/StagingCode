@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey">
+
+    <include
+        android:id="@+id/topHolder"
+        layout="@layout/vahan_echallan_header" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/mvvm_linear"
+        android:baselineAligned="false"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:visibility="gone"
+            android:id="@+id/txtSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/nexgenttf"
+            android:gravity="center_vertical"
+            android:padding="20dp"
+            android:text="Settings"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_14ssp"
+            android:textStyle="bold"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/new_doc_bg"
+            app:cardCornerRadius="@dimen/_9sdp"
+            app:cardElevation="@dimen/_6sdp">
+
+            <RelativeLayout
+                android:visibility="gone"
+                android:id="@+id/changeLangRl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/chooseLangImg"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/change_lang"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/chooseLangTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@+id/chooseLangViewIv"
+                    android:layout_toLeftOf="@+id/chooseLangViewIv"
+                    android:layout_toEndOf="@+id/chooseLangImg"
+                    android:layout_toRightOf="@+id/chooseLangImg"
+                    android:gravity="center_vertical"
+                    android:paddingVertical="@dimen/_10sdp"
+                    android:paddingStart="10dp"
+                    android:paddingLeft="10dp"
+                    android:text="Choose Language"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText,RtlSymmetry" />
+
+                <ImageView
+                    android:id="@+id/chooseLangViewIv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginRight="20dp"
+                    android:src="@drawable/doc_right"
+                    tools:ignore="ContentDescription" />
+
+            </RelativeLayout>
+
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/new_doc_bg"
+            app:cardCornerRadius="@dimen/_9sdp"
+            app:cardElevation="@dimen/_6sdp">
+
+            <RelativeLayout
+                android:id="@+id/changeMpinRl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/changeMpinImg"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/change_mpin"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/virtualRcTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@+id/changeMpinViewImg"
+                    android:layout_toLeftOf="@+id/changeMpinViewImg"
+                    android:layout_toEndOf="@+id/changeMpinImg"
+                    android:layout_toRightOf="@+id/changeMpinImg"
+                    android:gravity="center_vertical"
+                    android:paddingVertical="@dimen/_10sdp"
+                    android:paddingStart="10dp"
+                    android:paddingLeft="10dp"
+                    android:text="Change MPIN"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText,RtlSymmetry" />
+
+                <ImageView
+                    android:id="@+id/changeMpinViewImg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginRight="20dp"
+                    android:src="@drawable/doc_right"
+                    tools:ignore="ContentDescription" />
+
+            </RelativeLayout>
+
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/new_doc_bg"
+            app:cardCornerRadius="@dimen/_9sdp"
+            app:cardElevation="@dimen/_6sdp">
+
+            <RelativeLayout
+                android:id="@+id/deleteAccRl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="@dimen/_5sdp">
+
+                <ImageView
+                    android:id="@+id/deleteAcctImg"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/delete_acct"
+                    tools:ignore="ContentDescription"/>
+
+                <TextView
+                    android:id="@+id/deleteAcctTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@+id/deleteAcctViewImg"
+                    android:layout_toLeftOf="@+id/deleteAcctViewImg"
+                    android:layout_toEndOf="@+id/deleteAcctImg"
+                    android:layout_toRightOf="@+id/deleteAcctImg"
+                    android:gravity="center_vertical"
+                    android:paddingVertical="@dimen/_10sdp"
+                    android:paddingStart="10dp"
+                    android:paddingLeft="10dp"
+                    android:text="@string/delete_account"
+                    android:textColor="@color/black"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText,RtlSymmetry" />
+
+                <ImageView
+                    android:id="@+id/deleteAcctViewImg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginRight="20dp"
+                    android:src="@drawable/doc_right"
+                    tools:ignore="ContentDescription" />
+
+            </RelativeLayout>
+
+
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tabs>
+    <!--<tab-->
+        <!--icon="@drawable/ic_car_repair"-->
+        <!--id="@+id/rc_search"-->
+        <!--title="@string/rc_switch" />-->
+    <tab
+        icon="@drawable/ic_business_cards_database"
+        id="@+id/my_rc"
+        title="@string/my_rc" />
+    <tab
+        icon="@drawable/ic_car_repair_new"
+        id="@+id/shared_rc"
+        title="@string/shared_rc" />
+    <tab
+        icon="@drawable/ic_folder"
+        id="@+id/received_rc"
+        title="@string/received_rc" />
+</tabs>

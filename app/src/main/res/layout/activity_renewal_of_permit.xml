@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/mvvm_linear"
+            android:baselineAligned="false"
+            android:layout_marginTop="@dimen/_5sdp"
+
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:gravity="center_vertical"
+                    android:layout_weight="2.7"
+                    android:id="@+id/vehicleNumberTv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:text="@string/vehicle_no_dlyyxx0000"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+
+
+                <TextView
+                    android:gravity="center"
+                    android:layout_weight="2.3"
+                    android:id="@+id/vehicle_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:maxLines="2"
+                    android:text="@string/view_vehicle_details"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+
+
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/police_fir_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:id="@+id/area_details_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:orientation="vertical">
+
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/area_detail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:layout_marginTop="@dimen/_20sdp"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="Area Details"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/reginRecycle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </androidx.recyclerview.widget.RecyclerView>
+
+
+                    <CheckBox
+                        android:visibility="gone"
+                        android:id="@+id/within_gujarat"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:checked="false"
+                        android:text="Within Gujarat"
+                        android:textStyle="bold">
+
+                    </CheckBox>
+
+                    <CheckBox
+                        android:visibility="gone"
+                        android:id="@+id/other_area"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:checked="false"
+                        android:text="Other Area"
+
+                        android:textStyle="bold">
+
+                    </CheckBox>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/area_selected_details"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@drawable/edit_text_style"
+
+
+                    android:orientation="vertical">
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/area_selected"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:layout_marginTop="@dimen/_20sdp"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="Area Selected"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/seclected_area"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:padding="@dimen/_10sdp"
+                        android:textColor="@color/text_color"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@drawable/edit_text_style"
+
+
+                    android:orientation="vertical">
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/optional_details"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:layout_marginTop="@dimen/_20sdp"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="Optional details"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                    <com.nic.mparivahan.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="Parking place"
+                        android:id="@+id/enter_parking_txt"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:layout_marginTop="@dimen/_14sdp"
+                        android:layout_marginLeft="@dimen/_14sdp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/enter_parking"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:digits="qwertyuioplkjhgfdsazxcvbnmAQWERTYUIOPLKJHGFDSAZXCVBNM -1234567890"
+                        android:hint="Enter parking place"
+                        android:inputType="textCapCharacters"
+                        android:maxLength="45"
+                        android:padding="@dimen/_10sdp"
+                        android:textColor="@color/text_color"
+                        android:textSize="13dp" />
+                    <com.nic.mparivahan.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical|center_horizontal"
+                        android:text="Purpose of Journey"
+                        android:id="@+id/purpose_of_journey_txt"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:layout_marginTop="@dimen/_14sdp"
+                        android:layout_marginLeft="@dimen/_14sdp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:imeOptions="actionNone"
+                        android:id="@+id/purpose_of_journey"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/_16sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:digits="qwertyuioplkjhgfdsazxcvbnmAQWERTYUIOPLKJHGFDSAZXCVBNM -1234567890"
+                        android:hint="Enter purpose of journey"
+                        android:inputType="textCapCharacters"
+                        android:maxLength="45"
+                        android:padding="@dimen/_10sdp"
+                        android:textColor="@color/text_color"
+                        android:textSize="13dp" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/text_exemption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:orientation="vertical"
+
+                >
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_8sdp"
+                    android:orientation="horizontal">
+
+
+                    <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                        android:id="@+id/reset"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginLeft="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_5sdp"
+                        android:layout_weight="1"
+                        android:background="@drawable/button_style"
+                        app:buttonText="@string/reset"
+                        app:buttonTextColor="@color/white"
+                        android:textSize="12dp"
+                        app:progressColor="#ffffff"
+                        app:progressWidth="1dp" />
+
+                    <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                        android:id="@+id/id_next_service"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/_35sdp"
+                        android:layout_marginLeft="@dimen/_5sdp"
+                        android:layout_marginRight="@dimen/_5sdp"
+                        android:layout_weight="1"
+                        android:background="@drawable/button_style"
+                        app:buttonText="@string/submit"
+                        app:buttonTextColor="@color/white"
+                        android:textSize="12dp"
+                        app:progressColor="#ffffff"
+                        app:progressWidth="1dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</ScrollView>

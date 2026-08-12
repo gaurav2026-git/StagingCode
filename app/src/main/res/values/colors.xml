@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimaryLight">#C4C9E8</color>
+    <color name="font_color">#104C93</color>
+    <color name="colorPrimary">#262A35</color>
+    <color name="colorPrimaryDark">#1D2029</color>
+    <color name="colorAccent">#00B8D8</color>
+    <color name="white">#FFFEFE</color>
+
+    <color name="white_grey">#929394</color>
+
+
+    <color name="transparent_white">#22ffffff</color>
+    <color name="black">#000000</color>
+    <color name="textColor">#333333</color>
+    <color name="gray">#5F5D5D</color>
+    <color name="text_unselected">#E0E0E0</color>
+    <color name="text_color">#575757</color>
+    <color name="reject">#F50A16</color>
+    <color name="reject_old">#e74c3c</color>
+    <color name="transparent_bg">#5c1b1b1b</color>
+    <color name="transparent_bg1">#99204060</color>
+    <color name="black_overlay">#66000000</color>
+    <color name="black_overlay1">#99000000</color>
+    <color name="black_overlay2">#4400B8D8</color>
+    <color name="red_overlay2">#77ED5756</color>
+    <color name="white_overlay1">#99FFFFFF</color>
+    <color name="gray1">#EEEDED</color>
+    <color name="titleBadgeText">#adafb1</color>
+    <color name="titleBadgeTitle">#adafb1</color>
+    <color name="light_gray">#EBF2F5</color>
+    <color name="bgContent">#ffffff</color>
+    <color name="contentBadgeTitle">#a9a9a9</color>
+    <color name="mainTextColor">#252525</color>
+    <color name="dark_grey">#272733</color>
+    <color name="dark_grey_dl">#666666</color>
+    <color name="white_background">#fdfdfa</color>
+    <color name="light_cyan">#00B8D8</color>
+    <color name="extra">#66BFFA</color>
+    <color name="newred">#ED5756</color>
+    <color name="stop">#992B2B</color>
+    <color name="md_blue_700">#1976D2</color>
+    <color name="obey_traffic_rules_content">#6B1989</color>
+    <color name="vehicle_fit">#06AAFF</color>
+    <color name="back_color">#1AC0FF</color>
+
+    <!--<color name="vehicle_fit">#2899F8</color>-->
+    <color name="mobile_while_driving">#FF5151</color>
+    <color name="wear_helmet">#21C230</color>
+    <color name="never_drive_danger">#197889</color>
+    <color name="be_courteous">#28CA12</color>
+    <color name="never_mix">#06AAFF</color>
+    <color name="never_mix1">#F801A6FB</color>
+
+    <color name="web_view_bg">#ECF9FE</color>
+    <color name="green500">#4CAF50</color>
+    <color name="blue">#ff14445a</color>
+    <color name="offence_theme">#388e3c</color>
+    <color name="accident_theme">#ff3f3f</color>
+    <color name="teal_1">#039588</color>
+    <color name="btnRequest">#ffbf12</color>
+    <color name="bgTitleLeft">#594691</color>
+    <color name="material_deep_teal_20">#ff80cbc4</color>
+    <color name="bg">#E8E8E8</color>
+    <color name="contentDividerLine">#e0e0e0</color>
+    <color name="silver">#F5F5F5</color>
+    <color name="statusbar">#0082CD</color>
+    <color name="update_blue_color">#DCE9F3</color>
+    <color name="disable_color">#C9E4F5</color>
+    <color name="blue_grey_600">#546E7A</color>
+    <color name="bgTitleRight">#ffffff</color>
+    <color name="yellow_700">#FBC02D</color>
+    <color name="bgBackSideColor">#f4f0ff</color>
+    <color name="silver_1">#EFEFEF</color>
+    <color name="button_blue">#1972B9</color>
+    <color name="danger">#ff0011</color>
+    <color name="green">#4AC44A</color>
+    <color name="orange">#FFA500</color>
+    <color name="light_green">#A7A8A7</color>
+    <color name="shpbr_primary_progress">#D7F5D7</color>
+    <color name="shpbr_secondary_progress">#4AC44A</color>
+
+    <color name="blue_color">#1AA7E9</color>
+
+    <color name="dark_text_color">#DE000000</color>
+    <color name="textDarkSecondary">#8A000000</color>
+    <color name="backpp">#C8FAF8F8</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="light_blue_900">#FF01579B</color>
+    <color name="light_blue_A200">#FF40C4FF</color>
+    <color name="light_blue_A400">#17BCFF</color>
+    <color name="tootlbarnexgen">#EAEDEF</color>
+    <color name="nexgenmenuboarder">#D3DEE3</color>
+
+    <color name="firefly">#071219</color>
+    <color name="dodger_blue">#23CAFF</color>
+    <color name="geyser">#D3DEE3</color>
+    <color name="catskill_white">#EBF2F5</color>
+    <color name="oslo_grey">#929394</color>
+    <color name="dove_grey">#6B6B6B</color>
+    <color name="dodger_blue_new">#0CB1FF</color>
+    <color name="dl_service_color">#071219</color>
+
+    <color name="green_new">#1EA214</color>
+    <color name="blue_new">#0BAFFF</color>
+    <color name="red_new">#FF0000</color>
+    <color name= "grey">#EAEDEF</color>
+    <color name="teal_200">#0BAFFF</color>
+    <color name="teal_700">#FF018786</color>
+    <color name= "highlight_text">#0783FF</color>
+
+    <color name="dateRed">#FE0000</color>
+    <color name="dateGreen">#5B9234</color>
+    <color name="dateBlue">#064D71</color>
+    <color name="dateEmpty">#82888B</color>
+
+    <!--change of address-->
+    <color name="high_light_a">#09AEFF</color>
+    <color name="user_icon_bg">#D2D5D7</color>
+    <color name="bg_addres">#EBF2F5</color>
+    <color name="bg_address_title">#DBE7EC</color>
+    <color name="txt_color_address">#071219</color>
+
+    <!--Duplicate Dl-->
+    <color name="txt_color_white_btn">#0DB1FF</color>
+
+    <color name="gery_doc_color">#EBF2F5</color>
+    <color name="background">#dddddd</color>
+    <color name="background1">#F6F4F4</color>
+    <color name="darkgreen">#EBF2F5</color>
+    <color name="accent_color">#60C0D8</color>
+
+    <color name="my_rc_color_light">#E9F8FF</color>
+    <color name="my_rc_color_dark">#17BDFF</color>
+    <color name="semitransparent">#99000000</color>
+
+    <!--AppProtectt - sdk-->
+    <color name="ap_orange">#E99B00</color>
+    <color name="ap_darkred">#AE0F13</color>
+    <color name="ap_bgblue">#e9f7ff</color>
+    <color name="ap_gray">#808080</color>
+    <!--AppProtectt - sdk-->
+</resources>

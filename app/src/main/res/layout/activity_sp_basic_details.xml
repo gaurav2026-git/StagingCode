@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/layerlistexample">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/topHolder"
+            android:layout_above="@+id/btnNext"
+            android:background="@drawable/mvvm_linear"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:baselineAligned="false"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/topTitleTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/poppins_semi_bold"
+                    android:gravity="start"
+                    android:maxLines="1"
+                    android:text="@string/fill_special_permit_detail"
+                    android:textColor="@color/firefly"
+                    android:textSize="18sp" />
+
+                <RelativeLayout
+                    android:id="@+id/paymentStatusRl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp">
+
+                    <CheckedTextView
+                        android:id="@+id/routeLengthCb"
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="false"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:minLines="2"
+                        android:maxLines="2"
+                        android:text="@string/route_length_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="#B3071219"
+                        android:textSize="12sp"
+                        android:textStyle="normal"/>
+
+                    <View
+                        android:id="@+id/paymentView"
+                        android:layout_width="match_parent"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_toStartOf="@+id/routeLengthCb"
+                        android:layout_toEndOf="@+id/basicDetailsCb"
+                        android:background="@color/geyser" />
+
+
+                    <CheckedTextView
+                        android:id="@+id/basicDetailsCb"
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="true"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:minLines="2"
+                        android:maxLines="2"
+                        android:textStyle="bold"
+                        android:text="@string/special_basic_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/firefly"
+                        android:textSize="12sp"/>
+
+                    <View
+                        android:id="@+id/receiptView"
+                        android:layout_width="match_parent"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_toStartOf="@+id/specialDetailCb"
+                        android:layout_toEndOf="@+id/routeLengthCb"
+                        android:background="@color/geyser" />
+
+
+                    <CheckedTextView
+                        android:id="@+id/specialDetailCb"
+                        android:layout_width="70dp"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="false"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:textStyle="normal"
+                        android:gravity="center_horizontal"
+                        android:minLines="2"
+                        android:maxLines="2"
+                        android:text="@string/special_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="#B3071219"
+                        android:textSize="12sp"/>
+
+
+                </RelativeLayout>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/allotmentOfficeTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30dp"
+                    android:fontFamily="@font/nexgenttf"
+                    android:text="@string/allotment_office"
+                    app:fontFamily="@font/poppins_semi_bold"
+                    android:textColor="@color/black"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/allotmentOfficeValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:hint="@string/allotment_office"
+                    android:maxLines="2"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/validFromDateTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/valid_from_date"
+                    app:fontFamily="@font/poppins_semi_bold"
+                    android:textColor="@color/black"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/validDateFromValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:hint="@string/valid_from_date"
+                    android:maxLines="1"
+                    android:drawableEnd="@drawable/calendar_dob"
+                    android:fontFamily="@font/poppins_regular"
+                    android:padding="12dp"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/periodModeTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/period_mode"
+                    app:fontFamily="@font/poppins_semi_bold"
+                    android:textColor="@color/black"
+                    android:textSize="14sp" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp">
+
+                    <Spinner
+                        android:id="@+id/periodModeSpin"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@drawable/edit_text_style"
+                        android:spinnerMode="dialog"
+                        tools:ignore="TouchTargetSizeCheck" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:id="@+id/rightReasonPin"
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/down_arrow"
+                            tools:ignore="ContentDescription" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/periodTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/period"
+                    app:fontFamily="@font/poppins_semi_bold"
+                    android:textColor="@color/black"
+                    android:textSize="14sp" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp">
+
+                    <Spinner
+                        android:id="@+id/period"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@drawable/edit_text_style"
+                        android:spinnerMode="dialog"
+                        tools:ignore="TouchTargetSizeCheck" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:id="@+id/periodpin"
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/down_arrow" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_35sdp"
+            android:layout_margin="@dimen/_16sdp"
+            android:background="@drawable/sign_in_new"
+            android:layout_alignParentBottom="true"
+            app:buttonText="@string/next"
+            app:buttonTextColor="@color/white"
+            app:buttonTextSize="14sp"
+            app:progressColor="#ffffff"
+            app:progressWidth="1dp"/>
+
+
+    </RelativeLayout>
+</layout>

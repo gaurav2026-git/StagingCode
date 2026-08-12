@@ -1,0 +1,1806 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        tools:overrideLibrary="com.abedelazizshe.lightcompressorlibrary" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_DOCUMENTS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.READ_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!--
+    <uses-permission android:name="android.permission.CAMERA"
+            android:required="true"
+            android:requiredFeature="true"
+            tools:targetApi="o" />
+        -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <queries>
+        <package android:name="in.gov.uidai.facerd.preprod" />
+    </queries>
+
+    <application
+        android:name=".Application"
+        android:allowBackup="false"
+        android:exported="false"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:requestLegacyExternalStorage="true"
+        android:supportsRtl="true"
+        android:taskAffinity="com.nic.mparivahan.Application"
+        android:theme="@style/Theme.MParivahan"
+        android:usesCleartextTraffic="true"
+        tools:replace="android:allowBackup">
+        <activity
+            android:name=".bulkChallan.MobSearch"
+            android:exported="false" />
+        <activity
+            android:name=".bullChallan.SearchNumber"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.slots.DlExpireSlots"
+            android:exported="false" />
+        <activity
+            android:name=".Echallan.Echallan.NoticeChallanVehicleSearchList"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.DuplicateFitness.TempPermitModel.PassangerResultActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.ApplStatusApplicationList"
+            android:exported="false" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanDownloadReceiptActivity"
+            android:exported="false" /> <!-- @BBh -Added config file for security -->
+        <activity
+            android:name=".Dashboard.SearchDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".Welcome.SplashScreen"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:exported="true"
+            android:label="NextGen mParivahan"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:taskAffinity=""
+            android:theme="@style/AppTheme.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- @BBH- change attribute exported for security...BELOW -->
+        <activity
+            android:name=".Dashboard.EnabledServices.EsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- @BBH- change attribute exported for security...ABOVE -->
+        <activity
+            android:name=".VahanServices.VahanPayment.V_PaymentReceipt"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanPayment.VahanPaymentReceiptActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanPayment.VahanPayment"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanPayment.VahanPaymentStatusScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanPayment.VahanPaymentStatusScreenRe"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".InformationService.AdvanceViewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.AadhaarOtpValidation.SellerAadhaarValidateNew"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.AadhaarVerification.ToAadharVerification"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Welcome.TestAkonActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FeesDetailsScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.ChangeOfAddressConfirmation"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanChangeOfAddress"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.Checkpost.CheckpostTaxReceipt.DownloadCheckpostTaxReceiptList"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Checkpost.DownloadCheckPostReceipt2"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.eSign.eSignDMS"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanVehicleDetailsService"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanProcessWithAdhar"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanProcessWithAdharV1"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanSelectServiceScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanGenerateOTPScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanMainViewScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanOtpVerificationScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".DLServicesAuth.View.SarthiProcessWithAdhar"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".FetchVahanLog.FetchVahanViews.FetchVahanTransactions"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClServices.View.ClSots"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClServices.View.ClFeePayment"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.payment"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".ClServices.View.ClPhotoSignature"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".ClServices.View.ClDocumentsUpload"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".ClServices.View.ClSlotsAcknow"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClServices.View.ChangeOfAddressCl"
+            android:exported="false" />
+        <activity
+            android:name=".ClServicesMainScreens.SelectClService"
+            android:exported="false" />
+        <activity
+            android:name=".ClServices.View.ChangeNameCl"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClServices.View.RenewalCl"
+            android:exported="false" />
+        <activity
+            android:name=".ClServicesMainScreens.ClSubmitScreen"
+            android:exported="false" />
+        <activity
+            android:name=".ClServicesMainScreens.ClRtoSelect"
+            android:exported="false"
+            android:theme="@style/NoTitleDialog" />
+        <activity
+            android:name=".ClServices.View.DuplicateCl"
+            android:exported="false" />
+        <activity
+            android:name=".ClServicesMainScreens.MobileOtpScreen"
+            android:exported="false" />
+        <activity
+            android:name=".ClServicesMainScreens.ClDetails"
+            android:exported="false" />
+        <activity
+            android:name=".ClServicesMainScreens.ClDetailsTop"
+            android:exported="false" />
+        <activity
+            android:name=".ClServicesMainScreens.ClServicesMainScreen"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.dobChange.DobChangeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.changeName.ChangeOfName"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.hillService.HillReligion"
+            android:exported="false" />
+        <activity
+            android:name=".PdfViewer.PdfViewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathithreeservices.view.ReprintReceipt"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.SlotAppointmentBookingActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="Instantiatable" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.TransferOwnerShipActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanDuplicateRcActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.HypothecationAdditionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.HypothecationTerminationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.HypothecationContinuationActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanNocActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanRcParticularActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanApplTranByRcStatus"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanCommonConfirmationScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dl.DLVirtualAlertScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanFaceLessConfirmation"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RcSearchHistory"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.DashBoardAlertViewDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dl.DLVirtualRcScreen"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Dl.DLDashboardNew"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Sos.AddContactScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sos.SosHomeScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".InformationService.InformationalWebView"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.ui.VirtualDocScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".DLServicesAuth.View.DlServicesMainScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- @BBH- change attribute exported for security...BELOW -->
+        <activity
+            android:name=".Account.AbtCntctTerms.ContactUs"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.ui.DLServiceHome"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".AbtCntctTerms.AboutUs"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- @BBH- change attribute exported for security...ABOVE -->
+        <activity
+            android:name=".RC.SharedRcScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RC.CreateRCAlertsScreen"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden|adjustPan" />
+        <activity
+            android:name=".RC.RCDashBoard"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RC.VirtualRcScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RC.ShowSharedRcScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Profile.View.ProfileScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Account.View.OtpVerificationforLoginScreen"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Challan.ChallanScreen" />
+        <!--
+            <activity
+                android:name=".TestPaymentGatwayActivity"
+                android:exported="false"
+                android:screenOrientation="portrait" />
+            -->
+        <activity
+            android:name=".VahanServices.updateMobileNo.VahanUpdateMobileActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.updateMobileNo.UpdateMobileNumber.VahanUpdateMobiActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.updateMobileNo.UpdateMobileNumber.VahanValidateUpdateMobileActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.CompoundingFee.CompoundingFeeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.CompoundingFee.ComPayment.ComPaymentTaxActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.CompoundingFee.ComPayment.CompPaymentStatusScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.Nominee.NomineeMainViewScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanDms"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- <activity android:name=".VahanServices.VahanTransferOwnerView.VahanDuplicateRcActivity" /> -->
+        <!-- <activity android:name=".VahanServices.VahanTransferOwnerView.HypothecationAdditionActivity" /> -->
+        <activity
+            android:name=".VahanServices.Nominee.NomineeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Checkpost.CheckPostReceiptDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.MiscellaneousFeePayment.MiscellaneousFeePayment"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.ApplicationStatus.VahanMultiServiceApplicationTransactionStatus"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.IssueOfDuplicateMultiServiceToBuyer"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Echallan.SearchChallanDetails"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.ChallanPaymentWebView"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.ResponsePaymentActivity"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity android:name=".dlservices.ui.DLServiceFinalSubmitedActivity" /> <!-- @BBH- change attribute exported for security...BELOW -->
+        <activity
+            android:name=".Citizen.UpdatedAPI.TmsStatus"
+            android:exported="false" /> <!-- android:networkSecurityConfig="@xml/network_security_config" -->
+        <activity
+            android:name=".Citizen.UpdatedAPI.ReportedHistory"
+            android:exported="false" />
+        <activity
+            android:name=".Citizen.Activities.AccidentHistoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.AccidentReportActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.AccidentDashboardActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.TrafficHistoryActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.TrafficHistoryHomeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.TrafficReportVioActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.TrafficDashboardActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.TrafficFeedback"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.ViewAccidentDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.ViewComplaintDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.AccidentFeedback"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.Activities.MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" /> <!-- @BBH- change attribute exported for security...ABOVE -->
+        <activity
+            android:name=".Account.View.VerifyMobileNumberUserRegister"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Account.View.EnterOneTimePasswordMPIN"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Account.View.CreateNewMPIN"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Account.View.ForgotMpinScreen"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Account.View.change.CreateForgotMpin"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Account.View.CreateAccountScreen"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Account.View.SignInScreen"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Account.View.SignInDashBoard"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="@string/title_activity_sign_in_dash_board"
+            android:theme="@style/AppTheme.Fullscreen" />
+        <activity
+            android:name=".Language.ChooseLanguagScreen"
+            android:label="@string/title_activity_choose_languag_screen"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme" />
+        <!--
+                    <activity
+                        android:name=".Dashboard.ui.DashBoard"
+                        android:label="@string/title_activity_dash_board"
+                        android:screenOrientation="portrait"
+                        android:windowSoftInputMode="stateHidden|adjustPan"
+                        android:theme="@style/AppTheme.NoActionBar"
+                        />
+            -->
+        <activity
+            android:name=".Dashboard.ui.DashBoard"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:windowSoftInputMode="stateHidden|adjustPan" />
+        <activity android:name=".Dashboard.VehicleServiceHome" />
+        <activity
+            android:name=".Dashboard.ui.Home.VehicleServiceSectionView"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.EsSectionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RC.SearchRC"
+            android:exported="false"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Dl.NewDlSearch"
+            android:exported="false"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Dl.SearchDL"
+            android:exported="false"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Dashboard.ui.VehicleServiceHomeNew"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Echallan.PaymentSearchChallan"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.PaymentSearchChallanList"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.PaymentSearchChallanDetails"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.PaymentWebView"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.PrintChallanWebView"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.SearchChallanListActivity"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.SearchChallanOnlineActivity"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.Echallan.NewChallanLessDetails"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".ProfileDetails.ProfileViews.UserDetails"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" /> <!-- @BBH-Change in Exported parameter for security Purpose...BELOW -->
+        <activity
+            android:name=".VahanServices.ViewFormsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.DownloadAppoinForms.DownloadAppoinmentScreen"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.SellerBuyerSelectionActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.VahanSellerBuyerMainScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.AadhaarOtpValidation.SellerBuyerToGenerateOTPScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.SellerView.TransferOfOwnerShipActivitySeller"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.VahanOVForBuyer"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanRegistrationofR"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.SellerView.TransferOfOwnerShipConfirmationScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.AadhaarOtpValidation.SellerValidationWithAadhaar"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.TOMultiSelectionScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.SellerView.IsueOfDuplicateMultiServiceTO"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.SellerView.HypothecationTerminationActivityMultiServiceTO"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.SellerView.HypothecationContinuationActivityMultiTO"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.AadhaarVerification.ToGenerateOTPScreenForResult"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.TOBuyer.TOBuyerInit"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.TOBuyerMainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.TOBuyerSelectionScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.HypothecationAdditionActivityMultiServiceTO"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.AddressDetailToBuyer"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.NomineeAndInsuranceDetailTOBuyer"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NearByPlaces.NearByPlaces"
+            android:exported="false" /> <!-- @BBH-Change in Exported parameter for security Purpose...ABOVE -->
+        <activity android:name=".DLServicesAuth.View.SarthiProcessWithMobile" />
+        <activity android:name=".DLServicesAuth.View.DlServiceBasicInfoActivity" />
+        <activity
+            android:name=".DLServicesAuth.View.DlServiceListActivity"
+            android:theme="@style/NoTitleDialog" />
+        <activity android:name=".DLServicesAuth.View.DlServiceDetailsActivity" />
+        <activity android:name=".VahanServices.VahanView.VahanDetailsForRcParticulara" />
+        <activity
+            android:name=".dlservices.ui.mobileupdate.SarathiMobileUpdateActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.mobileupdate.SarthiOTPMobile"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.idp.DLIdpActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".dlservices.ui.dms.DlDocActivity"
+            android:exported="false"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".dlservices.ui.slots.DlRenewalSlotsActivity"
+            android:exported="false"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".dlservices.ui.slots.DlSlotsAcknowActivity"
+            android:exported="false"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".dlservices.ui.coa.ChangeOfAddressActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".dlservices.ui.dlextract.DLExtractActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".dlservices.ui.dublicatedl.DLDuplicateActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".dlservices.ui.payment.DLRenewalFeePaymentActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.payment"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".dlservices.ui.photoandsign.DlPhotoAndSignatureActivity"
+            android:exported="false"
+            android:label="@string/title_activity_dash_board"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".dlservices.ui.replacementdl.DLReplecementActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".dlservices.ui.renewalofdl.RenewalOfDLActivity"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.acknow.DLServiceAcknowlegementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Citizen.Activities.EvidenceVideoPlayActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Citizen.UpdatedAPI.UpdatedAccDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Citizen.UpdatedAPI.HosptialNears"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Echallan.VerifyPaymentChallan"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.VerifyPaymentChallanDetails"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.VerifyPaymentChallanList"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanAdharOtpVerificationScreen"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.RenewalOfPermit.RenewalOfPermitMainScreen"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.RenewalOfPermit.RenewalOfPermitAcitivty"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.TranscationStatusActivity"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.ReprintReceiptActivity"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".NewDesignActivity.MyDocActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDesignActivity.VirtualDlActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDesignActivity.VirtualRcActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".RC.ViewRcChallanActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.SlotSuccessfulBookedActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.SlotReceiptWebView"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanPayment.VahanReceiptDownload"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.DownloadReceipt"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanDmsAPI"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanDmsReupload"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathithreeservices.view.ApplicationStatusActivity"
+            android:screenOrientation="portrait" />
+        <!--
+    <activity
+                android:name=".sarathithreeservices.view.ApplicationOTPVerifyActivity"
+                android:screenOrientation="portrait"/>
+            -->
+        <activity
+            android:name=".Sarathithreeservices.view.ApplicationDetailsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathithreeservices.view.WithdrawDetailsActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathithreeservices.view.DownloadApplicationActivity"
+            android:screenOrientation="portrait" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDOo7MyWQhmPTJdYTYRr7rl23B2dRWImck" /> <!-- Added by Avanish, Note: Remove Activity whatever not in use(added all- due to urgent merge) -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanApplication"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.DownLoadFormsService"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanApplicationOtpVerify"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanApplicationTransactionStatus"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanWithdraw"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanWithdrawOtpVerify"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanVerifyPendingTransaction"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanVerifyPendingTransactionDetails"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanPaymentReceipt"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanServiceWithdrawnAccepted"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanWithdrawTransactionApplied"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Language.SettingActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Language.ChangeMpinActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.updateMobileNo.VahanConfirmUpdateMobileActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.DownloadFormsActivity"
+            android:screenOrientation="portrait" />
+        <activity android:name=".Echallan.EchallanVirtualCourtActivity" />
+        <activity
+            android:name=".PushNoti.NotViews.NotificationView"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.ChallanViewMoreActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.NoticeViewMoreActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Account.View.ChangeMpinOtpVerif"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.DownloadAppoinForms.DownloadFormHomeScreen"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Echallan.SearchPrintChallanActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Echallan.SearchPrintReceiptActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Echallan.SearchPrintChallanListActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Echallan.SearchPrintReceiptListActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanVerifyPendingTransactionList"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanPendingTransactionPayment"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Echallan.VerifyPendingChallanWebView"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".FetchVahanLog.FetchVahanViews.DrivingLicenceTransactionDetails"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".FetchVahanLog.FetchVahanViews.VehicleTransactionDetails"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".AbtCntctTerms.ComplaintActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".FetchVahanLog.FetchVahanViews.ChallantransactionDetails"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanDuplicateFitnessActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanRcCancellationActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanRcSurrenderActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanDuplicatePermitActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.RCReleaseActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.TemporaryPermitActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".DPTNotice.NoticeSearch"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Tax.PayTaxActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Tax.payment.TaxPaymentActivity"
+            android:screenOrientation="portrait" /> <!-- <activity -->
+        <!-- android:name=".Welcome.ESignTestPayment" -->
+        <!-- android:screenOrientation="portrait" /> -->
+        <activity
+            android:name=".Tax.payment.PayTaxPaymentStatusScreen"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.MultiServiceActivity.MultiServiceFeesDetailsScreen"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.Confirmation.VahanMultiServiceConfirmationScreen"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.Payment.VahanMultiServicePayment"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.Payment.VahanPaymentMultiServiceStatusScreen"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.VahanMultiDmsAPI"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.MultiServiceActivity.IsueOfDuplicateMultiService"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.MultiServiceActivity.ChangeOfAddressMultiService"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.MultiServiceActivity.HypothecationTerminationActivityMultiService"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.MultiServiceActivity.HypothecationAdditionActivityMultiService"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.MultiServiceActivity.HypothecationContinuationActivityMulti"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.AadhaarAddressTO"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.OtherServices"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Checkpost.CheckPostReceiptStatus"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FancyServices.AllotmentLetterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FancyServices.FancyFeeReceipt"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FancyServices.AuctionStatusActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FancyServices.AvailableFancyNumberStatus"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".DPTNotice.NoticeSearchList"
+            android:exported="false"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".DPTNotice.NoticeDetailsActivity"
+            android:exported="false"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".DPTNotice.DownloadNoticeActivity"
+            android:exported="false"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".DPTNotice.NoticeVirtualCourtActivity"
+            android:exported="false"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.DTPNoticeVerifyWebView"
+            android:exported="false"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".Echallan.DTPNoticePaymentWebView"
+            android:exported="false"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".DPTNotice.VerifyNoticePaymentResponseScreen"
+            android:exported="false"
+            android:label="@string/notice_status"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.VahanTransferOfOwnerShipActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.AddressDetailTOO"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.NomineeAndInsuranceDetail"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.DownloadAppoinForms.DownloadNocHomeScreen"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".VahanServices.RenewalOfNpAuthorizationPermit.RenewalOfNPAuthorizationPermit"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+        <activity
+            android:name=".ClServices.View.NewCl.NewClSubmitScreen"
+            android:exported="false" />
+        <activity
+            android:name=".ClServices.View.NewCl.NewClThree"
+            android:exported="false" />
+        <activity
+            android:name=".ClServices.View.NewCl.NewClTwo"
+            android:exported="false" />
+        <activity
+            android:name=".ClServices.View.NewCl.NewClOne"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.appcancel.ApplicantDetails"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.appcancel.ApplicationCancel"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.UI.LlStoltsAck"
+            android:exported="false" />
+        <activity
+            android:name=".VahanServices.AlterationOfVehicle.VahanAlterationOfVehicle"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanMultiService.VahanMultiSelectionScreen"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".LLServices.UI.LlSlots"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.UI.LlPayment"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.UI.LlPhotoSignature"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.UI.LlDocumentUpload"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.UI.ChangeNameLL"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.UI.ChangeAddressLL"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.UI.DuplicateLL"
+            android:exported="false" />
+        <activity
+            android:name=".LLMainScreen.LlAdharOtp"
+            android:exported="false" />
+        <activity
+            android:name=".LLMainScreen.LlApplicationNumber"
+            android:exported="false" />
+        <activity
+            android:name=".LLMainScreen.ApplicationEdit"
+            android:exported="false" />
+        <activity
+            android:name=".LLMainScreen.LlRto"
+            android:exported="false"
+            android:theme="@style/NoTitleDialog" />
+        <activity
+            android:name=".LLMainScreen.LlMobileOtp"
+            android:exported="false" />
+        <activity
+            android:name=".LLMainScreen.LLMain"
+            android:exported="false" />
+        <activity
+            android:name=".LLMainScreen.LlDetails"
+            android:exported="false" />
+        <activity
+            android:name=".dlservices.ui.appcancel.VerifyMobileScreen"
+            android:exported="false" />
+        <activity
+            android:name=".VahanServices.FancyServices.AvailableFancyNumberList"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.PUCCCertificatesDownload.PUCCCertificateDownload"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathi.ServiceWithdrawnScreen.Activity.ApplicationDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathi.ServiceWithdrawnScreen.Activity.OtpVerification"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathi.ServiceWithdrawnScreen.Activity.SelectedWithdrawnList"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.ui.ViewDocs.AppDetailsScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.ui.ViewDocs.AppNumberScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.ui.ViewDocs.ViewDocScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.Activity.LLNoCheckActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.Activity.NewDLPersonalDetailsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.Activity.NewDLAddressDetailsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.Activity.NewCovActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.Activity.AddDrivingSchoolActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Sarathi.AddCov.View.CovDetails"
+            android:exported="false" />
+        <activity
+            android:name=".Sarathi.AddCov.View.CovList"
+            android:exported="false" />
+        <activity
+            android:name=".Sarathi.AddCov.View.CovApplication"
+            android:exported="false" />
+        <activity
+            android:name=".LLServices.editlearnerlicence.Activity.AddressDetailEditScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".LLServices.editlearnerlicence.Activity.EditApplOTPScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".LLServices.editlearnerlicence.Activity.EditLearnerAppScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".LLServices.editlearnerlicence.Activity.PersonalDetailsEditScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".LLServices.editlearnerlicence.Activity.SelectedCovDetailsScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Checkpost.CheckPostSearchList"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.OtherServicesViewMoreActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FancyServices.RunningAuctionActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FancyServices.RunningAuctionDetail"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.DlAcknow.DlApplicationScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.DlAcknow.DlDocUpload"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.DlAcknow.DlFeePayment"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.DlAcknow.DlPhotoSign"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.DlAcknow.DlSlots"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".NewDlScreen.DlAcknow.DlSlotsNext"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LearnerLicenceAadharScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.PersonalDetailsScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LearnerLicenceAddressScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LearnerLicenseTrainingScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.AddLLDrivingSchoolActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LLDocUpload"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LLApplicationScreen"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LLFeePayment"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".dlservices.newlearner.LLPhotoSign"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LLSlots"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LLSlotsAcknowActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LearnerLicenseTestActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".dlservices.newlearner.LearnerLicenceDownloadActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Dashboard.ui.Home.ScannedBarcodeActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.DetailView.IssueOfDuplicateDetailView"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer.DetailView.HypothecationTerminationViewDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.FancyServices.AllocateStatusDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.DuplicateFitnessCertificateDownload.PDFViewInternalAcitvity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".VahanServices.DuplicateFitnessCertificateDownload.DuplicateFitnessCertificateDownload"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <activity
+            android:name=".ClServices.View.clobileupdate.ClMobileUpdateActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClServices.View.clobileupdate.ClOTPMobile"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".LLMainScreen.LlMobileUpdate.LlMobileUpdateActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".LLMainScreen.LlMobileUpdate.LlOtpMobile"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity android:name=".Echallan.Echallan.EtransChallanPayment" />
+        <activity
+            android:name=".LLMainScreen.LlAdharMobUpdate.LlMobUpdateAdhar"
+            android:exported="false" />
+        <activity
+            android:name=".LLMainScreen.LlAdharMobUpdate.LlConfirmMobNo"
+            android:exported="false" />
+        <activity
+            android:name=".ClServices.View.clAdharMobUpdate.ClConfirmMobNo"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClServices.View.clAdharMobUpdate.ClMobUpdateAdhar"
+            android:exported="false" />
+        <activity
+            android:name=".sarathithreeservices.adharmobile.ConfirmMobNo"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".sarathithreeservices.adharmobile.MobUpdateAdhar"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".sarathithreeservices.adharmobile.UserAdharDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Account.View.DeleteAccount"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".Account.View.DeleteAccountVerify"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanView.VahanGenerateOTPScreenV1"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.SpecialPermit.SPermitBasicDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.VahanApplicationStatus.VahanPendingTransactionPaymentRe"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.TransferOfPermit.TransferOfPermit"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.TransferOfPermit.TransferOfPermitDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.SpecialPermit.SPermitDetailsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.SpecialPermit.SPermitRouteActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".VahanServices.updateMobileNo.UpdateMobileNumber.VahanValidateUpdateMobileActivityFAKE"
+            android:screenOrientation="portrait" />
+        <activity android:name=".VahanServices.FitnessCertificateRescheduleAppointment.AppointmentNoScreen" />
+        <activity android:name=".VahanServices.FitnessCertificateRescheduleAppointment.PreviousAppointmentScreen" />
+        <activity android:name=".VahanSfvervices.FitnessCertificateRescheduleAppointment.AppointmentSlotActivity" />
+        <activity android:name=".VahanServices.VehicleFitnessTestingActivity" />
+        <activity
+            android:name=".pmRahatPack.views.PmRahatWebView"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".pmRahatPack.views.PmRahatViewMoreActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".pmRahatPack.views.NodalOfficer"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".pmRahatPack.views.ListDistrict"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".pmRahatPack.views.GroDetails"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.nic.mparivahan.bulkChallan.FeetPayment"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.nic.mparivahan.bulkChallan.FeeVerifyPayment"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.nic.mparivahan.bulkChallan.FeetAfterPayment"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.ChallanPaymentWebView"
+            android:exported="false"
+            android:label="@string/search_challan"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.EchallanVirtualCourtActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.EtransChallanPayment"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.NewChallanLessDetails"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.NewChallanPaymentPgiWebView"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.NewPaymentResponseActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.NoticeChallanVehicleSearchList"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.PaymentSearchChallan"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.PaymentSearchChallanDetails"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.PaymentSearchChallanList"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.PrintChallanWebView"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.ReprintReceiptActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.ResponsePaymentActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.SearchChallanDetails"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.SearchChallanListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.SearchChallanOnlineActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.SearchPrintChallanActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.SearchPrintChallanListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.SearchPrintReceiptActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.SearchPrintReceiptListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.TranscationStatusActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.VerifyPaymentChallan"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.VerifyPaymentChallanDetails"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.VerifyPaymentChallanList"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+        <activity
+            android:name="com.nic.mparivahan.Echallan.EchallanNew.VerifyPendingChallanWebView"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity" />
+
+
+        <activity android:name="com.nic.mparivahan.Sarathi.ChangePhotoSignature.PhotoSign" />
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/app_icon" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/colorAccent" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="@string/default_notification_channel_id" />
+
+        <service
+            android:name=".PushNotification.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>

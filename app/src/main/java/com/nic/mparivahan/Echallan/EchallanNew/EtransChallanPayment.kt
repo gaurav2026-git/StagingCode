@@ -1,0 +1,273 @@
+package com.nic.mparivahan.Echallan.EchallanNew
+
+import android.annotation.SuppressLint
+import android.content.Intent
+import android.graphics.Bitmap
+import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.util.Log
+import android.view.KeyEvent
+import android.view.View
+import android.view.WindowManager
+import android.webkit.CookieManager
+import android.webkit.WebResourceError
+import android.webkit.WebResourceRequest
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
+import com.nic.mparivahan.Dashboard.ui.DashBoard
+import com.nic.mparivahan.Echallan.EchallanNew.ChallanLanguage.EchallanLanguageConstants
+import com.nic.mparivahan.Echallan.EchallanNew.Model.SearchChallanResultModel
+import com.nic.mparivahan.R
+import com.nic.mparivahan.Session.LanguageKeySession
+import com.nic.mparivahan.databinding.ChallanPaymentWebviewBinding
+import com.nic.mparivahan.dlservices.utilities.Utility
+import org.apache.http.util.EncodingUtils
+
+
+class EtransChallanPayment : AppCompatActivity() {
+
+
+    private lateinit var binding: ChallanPaymentWebviewBinding
+    lateinit var langSession: LanguageKeySession
+    private var progress: Progress? = null
+    private var isLoaded: Boolean = false
+    private var doubleBackToExitPressedOnce = false
+    private var requestedUrl: String = ""
+    private var requestedData: String = ""
+    var selectedChallan: SearchChallanResultModel? = null
+    var searchType: String = ""
+    private var paymentType: String = ""
+    private var fromActivity : String = ""
+
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.challan_payment_webview)
+        binding = ChallanPaymentWebviewBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        langSession = LanguageKeySession(this@EtransChallanPayment)
+        progress = Progress(this, R.string.blank, cancelable = true)
+        requestedUrl = intent.getStringExtra(EchallanConstant.REQUEST_URL)!!
+        requestedData = intent.getStringExtra(EchallanConstant.REQUEST_DATA)!!
+        selectedChallan = intent.getParcelableExtra(EchallanConstant.SELECTED_DATA)
+        if (intent.hasExtra(EchallanConstant.TYPE))
+            searchType = intent.getStringExtra(EchallanConstant.TYPE)!!
+
+        paymentType = intent.getStringExtra(EchallanConstant.PAYMENTTYPE)!!
+        fromActivity = intent.getStringExtra(EchallanConstant.FROM_ACTIVITY)!!
+        intUI()
+    }
+
+    @SuppressLint("SetJavaScriptEnabled", "NewApi", "JavascriptInterface", "AddJavascriptInterface")
+    private fun intUI() {
+        binding.holder1.mvvmBack.setOnClickListener {
+            if (binding.paymentWv.canGoBack()) {
+                binding.paymentWv.goBack()
+            } else {
+                showToastToExit()
+            }
+        }
+
+        binding.holder1.nexGenHolder.setOnClickListener {
+            openHomeActivity()
+        }
+
+        if (Utility.isNotNullEmpty(fromActivity)){
+            if (fromActivity.equals(EchallanConstant.CHALLAN_DETAILS, true)){
+                binding.holder1.vahanServiceLable.text = langSession.getPrefsData(
+                    EchallanLanguageConstants.LABEL_CHALLAN_PAYMENT_SEARCH,
+                    getString(R.string.online_challan_payment)
+                )
+            } else {
+                binding.holder1.vahanServiceLable.text = langSession.getPrefsData(
+                    EchallanLanguageConstants.LABEL_CHALLAN_VERIFY_PAYMENT_STATUS,
+                    getString(R.string.verify_challan_payment)
+                )
+            }
+        }
+
+        val newUA = "Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.9.0.4) Gecko/20100101 Firefox/4.0"
+        binding.paymentWv.settings.userAgentString = newUA
+        binding.paymentWv.settings.allowFileAccess = true
+        binding.paymentWv.settings.allowContentAccess = true
+        binding.paymentWv.settings.javaScriptCanOpenWindowsAutomatically = true
+        binding.paymentWv.settings.javaScriptEnabled = true
+        binding.paymentWv.settings.domStorageEnabled = true
+        binding.paymentWv.settings.useWideViewPort = true
+        binding.paymentWv.settings.loadWithOverviewMode = true
+        binding.paymentWv.settings.builtInZoomControls = true
+        binding.paymentWv.settings.setSupportMultipleWindows(true)
+        binding.paymentWv.clearCache(true)
+        binding.paymentWv.reload()
+        binding.paymentWv.requestFocus(View.FOCUS_DOWN)
+
+        CookieManager.getInstance().setAcceptCookie(true)
+        val post: String = EchallanConstant.ENCRYPTED_DATA + "=" + requestedData + "&" + EchallanConstant.ENCDATA + "=" + requestedData
+
+
+        Log.d("Etrans Pgi", post)
+        Log.d("Request Url", requestedUrl)
+
+        binding.paymentWv.postUrl(requestedUrl, EncodingUtils.getBytes(post, EchallanConstant.BASE64))
+
+
+
+        binding.paymentWv.webViewClient = object : WebViewClient() {
+            @SuppressLint("NewApi")
+            override fun shouldOverrideUrlLoading(
+                view: WebView?,
+                request: WebResourceRequest?
+            ): Boolean {
+
+                val url = request?.url.toString()
+
+                Log.d("Override Url", url)
+
+                // Detect payment response URL
+                if (url.contains("response=")) {
+
+                    try {
+
+                        val uri = request?.url
+                        val response = uri?.getQueryParameter("response")
+
+                        Log.d("PAYMENT_RESPONSE", response ?: "NULL")
+
+                        if (!response.isNullOrEmpty()) {
+
+                            val intent = Intent(
+                                this@EtransChallanPayment,
+                                NewPaymentResponseActivity::class.java
+                            )
+
+                            intent.putExtra(
+                                EchallanConstant.AFTER_PAYMENT_STRING,
+                                response
+                            )
+
+                            intent.putExtra(
+                                EchallanConstant.FROM_ACTIVITY,
+                                fromActivity
+                            )
+
+                            intent.putExtra(
+                                EchallanConstant.SEARCHTYPE,
+                                searchType
+                            )
+
+                            intent.putExtra(
+                                EchallanConstant.PAYMENTTYPE,
+                                paymentType
+                            )
+
+                            intent.putExtra(
+                                EchallanConstant.STATECD,
+                                selectedChallan?.stateCd
+                            )
+
+                            intent.putExtra(
+                                EchallanConstant.DTPCD,
+                                selectedChallan?.trafficPolice
+                            )
+
+                            startActivity(intent)
+                            finish()
+
+                            return true
+                        }
+
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    }
+                }
+
+                view?.loadUrl(url)
+                return true
+            }
+
+            override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
+                //setProgressDialogVisibility(true)
+                progress?.show()
+                Log.d("Started", url.toString())
+                super.onPageStarted(view, url, favicon)
+            }
+
+            override fun onPageFinished(view: WebView?, url: String?) {
+                isLoaded = true
+                Log.d("Finish Url", url.toString())
+                setProgressDialogVisibility(false)
+                super.onPageFinished(view, url)
+            }
+
+            override fun onReceivedError(
+                view: WebView,
+                request: WebResourceRequest,
+                error: WebResourceError
+            ) {
+                isLoaded = false
+                //val errorMessage = "Got Error! $error"
+                //Toast.makeText(this@ChallanPaymentWebView, errorMessage, Toast.LENGTH_SHORT).show()
+                setProgressDialogVisibility(false)
+                super.onReceivedError(view, request, error)
+            }
+        }
+
+    }
+
+    private fun setProgressDialogVisibility(visible: Boolean) {
+        try {
+            if (!visible) {
+                progress?.dismiss()
+            }
+        } catch (e: WindowManager.BadTokenException) {
+            e.printStackTrace()
+        }
+    }
+
+    private fun showToastToExit() {
+        when {
+            doubleBackToExitPressedOnce -> {
+                onBackPressed()
+            }
+            else -> {
+                doubleBackToExitPressedOnce = true
+                Toast.makeText(
+                    this,
+                    langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_DOUBLE_CLICK_EXIT,
+                        getString(R.string.double_click_to_exit)
+                    ),
+                    Toast.LENGTH_SHORT
+                ).show()
+                Handler(Looper.myLooper()!!).postDelayed(
+                    { doubleBackToExitPressedOnce = false },
+                    2000
+                )
+            }
+        }
+    }
+
+    override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
+        if (event.action == KeyEvent.ACTION_DOWN) {
+            if (keyCode == KeyEvent.KEYCODE_BACK) {
+                if (binding.paymentWv.canGoBack()) {
+                    onBackPressed()
+                } else {
+                    showToastToExit()
+                }
+                return true
+            }
+        }
+        return super.onKeyDown(keyCode, event)
+    }
+
+    private fun openHomeActivity() {
+        val intent = Intent(this, DashBoard::class.java)
+        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)
+        startActivity(intent)
+        finish()
+    }
+}

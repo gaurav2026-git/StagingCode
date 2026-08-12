@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray">
+
+    <include
+        android:id="@+id/topHolder"
+        layout="@layout/vahan_echallan_header" />
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/mvvm_linear"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:layout_below="@+id/topHolder">
+
+        <TextView
+            android:id="@+id/apptNoTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_16sdp"
+            android:gravity="center"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            android:paddingVertical="30dp"
+            android:textSize="@dimen/_13ssp"
+            android:textColor="#2F2E41"
+            android:textStyle="bold" />
+
+        <ImageView
+
+            android:id="@+id/imageView6"
+            android:layout_width="220dp"
+            android:layout_height="250dp"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:layout_centerHorizontal="true"
+            android:scaleType="fitStart"
+            android:layout_below="@+id/apptNoTv"
+            android:src="@drawable/undraw_approve_qwp7"
+            tools:ignore="ContentDescription" />
+
+        <LinearLayout
+            android:layout_marginBottom="20dp"
+            android:layout_alignParentBottom="true"
+            android:id="@+id/lin_layour"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/reprint_recipt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:background="@drawable/blue_gradient_background"
+                android:gravity="center"
+                android:layout_alignParentBottom="true"
+                android:text="Download Appointment Receipt"
+                android:paddingVertical="@dimen/_12sdp"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
+
+
+            <TextView
+                android:id="@+id/homeTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:background="@drawable/blue_gradient_background"
+                android:gravity="center"
+                android:text="Home"
+                android:paddingVertical="@dimen/_12sdp"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+
+
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,13 @@
+package com.nic.mparivahan.LLMainScreen.UpdatedFetchDetails
+
+import java.io.Serializable
+
+data class ApplicantAddress(
+    val biomobileno: String,
+    val biotemp1: String,
+    val biotemp2: String,
+    val biotempdistNa: String,
+    val biotemppin: String,
+    val biotempstNa: String,
+    val swdFullName: String
+): Serializable

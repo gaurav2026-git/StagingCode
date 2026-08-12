@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <include
+                android:id="@+id/mvvmId"
+                layout="@layout/mvvm_header"
+                android:visibility="gone" />
+
+            <include
+                android:id="@+id/multi_head"
+                layout="@layout/multiheader"></include>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/mvvm_linear"
+                android:gravity="center|left|top"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:text="@string/driving_license_no"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    <TextView
+                        android:id="@+id/txt_dl_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/sign_in_back"
+                        android:padding="10dp"
+                        android:textAllCaps="true"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:id="@+id/adhr_vid_txt"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:gravity="left|center"
+                        android:justificationMode="inter_word"
+                        android:padding="5dp"
+                        android:text="@string/enter_adhar_vid"
+                        android:textColor="@color/black" />
+
+
+                    <RadioGroup
+                        android:id="@+id/radioGroup_id"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <RadioButton
+                                android:id="@+id/adharRadio"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:checked="true"
+                                android:text="@string/aadhar_no"
+                                android:textSize="14sp" />
+
+                            <RadioButton
+                                android:id="@+id/vidRadio"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:checked="false"
+                                android:text="@string/vid"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+                    </RadioGroup>
+
+                    <FrameLayout
+                        android:id="@+id/entermpin_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="15dp">
+
+                        <EditText
+                            android:id="@+id/et_otp"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_marginTop="0dp"
+                            android:background="@drawable/sign_in_back"
+                            android:digits=" ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+                            android:hint="Enter your Aadhaar no."
+                            android:imeOptions="actionDone"
+                            android:inputType="numberPassword"
+                            android:padding="10dp"
+                            android:textColor="@color/black" />
+
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center|right"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:id="@+id/showmpin"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="5dp"
+                                android:paddingRight="10dp"
+                                android:src="@drawable/mvvm_visibility">
+
+                            </ImageView>
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:orientation="horizontal"
+                        android:paddingBottom="5dp">
+
+                        <CheckBox
+                            android:id="@+id/decKyc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:gravity="center" />
+
+                        <com.nic.mparivahan.dlservices.widget.MyTextView
+                            android:id="@+id/adhar_term"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="15dp"
+                            android:gravity="top|left"
+                            android:text="@string/agree_with_adhar_terms"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            android:textStyle="bold"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    </LinearLayout>
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="@string/notes"
+                        android:textColor="@color/black"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:visibility="gone"></com.nic.mparivahan.dlservices.widget.MyTextView>
+
+                    <TextView
+                        android:layout_width="match_parent"
+
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:gravity="left|center"
+                        android:justificationMode="inter_word"
+                        android:padding="5dp"
+                        android:text="@string/mentioned_services"
+                        android:textColor="@color/black"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:gravity="left|center"
+                        android:justificationMode="inter_word"
+                        android:padding="5dp"
+                        android:text="@string/accept_app"
+                        android:textColor="@color/black"
+                        android:visibility="gone" />
+
+
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_gravity="center"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginBottom="15dp"
+            android:gravity="bottom"
+            android:orientation="horizontal">
+
+            <TextView
+
+                android:id="@+id/txt_reset"
+                android:layout_width="match_parent"
+
+
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                android:gravity="center"
+                android:minHeight="50dp"
+                android:text="@string/reset"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txt_service_submit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="5dp"
+                android:layout_weight="1"
+                android:background="@drawable/sign_in_new"
+                android:gravity="center"
+                android:minHeight="50dp"
+                android:text="@string/generate_otp"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+</ScrollView>
+

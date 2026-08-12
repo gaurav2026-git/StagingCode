@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray">
+
+    <include
+        android:id="@+id/topHolder"
+        layout="@layout/vahan_echallan_header"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/topHolder"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/mvvm_linear"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="30dp"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/titleTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:gravity="start"
+                android:maxLines="1"
+                android:text="@string/notice_status"
+                android:textColor="@color/firefly"
+                android:textSize="18sp" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="20dp">
+
+                <CheckedTextView
+                    android:id="@+id/paymentCb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center_horizontal"
+                    android:checked="false"
+                    android:drawableTop="@drawable/custom_checkbox"
+                    android:gravity="center_horizontal"
+                    android:minLines="2"
+                    android:text="@string/payment"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+                <View
+                    android:id="@+id/paymentView"
+                    android:layout_width="match_parent"
+                    android:layout_height="4dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_toStartOf="@+id/paymentCb"
+                    android:layout_toLeftOf="@+id/paymentCb"
+                    android:layout_toEndOf="@+id/challanDetailsCb"
+                    android:layout_toRightOf="@+id/challanDetailsCb"
+                    android:background="@color/geyser" />
+
+
+                <CheckedTextView
+                    android:id="@+id/challanDetailsCb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center_horizontal"
+                    android:checked="true"
+                    android:drawableTop="@drawable/custom_checkbox"
+                    android:gravity="center_horizontal"
+                    android:minLines="2"
+                    android:text="@string/notice_details"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="4dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_toStartOf="@+id/receiptCb"
+                    android:layout_toLeftOf="@+id/receiptCb"
+                    android:layout_toEndOf="@+id/paymentCb"
+                    android:layout_toRightOf="@+id/paymentCb"
+                    android:background="@color/geyser" />
+
+
+                <CheckedTextView
+                    android:id="@+id/receiptCb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center_horizontal"
+                    android:checked="false"
+                    android:drawableTop="@drawable/custom_checkbox"
+                    android:gravity="center_horizontal"
+                    android:minLines="2"
+                    android:text="@string/receipt"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+
+            </RelativeLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/challanDetailTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:gravity="start"
+                android:maxLines="1"
+                android:text="@string/notice_details"
+                android:textColor="@color/firefly"
+                android:textSize="18sp" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/ownerNameTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/ownerNameValue"
+                    android:layout_toLeftOf="@+id/ownerNameValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/owner_name"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/ownerNameValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/owner_name"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/dlRcNoTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/dlRcValue"
+                    android:layout_toLeftOf="@+id/dlRcValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/rc_no"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/dlRcValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/rc_no"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/stateTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/stateValue"
+                    android:layout_toLeftOf="@+id/stateValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/state"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/stateValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/state"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/challanTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/challanValue"
+                    android:layout_toLeftOf="@+id/challanValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/notice_no"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/challanValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/notice_no"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/challanDateTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/challanDateValue"
+                    android:layout_toLeftOf="@+id/challanDateValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/notice_date"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/challanDateValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/challan_date"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/offenceTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/offenceValue"
+                    android:layout_toLeftOf="@+id/offenceValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/offence"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/offenceValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/offence"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/amountTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/amountValue"
+                    android:layout_toLeftOf="@+id/amountValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/amount"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/amountValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:drawablePadding="@dimen/_2sdp"
+                    android:drawableStart="@drawable/rupee"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/amount"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp"
+                    android:drawableLeft="@drawable/rupee" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/paymentDateRl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:visibility="gone">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/paymentDateTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/paymentDateValue"
+                    android:layout_toLeftOf="@+id/paymentDateValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/payment_date"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/paymentDateValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/payment_date"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC000000"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/paymentStatusTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_toStartOf="@+id/paymentStatusValue"
+                    android:layout_toLeftOf="@+id/paymentStatusValue"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/payment_Status"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/oslo_grey"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/paymentStatusValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:text="@string/payment_Status"
+                    android:textAlignment="gravity"
+                    android:textColor="#CC0EB2FF"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/payNowTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="20dp"
+                android:background="@drawable/corner_rectangle_bg_14_with_shadow"
+                android:fontFamily="@font/robot_bold"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingVertical="14dp"
+                android:text="@string/pay_now"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+
+<!--            <LinearLayout-->
+<!--                android:id="@+id/bottomBtnHolderLl"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:baselineAligned="false"-->
+<!--                android:orientation="horizontal"-->
+<!--                android:weightSum="2">-->
+
+
+<!--                <androidx.appcompat.widget.AppCompatTextView-->
+<!--                    android:id="@+id/challanPrintTv"-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:background="@drawable/corner_rectangle_bg_14_with_shadow"-->
+<!--                    android:fontFamily="@font/robot_bold"-->
+<!--                    android:gravity="center"-->
+<!--                    android:maxLines="1"-->
+<!--                    android:paddingVertical="14dp"-->
+<!--                    android:text="@string/challan_print"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:textSize="14sp" />-->
+
+<!--                <androidx.appcompat.widget.AppCompatTextView-->
+<!--                    android:id="@+id/receiptTv"-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="45dp"-->
+<!--                    android:layout_marginStart="12dp"-->
+<!--                    android:layout_marginLeft="10dp"-->
+<!--                    android:paddingLeft="4dp"-->
+<!--                    android:paddingRight="4dp"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:background="@drawable/corner_rectangle_bg_14_with_shadow"-->
+<!--                    android:fontFamily="@font/robot_bold"-->
+<!--                    android:gravity="center"-->
+<!--                    android:maxLines="2"-->
+<!--                    android:text="Download Payment Receipt"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:textSize="14sp" />-->
+
+
+<!--            </LinearLayout>-->
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/downloadNoticeTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/corner_rectangle_bg_14_with_shadow"
+                android:fontFamily="@font/robot_bold"
+                android:gravity="center"
+                android:maxLines="1"
+                android:visibility="visible"
+                android:paddingVertical="14dp"
+                android:text="@string/download_notice"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+
+
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_centerInParent="true"
+        android:visibility="gone" />
+
+
+</RelativeLayout>

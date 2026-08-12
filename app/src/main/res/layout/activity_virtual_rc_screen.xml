@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:orientation="vertical"
+    tools:context=".RC.VirtualRcScreen">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:weightSum="6">
+
+                    <LinearLayout
+                        android:id="@+id/nexgen_arrow"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="15dp"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:src="@drawable/mvvm_back" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/nexgenlogo"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="15dp"
+                        android:layout_weight="3"
+                        android:orientation="horizontal"
+                        android:visibility="visible">
+
+                        <ImageView
+                            android:layout_width="160dp"
+                            android:layout_height="55dp"
+
+                            android:src="@drawable/nextgenv1"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/vahan_service_lable"
+                            style="@style/TextAppearance.AppCompat.Body2"
+                            android:layout_width="160dp"
+                            android:layout_height="55dp"
+                            android:layout_centerVertical="true"
+                            android:layout_toRightOf="@+id/mvvm_back"
+                            android:fontFamily="@font/poppins_regular"
+                            android:gravity="center_vertical"
+                            android:maxLines="1"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_14ssp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+
+                        android:layout_height="match_parent"
+                        android:layout_gravity="right"
+                        android:layout_weight="2"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        tools:ignore="RtlHardcoded">
+
+                        <ImageView
+                            android:id="@+id/refresh_nexgen"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/refresh_nexgen"
+                            tools:ignore="ContentDescription" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/parent_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/mvvm_linear"
+                android:gravity="center|left|top"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp"
+                    android:visibility="visible">
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/tv_virt_rc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:fontFamily="@font/lato"
+                        android:gravity="center"
+                        android:text="Virtual RC"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_14ssp"
+                        android:textStyle="bold"
+                        android:visibility="gone"
+                        tools:ignore="HardcodedText" />
+
+
+                    <FrameLayout
+                        android:id="@+id/qr_container"
+                        android:layout_width="250dp"
+                        android:layout_height="250dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="20dp"
+                        android:visibility="visible">
+
+                        <ImageView
+                            android:id="@+id/rc_qr_img"
+                            android:layout_width="220dp"
+                            android:layout_height="220dp"
+                            android:layout_gravity="center"
+                            android:background="@drawable/qr_border"
+                            android:padding="5dp"
+                            tools:ignore="ContentDescription" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/rc_number_textview"
+                        style="@style/ContentMainBadgeTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poopy"
+                        android:gravity="center"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/rc_status"
+                        style="@style/ContentMainBadgeTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/poopy"
+                        android:gravity="center"
+                        android:textColor="@color/vehicle_fit"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/rc_status_ply"
+                        style="@style/ContentMainBadgeTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/poopy"
+                        android:gravity="center"
+                        android:text="@string/ply"
+                        android:textColor="@color/red"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="5dp"
+                    android:background="@color/light_gray" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingLeft="20dp"
+                        android:paddingTop="20dp"
+                        android:paddingRight="5dp"
+                        android:paddingBottom="20dp"
+                        android:visibility="visible"
+                        tools:ignore="RtlHardcoded">
+
+                        <TextView
+                            android:id="@+id/tv_owner_details"
+                            style="@style/ContentMainBadgeTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/owner_details"
+                            android:textColor="@color/black"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/tv_name"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/name"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/owner_name_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:text=""
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/relation_name_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/relation"
+                                android:textColor="@color/black" />
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/relation_name_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/addressTV"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/address"
+                                android:textColor="@color/black" />
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/addressTV_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/linearmobileno"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/mobile_no"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="Mobile No."
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/mobile_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:id="@+id/ownershiplayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/ownership_type"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/ownerShipType"
+                                android:textColor="@color/black" />
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/ownership_type_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:layout_marginBottom="5dp"
+                        android:background="@color/light_gray" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="15dp"
+                        android:visibility="visible">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/chassis_no_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/chassis_no"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/chassis_no_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="fill_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/engine_no_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/engine_no"
+                                android:textColor="@color/black" />
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/engine_no_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rcHsrpTxt"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/hsrp"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rcHsrpTxtValue"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rc_maker_desc_tv"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/rc_maker_desc"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rc_maker_desc"
+
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="fill_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rcModelbed"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="Model Name"
+                                android:textColor="@color/black"
+                                tools:ignore="HardcodedText" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rcModelDesc"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/registration_dt_bedge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/registration_dt"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/registration_dt_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/taxlinear"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/tax_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/valid_upto_t"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/tax_valid_up_to"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/vehicle_class_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/vehicle_class"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/vehicle_class_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/vehicle_desc_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/vehicle_desc_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/fuel_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/fuel_type"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/fuel_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:id="@+id/rc_norms_des_linear"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rc_norms_dec"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="Emission Norm"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rc_norms_dec_val"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/color_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/color"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/color_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/seating_capacity_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/seating_capacity"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/seating_capacity_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/standing_capacity_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/standing_capacity"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/standing_capacity_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/financier_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/financier"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/financier_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/insurance_company"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/insurance_company"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/insuranceCompanyTv"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/insurance_policy_number1"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/insurance_policy_number1"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/insuranceNoTv"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/insurance_upto_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/insurance_valid_upto"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/insurance_upto_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/fitness"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/fitness_up"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/fitnessupto"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/pucc_number"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/pucc_number"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/pucc_no"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/pucc_validatity"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/pucc"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/pucc_validatity_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_permit_number"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/tv_national_permit"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/national_permit_new"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/txt_permit_number"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_permit_number_valid"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/tv_national_permit_upto"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/national_permit_upto"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/txt_permit_number_valid"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/ll_permit_number_valid_two"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/tv_permit_valid_upto"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/permit_upto"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/txt_permit_number_valid_two"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:id="@+id/linear_aitpnumber_layout"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:visibility="gone"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/aitp_permit_number_valid_textview"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/aitpPermitno"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/aitp_permit_number_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:id="@+id/linear_aitp_layout"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:visibility="gone"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/aitp_permit_valid_textview"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/aitpPermit"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/aitp_permit_valid_upto"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:weightSum="1">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rto_code_badge"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:layout_weight="0.4"
+                                android:text="@string/registering_auth"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/rto_txt"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:layout_weight="0.6"
+                                android:gravity="right|center"
+                                android:textColor="@color/statusbar"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/layout_blacklist"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            android:orientation="vertical">
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/tv_black_list"
+                                style="@style/ContentMainBadgeTitle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="5dp"
+                                android:text="Black list status"
+                                android:textColor="@color/black" />
+
+
+                            <com.nic.mparivahan.MyTextView
+                                android:id="@+id/txt_rc_black_list"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="2dp"
+                                android:gravity="left|center"
+                                android:justificationMode="inter_word"
+                                android:textColor="@color/reject"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/impound_status"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:orientation="horizontal"
+                        android:weightSum="1">
+
+                        <TextView
+                            android:id="@+id/impound_status_vehicle_text_view"
+                            style="@style/TextAppearance.AppCompat.Body2"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="5dp"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/robot_bold"
+                            android:gravity="center"
+                            android:text="@string/tap_check_impound"
+                            android:textColor="@color/never_mix"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/vehicleImpoundLl"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="5dp"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="15dp"
+                        android:visibility="gone">
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/txt_vehicle_impound"
+                            style="@style/ContentMainBadgeTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="5dp"
+                            android:layout_weight="1.2"
+                            android:gravity="left|center"
+                            android:text="@string/vehicle_impound"
+                            android:textColor="@color/black"
+                            android:textSize="13sp" />
+
+
+                        <TextView
+                            android:id="@+id/txt_vehicle_impound_value"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="2dp"
+                            android:layout_weight="1"
+                            android:gravity="right|center"
+                            android:text="Yes"
+                            android:textColor="@color/red_new"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/seizureImpoundLl"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="5dp"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="15dp"
+                        android:visibility="gone">
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/txt_seizure_impound"
+                            style="@style/ContentMainBadgeTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="5dp"
+                            android:layout_weight="1.2"
+                            android:gravity="left|center"
+                            android:text="@string/seizure_doc_details"
+                            android:textColor="@color/black"
+                            android:textSize="13sp" />
+
+
+                        <LinearLayout
+                            android:id="@+id/txt_seizure_impound_value"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="2dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical" />
+
+                    </LinearLayout>
+
+
+                    <com.nic.mparivahan.MyTextView
+                        android:id="@+id/note_one"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="10dp"
+                        android:justificationMode="inter_word"
+                        android:text="@string/notes_new"
+                        android:textColor="@color/black">
+
+                    </com.nic.mparivahan.MyTextView>
+
+                </LinearLayout>
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/note_two"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:justificationMode="inter_word"
+                    android:text="@string/note1"
+                    android:textColor="@color/black">
+
+                </com.nic.mparivahan.MyTextView>
+
+
+                <LinearLayout
+                    android:id="@+id/save_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"
+                    android:layout_margin="20dp"
+                    android:background="@drawable/sign_in_new"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/btn_return_home"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="sans-serif-light"
+                        android:gravity="center"
+                        android:text="@string/save_and_return"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

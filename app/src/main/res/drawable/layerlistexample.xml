@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="290dp" android:gravity="fill_horizontal|top">
+        <color android:color="#EAEDEF"/>
+    </item>
+    <item android:height="560dp" android:gravity="fill_horizontal|bottom">
+        <color android:color="@android:color/white"/>
+    </item>
+</layer-list>

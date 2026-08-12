@@ -1,0 +1,806 @@
+package com.nic.mparivahan.VahanServices.VahanTransferOwnerView.VahanTransferOfOwnership.SellerAndBuyer.BuyerView.TOBuyer
+
+import android.annotation.SuppressLint
+import android.app.Dialog
+import android.app.ProgressDialog
+import android.content.Context
+import android.content.Intent
+import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
+import android.os.Bundle
+import android.os.CountDownTimer
+import android.provider.Settings
+import android.text.method.HideReturnsTransformationMethod
+import android.text.method.PasswordTransformationMethod
+import android.view.View
+import android.view.ViewGroup
+import android.view.WindowManager
+import android.webkit.WebView
+import android.widget.CheckBox
+import android.widget.EditText
+import android.widget.ImageView
+import android.widget.LinearLayout
+import android.widget.RelativeLayout
+import android.widget.TextView
+import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
+import androidx.appcompat.widget.AppCompatButton
+import androidx.appcompat.widget.AppCompatImageView
+import androidx.coordinatorlayout.widget.CoordinatorLayout
+import androidx.lifecycle.ViewModelProvider
+import com.nic.mparivahan.Conts.Contstant
+import com.nic.mparivahan.Conts.LanguageChange.Companion.vahan_process_with_MobileNO
+import com.nic.mparivahan.Conts.LanguageConstants
+import com.nic.mparivahan.Dashboard.ui.DashBoard
+import com.nic.mparivahan.MyTextView
+import com.nic.mparivahan.NexGenCons.NapixCons
+import com.nic.mparivahan.R
+import com.nic.mparivahan.Session.LanguageKeySession
+import com.nic.mparivahan.Session.UserSessionManager
+import com.nic.mparivahan.VahanServices.ParcelableData.TODataClass
+import com.nic.mparivahan.VahanServices.VahanConst.VContant
+import com.nic.mparivahan.VahanServices.VahanConst.VContant.Companion.ACTIVITY
+import com.nic.mparivahan.VahanServices.VahanConst.VContant.Companion.AUTHMODE
+import com.nic.mparivahan.VahanServices.VahanConst.VContant.Companion.MOBAUTH
+import com.nic.mparivahan.VahanServices.VahanModel.GenerateUserVerify
+import com.nic.mparivahan.VahanServices.VahanRespository.VahanProRespository
+import com.nic.mparivahan.VahanServices.VahanRespository.VahanRepository
+import com.nic.mparivahan.VahanServices.VahanService.VahanProService
+import com.nic.mparivahan.VahanServices.VahanService.VahanServiceConnection
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanProViewFactory
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanProViewModle
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanVerifyOTPViewModleFactory
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanVerifyOtpViewModle
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanViewM
+import com.nic.mparivahan.VahanServices.VahanViewModel.VahanViewMFactory
+import com.nic.mparivahan.VahanServices.updateMobileNo.VahanUpdateMobileActivity
+import com.nic.mparivahan.databinding.ActivityVahanGenerateOTPScreenBinding
+
+
+class VahanOVForBuyer : AppCompatActivity() {
+    lateinit var bottom: CoordinatorLayout
+    lateinit var generateOtp: AppCompatButton
+    lateinit var reset: AppCompatButton
+    lateinit var txtVehicleNumber: TextView
+    lateinit var term_condition: CheckBox
+    lateinit var edit_mobile_number: TextView
+    lateinit var mvvm_back: AppCompatImageView
+    lateinit var nexGenHolder: RelativeLayout
+    lateinit var pDialog: ProgressDialog
+    lateinit var viewModel: VahanViewM
+    lateinit var retrofitService: VahanServiceConnection
+    lateinit var agreeTermCond: MyTextView
+    lateinit var session_manger: UserSessionManager
+    lateinit var mobile_number: String
+    lateinit var selectedServiceTv: TextView
+    lateinit var off_code: String
+    lateinit var purCode: String
+    lateinit var stateCode: String
+    lateinit var chassiNo: String
+
+    //Changes for verify OTP
+    lateinit var enterMobileTv: TextView
+    lateinit var termCndLl: LinearLayout
+    lateinit var verifyOtpLl: LinearLayout
+    lateinit var disPlay: TextView
+    lateinit var enterOtp: EditText
+    lateinit var shownPin: ImageView
+    lateinit var time_text: MyTextView
+    lateinit var resendOtp: MyTextView
+    lateinit var verifyOtpBtn: LinearLayout
+    lateinit var submitOtp: TextView
+    lateinit var txt_reset: TextView
+    lateinit var update_mob: TextView
+    lateinit var note_text: TextView
+    lateinit var viewModelv1: VahanProViewModle
+    lateinit var proservice: VahanProService
+    lateinit var verifyOtpViewModel: VahanVerifyOtpViewModle
+    lateinit var verifyOtpRetrofitService: VahanServiceConnection
+    var otpId: String = ""
+    var rcNo: String = ""
+    var rc_number: String = ""
+    lateinit var binding: ActivityVahanGenerateOTPScreenBinding
+    lateinit var session: LanguageKeySession
+    var flage: String = ""
+    var d: Dialog? = null
+
+    @SuppressLint("SetTextI18n", "HardwareIds")
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_vahan_generate_o_t_p_screen)
+        binding = ActivityVahanGenerateOTPScreenBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        session = LanguageKeySession(this)
+        bottom = findViewById(R.id.bottom)
+        generateOtp = findViewById(R.id.generate_otp)
+        reset = findViewById(R.id.reset_button)
+        vahan_process_with_MobileNO(this, binding, reset, generateOtp)
+        txtVehicleNumber = findViewById(R.id.txt_vehicle_number)
+        term_condition = findViewById(R.id.term_condition)
+        edit_mobile_number = findViewById(R.id.edit_mobile_number)
+        mvvm_back = findViewById(R.id.mvvm_back)
+        nexGenHolder = findViewById(R.id.nexGenHolder)
+        agreeTermCond = findViewById(R.id.agreeTermCond)
+        selectedServiceTv = findViewById(R.id.selectedServiceTv)
+        note_text = findViewById(R.id.note_text)
+        proservice = VahanProService.getInstance(this)
+        d = Dialog(this)
+
+        viewModelv1 =
+            ViewModelProvider(
+                this,
+                VahanProViewFactory(VahanProRespository(proservice))
+            )[VahanProViewModle::class.java]
+        retrofitService = VahanServiceConnection.getInstance(this@VahanOVForBuyer)
+        verifyOtpRetrofitService = VahanServiceConnection.getInstance(this@VahanOVForBuyer)
+        enterMobileTv = findViewById(R.id.enterMobileTv)
+        termCndLl = findViewById(R.id.termCndLl)
+        verifyOtpLl = findViewById(R.id.verifyOtpLl)
+        disPlay = findViewById(R.id.disPlay)
+        enterOtp = findViewById(R.id.enterOtp)
+        shownPin = findViewById(R.id.showmpin)
+        time_text = findViewById(R.id.time_text)
+        resendOtp = findViewById(R.id.resendOtp)
+        verifyOtpBtn = findViewById(R.id.verifyOtpBtn)
+        submitOtp = findViewById(R.id.submitOtp)
+        txt_reset = findViewById(R.id.txt_reset)
+        update_mob = findViewById(R.id.update_mob)
+        generateOtp.isEnabled = false
+        generateOtp.alpha = .5f
+        pDialog = ProgressDialog(this)
+        pDialog.setMessage("Please wait...")
+        pDialog.setCancelable(false)
+        pDialog.setCanceledOnTouchOutside(false)
+        session_manger = UserSessionManager(this)
+        verifyOtpViewModel = ViewModelProvider(
+            this, VahanVerifyOTPViewModleFactory(VahanRepository(verifyOtpRetrofitService))
+        )[VahanVerifyOtpViewModle::class.java]
+        viewModel =
+            ViewModelProvider(
+                this,
+                VahanViewMFactory(VahanRepository(retrofitService))
+            )[VahanViewM::class.java]
+        if (intent != null) {
+            val mobileAuth = intent.getParcelableExtra<TODataClass>(MOBAUTH)
+            rc_number = mobileAuth!!.rc
+            off_code = mobileAuth.offCode
+            purCode = mobileAuth.purCode
+            stateCode = mobileAuth.stateCode
+            chassiNo = mobileAuth.chassiNo
+            flage = mobileAuth.flag
+            mobile_number = mobileAuth.mobileno
+            if (!rc_number.isNullOrEmpty()) {
+                txtVehicleNumber.text = rc_number.toString()
+            }
+            if (!mobile_number.isNullOrEmpty() && !mobile_number.equals("null", true)) {
+                edit_mobile_number.text = mobile_number
+                val strPattern = "\\d(?=\\d{4})"
+                var mobile_Sec = ""
+
+                for (phoneNumber in mobile_number) {
+                    mobile_Sec =
+                        mobile_number.replace("[^0-9]".toRegex(), "")
+                            .replace(strPattern.toRegex(), "X")
+                }
+                edit_mobile_number.text = mobile_Sec
+            } else {
+                edit_mobile_number.text = "NA"
+            }
+        }
+        try {
+            binding.topHolder.vahanServiceLable.text = session.getPrefsData(
+                LanguageConstants.toBuyerHeader,
+                "Transfer of Ownership" + "(Buyer)"
+            )
+            binding.enterMobileTv.text = "New Owner(Buyer) Mobile No."
+        } catch (e: Exception) {
+            val languageKeySession: LanguageKeySession = LanguageKeySession(this)
+            binding.topHolder.vahanServiceLable.text = languageKeySession.getPrefsData(
+                LanguageConstants.to_header,
+                getString(R.string.vahan_transfer_of_ownership)
+            )
+        }
+
+        mvvm_back.setOnClickListener {
+            finish()
+        }
+
+        nexGenHolder.setOnClickListener { openHomeActivity() }
+
+        generateOtp.setOnClickListener {
+
+            if (mobile_number.length < 10) {
+                Toast.makeText(this, "Invalid mobile number", Toast.LENGTH_SHORT).show()
+            } else {
+                pDialog.show()
+                val session = UserSessionManager(this)
+                val purList = ArrayList<String>()
+                purList.clear()
+                //purList.add(purCode)
+                purList.add(VContant.TO_BUYER_PURPOSE_CODE)
+                val mId =
+                    Settings.Secure.getString(this.contentResolver, Settings.Secure.ANDROID_ID)
+                val generateOtp = GenerateUserVerify(
+                    " ",
+                    "M",
+                    chassiNo,
+                    mId,
+                    "No",
+                    " ",
+                    session.getMobileNo(),
+                    mobile_number,
+                    " ",
+                    true,
+                    purList,
+                    rc_number,
+                    stateCode,
+                    session.getCitizenToken(),
+                    "",
+                    session.getID()
+                )
+                viewModelv1.vahanUserVerifyRequest(this, generateOtp)
+            }
+        }
+        reset.setOnClickListener {
+            if (term_condition.isChecked) {
+                term_condition.isChecked = false
+            }
+        }
+        update_mob.setOnClickListener {
+            val intent = Intent(this, VahanUpdateMobileActivity::class.java)
+            startActivity(intent)
+            finish()
+        }
+        term_condition.setOnCheckedChangeListener { _, isChecked ->
+
+            if (isChecked) {
+                generateOtp.isEnabled = true
+                generateOtp.alpha = 1f
+            } else if (!isChecked) {
+                generateOtp.isEnabled = false
+                generateOtp.alpha = .5f
+            }
+        }
+
+
+
+        viewModel.getCitizenDetails_livedata.observe(this) {
+            try {
+                if (it.statusCode.equals("CTZN001", ignoreCase = true)) {
+                    viewModel.getSendOtpResult(
+                        this,
+                        it.mparCitizenUser.ctzMobile.toString(),
+                        it.mparCitizenUser.ctzRecordId.toString()
+                    )
+                } else if (it.statusCode.equals("CTZN099", ignoreCase = true)) {
+                    pDialog.dismiss()
+                } else {
+                    pDialog.dismiss()
+                    val toast = Toast.makeText(
+                        applicationContext,
+                        "Unable to send the OTP, Please try after some times!",
+                        Toast.LENGTH_LONG
+                    )
+                    toast.show()
+                }
+            } catch (error: Exception) {
+                error.printStackTrace()
+                pDialog.dismiss()
+                val toast = Toast.makeText(
+                    applicationContext,
+                    "Unable to send the OTP, Please try after some times",
+                    Toast.LENGTH_LONG
+                )
+                toast.show()
+            }
+        }
+
+        viewModelv1.vahanOnlineLiveDataError.observe(this) {
+            try {
+                pDialog.dismiss()
+            } catch (error: Exception) {
+                error.printStackTrace()
+            }
+
+        }
+
+        viewModelv1.vahanotpstatus.observe(this) {
+            try {
+                pDialog.dismiss()
+                if (it.apiMessage.statusCode == 200) {
+                    if (Contstant.Nexgendebug) {
+                        validate_otp(
+                            this,
+                            mobile_number,
+                            it.apiMessage.developerMessage.toString() + " Test OTP: " + it.data.otp
+                        )
+                    } else {
+                        validate_otp(
+                            this,
+                            mobile_number,
+                            it.apiMessage.developerMessage.toString()
+                        )
+                    }
+                    rcNo = txtVehicleNumber.text.toString()
+                } else {
+                    val toast = Toast.makeText(
+                        applicationContext,
+                        it.apiMessage.developerMessage,
+                        Toast.LENGTH_LONG
+                    )
+                    toast.show()
+                }
+
+            } catch (error: Exception) {
+                error.printStackTrace()
+                val toast = Toast.makeText(
+                    applicationContext,
+                    "Unable to send the OTP, Please try after some times",
+                    Toast.LENGTH_LONG
+                )
+                toast.show()
+            }
+
+        }
+
+        viewModelv1.vahanotpstatusError.observe(this) {
+            try {
+                pDialog.dismiss()
+            } catch (error: Exception) {
+                error.printStackTrace()
+                val toast = Toast.makeText(
+                    applicationContext,
+                    "Unable to send the OTP, Please try after some times",
+                    Toast.LENGTH_LONG
+                )
+                toast.show()
+            }
+        }
+        viewModel.getSendOtpResponse.observe(this) {
+            try {
+                pDialog.dismiss()
+                if (it.statusCode.equals("AL001", ignoreCase = true)) {
+                    validate_otp(this, mobile_number, " ")
+                    otpId = it.recordId.toString()
+                    rcNo = txtVehicleNumber.text.toString()
+
+                } else if (it.statusCode.equals("AL022", ignoreCase = true)) {
+                    val toast = Toast.makeText(
+                        applicationContext,
+                        it.statusDesc,
+                        Toast.LENGTH_LONG
+                    )
+                    toast.show()
+
+                } else if (it.statusCode.equals("AL014", ignoreCase = true)) {
+                    val toast = Toast.makeText(
+                        applicationContext,
+                        it.statusDesc,
+                        Toast.LENGTH_LONG
+                    )
+                    toast.show()
+
+                } else if (it.statusCode.equals("AL099", ignoreCase = true)) {
+                    val toast = Toast.makeText(
+                        applicationContext,
+                        "Unable to send the OTP, Please try after some times!",
+                        Toast.LENGTH_LONG
+                    )
+                    toast.show()
+
+                } else {
+                    Toast.makeText(
+                        applicationContext,
+                        "Unable to send the OTP, Please try after some times!",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+
+            } catch (error: Exception) {
+                //   Log.e("error-1-", it.toString())
+                error.printStackTrace()
+                val toast = Toast.makeText(
+                    applicationContext,
+                    "Unable to send the OTP, Please try after some times",
+                    Toast.LENGTH_LONG
+                )
+
+                toast.show()
+
+            }
+
+        }
+
+        viewModel.errorMessage.observe(this) {
+            pDialog.dismiss()
+            validate(this, getString(R.string.service_unavable_please_try))
+        }
+
+
+        agreeTermCond.setOnClickListener {
+            val dialog = Dialog(this@VahanOVForBuyer)
+            dialog.setContentView(R.layout.term_cond_dialog)
+            dialog.let {
+                val width = ViewGroup.LayoutParams.MATCH_PARENT
+                val height = ViewGroup.LayoutParams.MATCH_PARENT
+                it.window?.setLayout(width, height)
+            }
+
+            dialog.setCanceledOnTouchOutside(true)
+            dialog.setCancelable(true)
+
+            val aboutUsUrl: String =
+                NapixCons.getNapixPages() + session.getlangCode() + "/mparivahan-info-terms-of-use.html"
+
+            val cancelIv: ImageView = dialog.findViewById(R.id.cancelIv)
+            val termConditionWv: WebView = dialog.findViewById(R.id.termConditionWv)
+
+            cancelIv.setOnClickListener {
+                dialog.dismiss()
+            }
+
+            termConditionWv.loadUrl(aboutUsUrl)
+            dialog.show()
+        }
+
+
+        // for resend the otp -- >
+        resendOtp.setOnClickListener {
+            pDialog.show()
+
+            object : CountDownTimer(30000, 1000) {
+                override fun onTick(millisUntilFinished: Long) {
+                    time_text.text = "Time remaining : " + millisUntilFinished / 1000
+                    resendOtp.visibility = View.GONE
+                    time_text.visibility = View.VISIBLE
+                }
+
+                override fun onFinish() {
+                    resendOtp.visibility = View.VISIBLE
+                    time_text.text = "0"
+                    time_text.visibility = View.GONE
+                }
+            }.start()
+            verifyOtpViewModel.getOtpResend(this, otpId)
+        }
+
+        shownPin.setOnClickListener {
+
+            if (enterOtp.transformationMethod
+                    .equals(PasswordTransformationMethod.getInstance())
+            ) {
+                shownPin.setImageResource(R.drawable.pass_visible)
+                enterOtp.transformationMethod = HideReturnsTransformationMethod.getInstance()
+            } else {
+                shownPin.setImageResource(R.drawable.mvvm_visibility)
+                enterOtp.transformationMethod = PasswordTransformationMethod.getInstance()
+            }
+        }
+
+        viewModelv1.vahanReSendOTPstatus.observe(this) {
+            try {
+                pDialog.dismiss()
+                if (it.apiMessage.statusCode == 200) {
+                    pop_up_msg(
+                        this,
+                        session.getPrefsData(
+                            LanguageConstants.LABEL_LOG_RESEND_OTP,
+                            "We have resent the OTP Verification to your mobile number"
+                        )
+                    )
+                } else {
+                    pop_up_msg(this, "Unable to send the OTP, Please try after some time")
+                }
+
+            } catch (error: Exception) {
+                error.printStackTrace()
+                pop_up_msg(this, "Unable to send the OTP, Please try after some time")
+            }
+
+        }
+
+        viewModelv1.vahanOtpVerResult.observe(this) {
+            try {
+                if (pDialog.isShowing) {
+                    pDialog.dismiss()
+                }
+                if (d != null) {
+                    d!!.dismiss()
+                }
+                Toast.makeText(this, it, Toast.LENGTH_SHORT).show()
+                val vahanIntent = Intent(this, VahanOVForBuyer::class.java)
+                vahanIntent.putExtra(AUTHMODE, "M")
+                vahanIntent.putExtra(ACTIVITY, flage)
+                setResult(RESULT_OK, vahanIntent)
+                finish()
+
+            } catch (error: Exception) {
+                if (pDialog.isShowing) {
+                    pDialog.dismiss()
+                }
+                error.printStackTrace()
+                pop_up_msg(
+                    this,
+                    session.getPrefsData(
+                        LanguageConstants.LABEL_LOG_UNBL_VERI_OTP,
+                        "Unable to Verify the OTP, Please try after some time."
+                    )
+                )
+            }
+        }
+
+        viewModelv1.vahanOtpVerResultError.observe(this) {
+            pDialog.dismiss()
+            if (it.equals("ERROR", true)) {
+                pop_up_msg(
+                    this,
+                    session.getPrefsData(
+                        LanguageConstants.LABEL_LOG_UNBL_VERI_OTP,
+                        "Unable to Verify the OTP, Please try after some time."
+                    )
+                )
+            } else {
+                pop_up_msg(this, it)
+            }
+        }
+
+        txt_reset.setOnClickListener {
+            enterOtp.setText("")
+        }
+
+    }
+
+    private fun openHomeActivity() {
+        val intent = Intent(this, DashBoard::class.java)
+        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)
+        startActivity(intent)
+        finish()
+    }
+
+    fun pop_up_msg(context: Context?, message: String?) {
+        val d = Dialog(context!!)
+        d.setContentView(R.layout.msg_dialog)
+        d.window!!.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+
+        val tv_title: TextView = d.findViewById(R.id.tv_title)
+        val txt_dialog: TextView = d.findViewById(R.id.pop_up_msg)
+        val ok_button: TextView = d.findViewById(R.id.pop_up_close)
+        txt_dialog.text = message
+
+        tv_title.text = session.getPrefsData(
+            LanguageConstants.NEXTPARIVAHAN,
+            "NextGen mParivahan"
+        )
+        ok_button.text = session.getPrefsData(
+            LanguageConstants.BTN_OK,
+            "OK"
+        )
+        ok_button.setOnClickListener {
+
+            d.dismiss()
+        }
+        d.show()
+    }
+
+    fun validate(context: Context, message: String?) {
+        val d = Dialog(context)
+        d.setContentView(R.layout.msg_dialog)
+        d.setCanceledOnTouchOutside(false)
+        d.setCancelable(false)
+        d.window!!.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+
+        val txt_dialog: TextView = d.findViewById(R.id.pop_up_msg)
+        val ok_button: TextView = d.findViewById(R.id.pop_up_close)
+        txt_dialog.text = message
+
+        ok_button.setOnClickListener {
+            d.dismiss()
+        }
+        d.show()
+    }
+
+    // validate the otp -->
+    @SuppressLint("SetTextI18n", "HardwareIds")
+    fun validate_otp(context: Context, mobile_no: String, developermess: String) {
+
+        d?.setContentView(R.layout.validateotp)
+        d?.setCanceledOnTouchOutside(false)
+        d?.setCancelable(false)
+        d?.window!!.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+        val ok_button: ImageView = d?.findViewById(R.id.pop_up_close)!!
+        val resendOtp: TextView = d?.findViewById(R.id.resendOtp)!!
+        val shownPin: ImageView = d?.findViewById(R.id.showmpin)!!
+        val submitOtp: TextView = d?.findViewById(R.id.submitOtp)!!
+        val enterOtp: EditText = d?.findViewById(R.id.enterOtp)!!
+        val time_text: TextView = d?.findViewById(R.id.time_text)!!
+        val txt_reset: TextView = d?.findViewById(R.id.txt_reset)!!
+        val disPlay_mobile: TextView = d?.findViewById(R.id.disPlay_mobile)!!
+        val enter_otp_txt: TextView = d?.findViewById(R.id.enter_otp_txt)!!
+        val disPlay: TextView = d?.findViewById(R.id.disPlay)!!
+        val otpdisplay: TextView = d?.findViewById(R.id.otpdisplay)!!
+        if (Contstant.Nexgendebug) {
+            otpdisplay.text = developermess
+        }
+        val langSession = LanguageKeySession(context)
+        enter_otp_txt.text = langSession.getPrefsData(
+            LanguageConstants.EDIT_ENTER_OTP,
+            context.getString(R.string.enter_otp)
+        )
+        disPlay.text = langSession.getPrefsData(
+            LanguageConstants.OTP_VERIFICATION,
+            context.getString(R.string.otp_verification)
+        )
+        submitOtp.text = langSession.getPrefsData(
+            LanguageConstants.VAHAN_BTN_SUBMIT,
+            context.getString(R.string.submit)
+        )
+        txt_reset.text =
+            langSession.getPrefsData(LanguageConstants.BTN_RESET, context.getString(R.string.reset))
+        resendOtp.text = langSession.getPrefsData(
+            LanguageConstants.LABEL_RESEND_OTP,
+            context.getString(R.string.resend_otp)
+        )
+        enterOtp.hint = langSession.getPrefsData(
+            LanguageConstants.EDIT_ENTER_OTP,
+            context.getString(R.string.enter_otp)
+        )
+
+        val strPattern = "\\d(?=\\d{4})"
+        var mobile_Sec = ""
+
+        for (phoneNumber in mobile_no) {
+            mobile_Sec =
+                mobile_no.replace("[^0-9]".toRegex(), "").replace(strPattern.toRegex(), "X")
+        }
+
+        if (!Contstant.Nexgendebug) {
+            disPlay_mobile.text =
+                langSession.getPrefsData(
+                    LanguageConstants.label_otp_sent_to_mobile,
+                    context.getString(R.string.otp_sent)
+                ) + "\n" + "+91 $mobile_Sec"
+        }
+
+        object : CountDownTimer(30000, 1000) {
+            @SuppressLint("SetTextI18n")
+            override fun onTick(millisUntilFinished: Long) {
+
+                time_text.text = langSession.getPrefsData(
+                    LanguageConstants.TIME_REMAIN,
+                    context.getString(R.string.time_remaining)
+                ) + " : " + millisUntilFinished / 1000
+
+                resendOtp.visibility = View.GONE
+                time_text.visibility = View.VISIBLE
+            }
+
+            override fun onFinish() {
+                resendOtp.visibility = View.VISIBLE
+                time_text.text = "0"
+                time_text.visibility = View.GONE
+            }
+        }.start()
+
+
+        shownPin.setOnClickListener {
+
+            if (enterOtp.transformationMethod
+                    .equals(PasswordTransformationMethod.getInstance())
+            ) {
+                shownPin.setImageResource(R.drawable.pass_visible)
+                enterOtp.transformationMethod = HideReturnsTransformationMethod.getInstance()
+            } else {
+                shownPin.setImageResource(R.drawable.mvvm_visibility)
+                enterOtp.transformationMethod = PasswordTransformationMethod.getInstance()
+
+            }
+        }
+
+        resendOtp.setOnClickListener {
+            pDialog.show()
+
+            object : CountDownTimer(30000, 1000) {
+                override fun onTick(millisUntilFinished: Long) {
+
+                    time_text.text = langSession.getPrefsData(
+                        LanguageConstants.TIME_REMAIN,
+                        context.getString(R.string.time_remaining)
+                    ) + " : " + millisUntilFinished / 1000
+
+                    resendOtp.visibility = View.GONE
+                    time_text.visibility = View.VISIBLE
+                }
+
+                override fun onFinish() {
+                    resendOtp.visibility = View.VISIBLE
+                    time_text.text = "0"
+                    time_text.visibility = View.GONE
+                }
+            }.start()
+
+            pDialog.show()
+            val session = UserSessionManager(this)
+            val purList = ArrayList<String>()
+            purList.clear()
+            //purList.add(purCode)
+            purList.add(VContant.TO_BUYER_PURPOSE_CODE)
+            val mId = Settings.Secure.getString(this.contentResolver, Settings.Secure.ANDROID_ID)
+            val generateOtp = GenerateUserVerify(
+                " ",
+                "M",
+                chassiNo,
+                mId,
+                "No",
+                " ",
+                session.getMobileNo(),
+                mobile_number,
+                " ",
+                true,
+                purList,
+                rc_number,
+                stateCode,
+                session.getCitizenToken(),
+                "",
+                session.getID()
+            )
+            viewModelv1.vahanResendOtp(this, generateOtp)
+        }
+
+        submitOtp.setOnClickListener {
+            val otp = enterOtp.text.toString()
+            when {
+                otp.isEmpty() -> {
+
+                    Toast.makeText(
+                        context,
+                        langSession.getPrefsData(
+                            LanguageConstants.LABEL_LOG_ENTR_OTP,
+                            context.getString(R.string.pls_enter_otp)
+                        ),
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
+
+                otp.length < 4 -> {
+                    Toast.makeText(
+                        context,
+                        langSession.getPrefsData(
+                            LanguageConstants.LABEL_LOG_ENTR_VAL_OTP, "Please enter the valid OTP"
+                        ),
+                        Toast.LENGTH_SHORT
+                    ).show()
+
+                }
+
+                else -> {
+                    if (pDialog.isShowing) {
+                        pDialog.dismiss()
+                    }
+                    pDialog.show()
+                    val session = UserSessionManager(this)
+                    viewModelv1.vahanVerifyOtp(
+                        this,
+                        mobile_no,
+                        rc_number,
+                        stateCode,
+                        "M",
+                        VContant.TO_BUYER_PURPOSE_CODE,
+                        otp,
+                        "",
+                        session.getID(),
+                        chassiNo
+                    )
+                }
+            }
+        }
+        txt_reset.setOnClickListener {
+            enterOtp.setText("")
+        }
+
+        ok_button.setOnClickListener {
+            d?.dismiss()
+        }
+        d?.show()
+    }
+}

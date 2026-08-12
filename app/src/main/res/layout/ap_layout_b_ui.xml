@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="#606060"
+    android:layout_height="match_parent">
+
+    <!--below for tittle and msg UI  ap_layout_b_ui-->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/ap_cl_fix_issue"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible"
+        android:backgroundTint="@color/white"
+        app:cardCornerRadius="24dp">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:ignore="ExtraText">
+            <androidx.cardview.widget.CardView
+                android:id="@+id/ap_cv_learmore_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="50dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!--below for alert tittle content-->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/ap_cl_back_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="50dp"
+                    android:layout_marginStart="10dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/ap_ll_iv_back_button"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_margin="5dp"
+                        android:visibility="gone"
+                        android:background="@drawable/ap_iv_back_arrow_circular"
+                        android:contentDescription="@string/ap_iv_fix_issue_back_button_description"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/ap_tv_threat_title_b"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/ap_tv_threat_title_b"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:autoSizeMaxTextSize="@dimen/medium"
+                        android:fontFamily="@font/ap_open_sans_bold"
+                        android:singleLine="false"
+                        android:textAlignment="center"
+                        android:gravity="center"
+                        android:text="Developer Option Enabled"
+                        android:textColor="@color/black"
+                        android:textSize="18sp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/ap_ll_iv_back_button"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintWidth_percent="0.75" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/ap_cl_card_view"
+                android:layout_width="match_parent"
+                android:layout_height="565dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                app:layout_constraintBottom_toTopOf="@+id/ap_cl_btns"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/ap_cv_learmore_title">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+                    <androidx.core.widget.NestedScrollView
+                        android:id="@+id/ap_nested_scrollView_b"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/ap_cl_all"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/ap_cv_navigation_description"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="#ffeaea"
+                            app:cardCornerRadius="20dp"
+                            app:cardElevation="0dp"
+                            app:layout_constraintBottom_toTopOf="@id/ap_cv_hint"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.0"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:id="@+id/ap_cl_desc_card"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_margin="20dp">
+
+                                <TextView
+                                    android:id="@+id/ap_tv_description_navigation_title_b"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="Don't use any payment or financial app when Developer option is turned on"
+                                    android:textColor="@color/black"
+                                    android:textSize="17sp"
+                                    app:layout_constraintEnd_toEndOf="@+id/ap_cl_desc_card"
+                                    app:layout_constraintHorizontal_bias="0.0"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <TextView
+                                    android:id="@+id/ap_tv_new_text_view"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/ap_open_sans"
+                                    android:text="Click here"
+                                    android:clickable="true"
+                                    android:visibility="gone"
+                                    android:textColor="#2192EC"
+                                    android:textSize="15sp"
+                                    android:autoLink="web"
+                                    android:linksClickable="true"
+                                    android:textStyle="bold"
+                                    android:textColorLink="#2192EC"
+                                    android:layout_marginBottom="10dp"
+                                    app:layout_constraintEnd_toEndOf="parent"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toBottomOf="@id/ap_tv_description_navigation_title_b" />
+
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </androidx.cardview.widget.CardView>
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/ap_cv_hint"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:backgroundTint="#fcf4e5"
+                            android:visibility="visible"
+                            app:cardCornerRadius="20dp"
+                            app:cardElevation="0dp"
+                            app:layout_constraintEnd_toEndOf="@+id/ap_cv_navigation_description"
+                            app:layout_constraintStart_toStartOf="@+id/ap_cv_navigation_description"
+                            app:layout_constraintTop_toBottomOf="@+id/ap_cv_navigation_description">
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:id="@+id/ap_cl_navigation"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginEnd="5dp"
+                                android:layout_marginBottom="10dp">
+
+                                <ImageView
+                                    android:id="@+id/ap_iv_star"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/ap_iv_star_image"
+                                    app:layout_constraintBottom_toBottomOf="parent"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <TextView
+                                    android:id="@+id/ap_tv_recommendation_text_b"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="10sp"
+                                    android:fontFamily="@font/ap_open_sans"
+                                    android:text="We recommend you to disable this from Settings."
+                                    android:textColor="@color/ap_gray"
+                                    android:textSize="13sp"
+                                    app:layout_constraintBottom_toBottomOf="parent"
+                                    app:layout_constraintEnd_toEndOf="@+id/ap_cl_navigation"
+                                    app:layout_constraintStart_toEndOf="@+id/ap_iv_star"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </androidx.cardview.widget.CardView>
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/ap_cv_black_listed_apps_b"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="0dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginEnd="0dp"
+                            android:layout_marginBottom="20dp"
+                            android:backgroundTint="#FFEAF1"
+                            android:visibility="gone"
+                            app:cardCornerRadius="20dp"
+                            app:cardElevation="0dp"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/ap_cv_hint">
+
+                            <androidx.recyclerview.widget.RecyclerView
+                                android:id="@+id/ap_rv_black_listed_apps_b"
+                                android:layout_width="match_parent"
+                                android:layout_height="110dp"
+                                android:layout_margin="20dp"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+                        </androidx.cardview.widget.CardView>
+
+                        <include
+                            android:id="@+id/ap_cv_question"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            app:cardBackgroundColor="@color/white"
+                            app:cardCornerRadius="20dp"
+                            app:cardElevation="0dp"
+                            layout="@layout/ap_adaptive_layout"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/ap_cv_black_listed_apps_b">
+
+                        </include>
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </androidx.core.widget.NestedScrollView>
+                <TextView
+                    android:id="@+id/ap_tv_detail_scroll_hint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:background="#80FFFFFF"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="Scroll down to see more ▼"
+                    android:textColor="#AE0F13"
+                    android:textSize="12sp"
+                    android:visibility="gone"
+                    android:textStyle="bold"
+                    />
+            </FrameLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <CheckBox
+                android:id="@+id/ap_cb_accept_risk_b"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:fontFamily="@font/ap_open_sans_semibold"
+                android:padding="8dp"
+                android:visibility="gone"
+                android:buttonTint="@color/ap_darkred"
+                android:text="I accept risk and I want to keep it enabled"
+                android:textColor="#6F6F6F"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ap_cl_card_view" />
+
+            <!--below for skip and settings content-->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/ap_cl_btns"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/ap_cb_accept_risk_b">
+
+                <!-- Use a LinearLayout to wrap the buttons -->
+                <LinearLayout
+                    android:id="@+id/ap_ll_buttons"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent">
+
+                    <Button
+                        android:id="@+id/ap_close_app_b"
+                        style="@style/btn_style"
+                        android:background="@drawable/ap_skip_all_border"
+                        android:text="Close App"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:gravity="center"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:textAllCaps="false"
+                        android:textColor="@color/ap_darkred"
+                        android:textSize="15sp"
+                        android:visibility="visible"
+                        android:layout_weight="1"/>
+                    <Button
+                        style="@style/btn_style"
+                        android:id="@+id/ap_skip_btn_b"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/ap_green_btn_border"
+                        android:fontFamily="@font/ap_open_sans_semibold"
+                        android:text="Skip"
+                        android:visibility="gone"
+                        android:textAllCaps="false"
+                        android:textColor="#1fd655"
+                        android:textSize="15sp"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight="1"/>
+                    <Button
+                        style="@style/btn_style"
+                        android:id="@+id/ap_btn_fix_issue_b"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:gravity="center"
+                        android:visibility="gone"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/ap_button_border"
+                        android:fontFamily="@font/ap_open_sans_semibold"
+                        android:text="Go to Settings"
+                        android:textAllCaps="false"
+                        android:textColor="#125C90"
+                        android:textSize="15sp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight="1"/>
+
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

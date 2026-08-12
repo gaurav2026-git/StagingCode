@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "892729490622",
+    "project_id": "mparivahanpushnotification",
+    "storage_bucket": "mparivahanpushnotification.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892729490622:android:6cd3d3c6029407e28bf2ef",
+        "android_client_info": {
+          "package_name": "com.nic.mparivahan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892729490622-c2lvnltrsd6fpm2j333dloce5jp26arh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMoruEfuTWKO0mNPf8zwbt6doWhOohZxc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892729490622-c2lvnltrsd6fpm2j333dloce5jp26arh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

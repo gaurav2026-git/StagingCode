@@ -1,0 +1,643 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:baselineAligned="false"
+    android:orientation="vertical">
+
+
+    <include
+        android:id="@+id/topheader"
+        layout="@layout/vahan_echallan_header" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/mvvm_linear"
+        android:fillViewport="true"
+        android:fitsSystemWindows="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:visibility="gone"
+                android:id="@+id/topTitleTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:gravity="start"
+                android:maxLines="1"
+                android:text="@string/online_challan_payment"
+                android:textColor="@color/firefly"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:id="@+id/topBtnHolderLl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="false"
+                android:minWidth="100dp"
+                android:orientation="horizontal"
+                android:weightSum="3">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:id="@+id/payChallanRl"
+                        android:layout_width="87dp"
+                        android:layout_height="105dp"
+                        android:background="@drawable/corner_rectangle_bg_17"
+                        android:elevation="5dp"
+                        tools:targetApi="lollipop">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/payChallanIv"
+                            android:layout_width="23dp"
+                            android:layout_height="26dp"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="30dp"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_pay_challan" />
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/payChallanTv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/payChallanIv"
+                            android:layout_marginHorizontal="10dp"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:maxLines="2"
+                            android:text="@string/pay_your_challan"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/_7ssp" />
+
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <RelativeLayout
+                        android:id="@+id/transcationStatusRl"
+                        android:layout_width="87dp"
+                        android:layout_height="105dp"
+                        android:layout_marginHorizontal="20dp"
+                        android:background="@drawable/nexgendashboardmenu">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/transStatusIv"
+                            android:layout_width="23dp"
+                            android:layout_height="26dp"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="30dp"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/tax_nexgen" />
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/transactionTv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/transStatusIv"
+                            android:layout_marginHorizontal="10dp"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:maxLines="2"
+                            android:text="@string/transaction_status"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_7ssp" />
+
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+
+                    <RelativeLayout
+                        android:id="@+id/reprintReceiptRl"
+                        android:layout_width="87dp"
+                        android:layout_height="105dp"
+                        android:background="@drawable/nexgendashboardmenu">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/reprintReceiptIv"
+                            android:layout_width="23dp"
+                            android:layout_height="26dp"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginTop="30dp"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/tax_nexgen" />
+
+                        <com.nic.mparivahan.MyTextView
+                            android:id="@+id/reprintReceiptTv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/reprintReceiptIv"
+                            android:layout_marginHorizontal="10dp"
+                            android:layout_marginTop="10dp"
+                            android:gravity="center"
+                            android:maxLines="2"
+                            android:text="@string/reprint_receipt"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/_7ssp" />
+
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/paymentStatusRl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="20dp">
+
+                <CheckedTextView
+                    android:id="@+id/paymentCb"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_gravity="center_horizontal"
+                    android:checked="false"
+                    android:drawableTop="@drawable/custom_checkbox"
+                    android:fontFamily="@font/lato"
+                    android:gravity="center_horizontal"
+                    android:minLines="2"
+                    android:text="@string/payment"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+                <View
+                    android:id="@+id/paymentView"
+                    android:layout_width="match_parent"
+                    android:layout_height="4dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_toStartOf="@+id/paymentCb"
+                    android:layout_toLeftOf="@+id/paymentCb"
+                    android:layout_toEndOf="@+id/challanDetailsCb"
+                    android:layout_toRightOf="@+id/challanDetailsCb"
+                    android:background="@color/geyser" />
+
+
+                <CheckedTextView
+                    android:id="@+id/challanDetailsCb"
+                    android:layout_width="50dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center_horizontal"
+                    android:checked="true"
+                    android:drawableTop="@drawable/custom_checkbox"
+                    android:fontFamily="@font/lato"
+                    android:gravity="center_horizontal"
+                    android:minLines="2"
+                    android:text="@string/challan_details"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+                <View
+                    android:id="@+id/receiptView"
+                    android:layout_width="match_parent"
+                    android:layout_height="4dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_toStartOf="@+id/receiptCb"
+                    android:layout_toLeftOf="@+id/receiptCb"
+                    android:layout_toEndOf="@+id/paymentCb"
+                    android:layout_toRightOf="@+id/paymentCb"
+                    android:background="@color/geyser" />
+
+
+                <CheckedTextView
+                    android:id="@+id/receiptCb"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center_horizontal"
+                    android:checked="false"
+                    android:drawableTop="@drawable/custom_checkbox"
+                    android:fontFamily="@font/lato"
+                    android:gravity="center_horizontal"
+                    android:minLines="2"
+                    android:text="@string/receipt"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/firefly" />
+
+
+            </RelativeLayout>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/challanDetailTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:ellipsize="end"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:text="@string/challan_details_"
+                android:textColor="@color/firefly"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:id="@+id/challanNoLl"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/corner_circle_bg_14">
+
+                <RadioButton
+                    android:id="@+id/challanNoRb"
+
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:checked="false"
+                    android:fontFamily="@font/lato"
+                    android:paddingHorizontal="20dp"
+                    android:text="@string/echallan_challan_number"
+                    android:textColor="@color/firefly"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/vehicleNoLl"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/corner_circle_14_selected">
+
+                <RadioButton
+                    android:id="@+id/vehicleNoRb"
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:checked="true"
+                    android:fontFamily="@font/lato"
+                    android:paddingHorizontal="20dp"
+                    android:text="@string/echallan_vehicle_number"
+                    android:textColor="@color/firefly"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/drivingLicenseLl"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/corner_circle_bg_14">
+
+                <RadioButton
+                    android:id="@+id/dLNoRb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:checked="false"
+                    android:fontFamily="@font/lato"
+                    android:paddingHorizontal="20dp"
+                    android:text="@string/echallan_driving_licence_number"
+                    android:textColor="@color/firefly"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/virtualrc_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/tv_my_vehicle_list"
+                    style="@style/TextAppearance.AppCompat.Body2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="10dp"
+                    android:text="My Vehicle(s)"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rec_rc_recycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp">
+
+                </androidx.recyclerview.widget.RecyclerView>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/virtual_dl_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.nic.mparivahan.MyTextView
+                    android:id="@+id/myDlLicence"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="10dp"
+                    android:text="My Driving Licence"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/linear_parent"
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="10dp"
+                    android:background="@drawable/alert_shape"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+
+                        <LinearLayout
+                            android:id="@+id/inner_parent"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:weightSum="5">
+
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:weightSum="6">
+
+                                    <TextView
+                                        android:id="@+id/tv_vehicle_no"
+                                        android:layout_width="0dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginLeft="10dp"
+                                        android:layout_marginRight="10dp"
+                                        android:layout_weight="5"
+                                        android:fontFamily="@font/nexgenttf"
+                                        android:gravity="center_vertical"
+                                        android:text="Driving Licence No"
+                                        android:textColor="#5A5A5A"
+                                        android:textSize="14dp"
+                                        android:textStyle="bold">
+
+                                    </TextView>
+
+                                    <LinearLayout
+                                        android:id="@+id/delet_icon"
+                                        android:layout_width="0dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:gravity="center"
+                                        android:orientation="vertical">
+
+
+                                        <ImageView
+                                            android:layout_width="21dp"
+                                            android:layout_height="25dp"
+                                            android:background="@drawable/delet_icon_dl"
+                                            android:visibility="gone">
+
+                                        </ImageView>
+                                    </LinearLayout>
+                                </LinearLayout>
+
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:orientation="horizontal"
+                                android:weightSum="2">
+
+                                <TextView
+                                    android:id="@+id/rc_number"
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginLeft="10dp"
+                                    android:layout_marginTop="5dp"
+                                    android:layout_weight="1"
+                                    android:fontFamily="@font/nexgenttf"
+                                    android:gravity="center_vertical"
+                                    android:textColor="#071219"
+                                    android:textSize="14dp"
+                                    android:textStyle="bold"></TextView>
+
+                                <TextView
+                                    android:id="@+id/viewdetails"
+                                    android:layout_width="0dp"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginLeft="5dp"
+                                    android:layout_marginTop="5dp"
+                                    android:layout_marginRight="5dp"
+                                    android:layout_weight="1"
+                                    android:fontFamily="@font/lato"
+                                    android:gravity="right|center"
+                                    android:text="View Challan"
+                                    android:textColor="#09AEFF"
+                                    android:textSize="14dp"
+                                    android:textStyle="bold">
+
+                                </TextView>
+
+
+                            </LinearLayout>
+
+
+                        </LinearLayout>
+
+
+                    </RelativeLayout>
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+
+            <EditText
+                android:id="@+id/inputEt"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/circle_bg_corner_14_catskill_white"
+                android:cursorVisible="true"
+                android:fontFamily="@font/lato"
+                android:hint="@string/enter_vehicle_no"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="textCapWords"
+                android:maxLength="30"
+                android:maxLines="1"
+                android:paddingLeft="10dp"
+                android:textColorHint="#AAB7BF"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/vehicleDetailsLl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:baselineAligned="false"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_chassi_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_regular"
+                    android:paddingStart="5dp"
+                    android:text="Chassis No. (Enter last five digits)"
+                    android:textColor="@color/black"
+                    android:textSize="13sp"
+                    tools:ignore="HardcodedText" />
+
+                <EditText
+                    android:id="@+id/chasisEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/circle_bg_corner_14_catskill_white"
+                    android:cursorVisible="true"
+                    android:fontFamily="@font/lato"
+                    android:hint="Enter Chassis Number"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapWords"
+                    android:maxLength="5"
+                    android:maxLines="1"
+                    android:paddingLeft="10dp"
+                    android:textColorHint="#AAB7BF"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tv_engine_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/poppins_regular"
+                    android:paddingStart="5dp"
+                    android:text="Engine No. (Enter last five digits)"
+                    android:textColor="@color/black"
+                    android:textSize="13sp"
+                    tools:ignore="HardcodedText" />
+
+                <EditText
+                    android:id="@+id/engineEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/circle_bg_corner_14_catskill_white"
+                    android:cursorVisible="true"
+                    android:fontFamily="@font/lato"
+                    android:hint="Enter Engine Number"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapWords"
+                    android:maxLength="5"
+                    android:maxLines="1"
+                    android:paddingLeft="10dp"
+                    android:textColorHint="#AAB7BF"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/getDetailsTv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="30dp"
+                android:background="@drawable/corner_rectangle_bg_17"
+                android:elevation="3dp"
+                android:fontFamily="@font/lato"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingVertical="16dp"
+                android:text="@string/get_details"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                tools:targetApi="lollipop" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomSheet"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:behavior_hideable="false"
+    app:behavior_peekHeight="46dp"
+    app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:gravity="center"
+        android:weightSum="4">
+
+
+<TextView
+    android:id="@+id/next"
+    android:textStyle="bold"
+    android:textColor="@color/white"
+    android:fontFamily="@font/nexgenttf"
+    android:text="Next"
+    android:textSize="14dp"
+    android:gravity="center"
+    android:background="@color/never_mix"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+</TextView>
+
+
+
+
+
+
+
+    </LinearLayout>
+
+
+</RelativeLayout>

@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/layerlistexample">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/btnHolder"
+            android:layout_below="@+id/topHolder"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:background="@drawable/mvvm_linear"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginVertical="@dimen/_20sdp"
+                android:baselineAligned="false"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/topTitleTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/poppins_semi_bold"
+                    android:gravity="start"
+                    android:maxLines="1"
+                    android:text="@string/fill_special_permit_detail"
+                    android:textColor="@color/firefly"
+                    android:textSize="18sp" />
+
+                <RelativeLayout
+                    android:id="@+id/paymentStatusRl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp">
+
+                    <CheckedTextView
+                        android:id="@+id/routeLengthCb"
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="true"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:maxLines="2"
+                        android:minLines="2"
+                        android:text="@string/route_length_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/firefly"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:id="@+id/paymentView"
+                        android:layout_width="match_parent"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_toStartOf="@+id/routeLengthCb"
+                        android:layout_toEndOf="@+id/basicDetailsCb"
+                        android:background="@color/geyser" />
+
+
+                    <CheckedTextView
+                        android:id="@+id/basicDetailsCb"
+                        android:layout_width="80dp"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="true"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:maxLines="2"
+                        android:minLines="2"
+                        android:text="@string/special_basic_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/firefly"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:id="@+id/receiptView"
+                        android:layout_width="match_parent"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_toStartOf="@+id/specialDetailCb"
+                        android:layout_toEndOf="@+id/routeLengthCb"
+                        android:background="@color/geyser" />
+
+
+                    <CheckedTextView
+                        android:id="@+id/specialDetailCb"
+                        android:layout_width="70dp"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center_horizontal"
+                        android:checked="true"
+                        android:drawableTop="@drawable/custom_checkbox_permit"
+                        android:gravity="center_horizontal"
+                        android:maxLines="2"
+                        android:minLines="2"
+                        android:text="@string/special_detail"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/firefly"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+
+                </RelativeLayout>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/validUpToTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30dp"
+                    android:text="@string/valid_upto_date"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/validUptoValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:fontFamily="@font/poppins_regular"
+                    android:gravity="center_vertical"
+                    android:maxLines="2"
+                    android:padding="12dp"
+                    android:textAlignment="gravity"
+                    android:textSize="14sp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/travelFromTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/travel_from"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/travelFromEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:gravity="center_vertical"
+                    android:hint="@string/travel_from"
+                    android:inputType="textCapCharacters"
+                    android:maxLines="1"
+                    android:padding="12dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/text_color"
+                    android:textSize="14sp"
+                    android:textStyle="normal" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/travelUptoTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/travel_upto"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/travelUptoEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:gravity="center_vertical"
+                    android:hint="@string/travel_upto"
+                    android:inputType="textCapCharacters"
+                    android:maxLines="1"
+                    android:padding="12dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/text_color"
+                    android:textSize="14sp"
+                    android:textStyle="normal" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/natureOfGoodsTxt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/nature_of_goods_to_be_carried"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp">
+
+                    <Spinner
+                        android:id="@+id/natureOfGoodSpn"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@drawable/edit_text_style"
+                        android:spinnerMode="dialog"
+                        tools:ignore="TouchTargetSizeCheck" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:id="@+id/rightReasonPin"
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/down_arrow"
+                            tools:ignore="ContentDescription" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/goodsTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/goods"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp">
+
+                    <Spinner
+                        android:id="@+id/goodsSpn"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@drawable/edit_text_style"
+                        android:spinnerMode="dialog"
+                        tools:ignore="TouchTargetSizeCheck" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/down_arrow" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/otherGoodsDetailsTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/goods_detail_if_goods_is_other_please_mention_here"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    android:visibility="gone"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/otherGoodsDetailEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:gravity="center_vertical"
+                    android:hint="@string/goods_details"
+                    android:inputType="textCapCharacters"
+                    android:padding="12dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/text_color"
+                    android:textSize="14sp"
+                    android:textStyle="normal"
+                    android:visibility="gone" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/purposeOfJourneyTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/select_purpose_journey"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    android:visibility="gone"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:visibility="gone">
+
+                    <Spinner
+                        android:id="@+id/journeyPurSpn"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:background="@drawable/edit_text_style"
+                        android:spinnerMode="dialog"
+                        tools:ignore="TouchTargetSizeCheck" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/_40sdp"
+                        android:layout_height="40dp"
+                        android:layout_gravity="center|right"
+                        android:gravity="center"
+                        android:paddingVertical="@dimen/_7sdp">
+
+                        <ImageView
+                            android:layout_width="@dimen/_20sdp"
+                            android:layout_height="@dimen/_20sdp"
+                            android:layout_gravity="center_vertical"
+                            android:src="@drawable/down_arrow" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/purposeJourTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/purpose_of_journey"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/purposeJourEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:gravity="top|start"
+                    android:hint="@string/purpose_of_journey"
+                    android:inputType="textMultiLine"
+                    android:lines="6"
+                    android:maxLines="10"
+                    android:minLines="3"
+                    android:padding="12dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/text_color"
+                    android:textSize="14sp"
+                    android:textStyle="normal" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/routeDescTxt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/route_description"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/poppins_semi_bold" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/routeDescEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginBottom="@dimen/_50sdp"
+                    android:background="@drawable/edit_text_style"
+                    android:gravity="top|start"
+                    android:hint="@string/route_description"
+                    android:inputType="textMultiLine"
+                    android:lines="6"
+                    android:maxLines="10"
+                    android:minLines="3"
+                    android:padding="12dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/text_color"
+                    android:textSize="14sp"
+                    android:textStyle="normal" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <LinearLayout
+            android:id="@+id/btnHolder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="@dimen/_7sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/addPasander"
+                android:layout_width="150dp"
+                android:layout_height="45dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:background="@drawable/button_style"
+                android:fontFamily="@font/nexgenttf"
+                android:gravity="center"
+                android:text="Add Passenger List"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+
+                <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                    android:id="@+id/reset"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_white_theme"
+                    app:buttonText="@string/back"
+                    app:buttonTextColor="@color/never_mix"
+                    app:buttonTextSize="14sp"
+                    app:progressColor="#ffffff"
+                    app:progressWidth="1dp" />
+
+                <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+                    android:id="@+id/id_next_service"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/sign_in_new"
+                    app:buttonText="@string/next"
+                    app:buttonTextColor="@color/white"
+                    app:buttonTextSize="14sp"
+                    app:progressColor="#ffffff"
+                    app:progressWidth="1dp" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+</layout>

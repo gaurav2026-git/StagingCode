@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minWidth="300dp"
+    android:minHeight="150dp"
+    android:background="@drawable/dash1"
+    android:orientation="vertical">
+
+    <com.nic.mparivahan.MyTextView
+        android:visibility="gone"
+        android:id="@+id/tv_title"
+        android:text="NextGen mParivahan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="bold"></com.nic.mparivahan.MyTextView>
+
+    <ImageView
+        android:layout_marginTop="15dp"
+        android:background="@drawable/lation1"
+        android:layout_gravity="center"
+        android:layout_width="30dp"
+        android:layout_height="30dp"/>
+
+
+    <com.nic.mparivahan.MyTextView
+        android:id="@+id/pop_up_msg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="10dp"
+        android:text="@string/mparivahantest"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:fontFamily="@font/poppins_regular"
+        android:textSize="16sp"
+        android:textStyle="bold"></com.nic.mparivahan.MyTextView>
+
+    <TextView
+        android:background="#D4D6D6"
+        android:layout_width="match_parent"
+        android:layout_height="1dp">
+
+    </TextView>
+
+
+
+    <LinearLayout
+        android:weightSum="2"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <com.nic.mparivahan.MyTextView
+            android:textAllCaps="false"
+            android:layout_marginBottom="5dp"
+            android:layout_marginTop="5dp"
+            android:layout_weight="2"
+            android:id="@+id/accept"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Accept"
+
+            android:textColor="#3d9183"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+
+
+
+    </LinearLayout>
+
+
+
+    <TextView
+        android:background="#D4D6D6"
+        android:layout_width="match_parent"
+        android:layout_height="1dp">
+
+    </TextView>
+
+
+
+    <LinearLayout
+        android:weightSum="2"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.nic.mparivahan.MyTextView
+            android:textAllCaps="false"
+            android:layout_marginTop="5dp"
+
+            android:layout_weight="2"
+            android:id="@+id/deny"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Deny"
+            android:textColor="#3d9183"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

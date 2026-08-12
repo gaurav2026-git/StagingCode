@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <FrameLayout
+        android:id="@+id/linear_parent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/layerlistexample"
+        android:visibility="visible">
+
+        <include
+            android:id="@+id/header_layout"
+            layout="@layout/mvvm_header"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+                <LinearLayout
+                    android:layout_marginTop="80dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/mvvm_linear"
+                    android:orientation="vertical"
+                    tools:ignore="MissingConstraints">
+
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:weightSum="5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_weight="2.7"
+                            android:id="@+id/vehicle_number"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_16sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:fontFamily="@font/robot_bold"
+                            android:text="Vehicle No. (DLYYXX0000)"
+                            android:textColor="@color/never_mix"
+                            android:textSize="12dp" />
+
+
+                        <TextView
+                            android:gravity="center"
+                            android:layout_weight="2.3"
+                            android:id="@+id/vehicle_view"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_16sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:fontFamily="@font/robot_bold"
+                            android:maxLines="2"
+                            android:text="View Vehicle details"
+                            android:textColor="@color/never_mix"
+                            android:textSize="12dp" />
+
+                    </LinearLayout>
+
+                    <WebView
+                        android:id="@+id/paymentWv"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="10dp" />
+
+                </LinearLayout>
+
+
+    </FrameLayout>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray">
+
+    <include
+        android:id="@+id/topHolder"
+        layout="@layout/vahan_echallan_header" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/topHolder"
+        android:background="@drawable/mvvm_linear"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:baselineAligned="false"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="@dimen/_20sdp">
+
+
+            <TextView
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="@string/update_mobile_no"
+                android:id="@+id/update_mobile_no"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14ssp"
+                android:textStyle="bold"
+                tools:ignore="HardcodedText" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="left|center"
+                android:justificationMode="inter_word"
+                android:text="@string/registration_no"
+                android:id="@+id/registration_no"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                tools:targetApi="o" />
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/regNoEt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/sign_in_back"
+                android:fontFamily="@font/nexgenttf"
+                android:gravity="center_vertical"
+                android:hint="@string/enter_registration_no"
+                android:padding="15dp"
+                android:maxLength="10"
+                android:inputType="textCapCharacters"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12ssp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="left|center"
+                android:justificationMode="inter_word"
+                android:text="@string/chassis_no_full"
+                android:id="@+id/chassis_no"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                tools:targetApi="o" />
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/chassisNoEt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/sign_in_back"
+                android:fontFamily="@font/nexgenttf"
+                android:gravity="center_vertical"
+                android:hint="@string/enter_chasis_no"
+                android:padding="15dp"
+                android:maxLength="30"
+                android:inputType="textCapCharacters"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12ssp"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="left|center"
+                android:justificationMode="inter_word"
+                android:text="@string/engine_no_full"
+                android:id="@+id/engine_no"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                tools:targetApi="o" />
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/engineNoEt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/sign_in_back"
+                android:fontFamily="@font/nexgenttf"
+                android:gravity="center_vertical"
+                android:hint="@string/enter_engine_no"
+                android:padding="15dp"
+                android:maxLength="30"
+                android:inputType="textCapCharacters"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12ssp"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="left|center"
+                android:justificationMode="inter_word"
+                android:text="@string/registration_dt"
+                android:id="@+id/registration_dt"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                tools:targetApi="o" />
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/registrationDateEt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/sign_in_back"
+                android:fontFamily="@font/nexgenttf"
+                android:gravity="center_vertical"
+                android:hint="@string/dd_mm_yyyy"
+                android:padding="15dp"
+                android:maxLength="10"
+                android:inputType="textCapCharacters"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12ssp"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="left|center"
+                android:justificationMode="inter_word"
+                android:text="@string/regFitValidUpto"
+                android:id="@+id/registration_upto_date"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                tools:targetApi="o"
+                tools:ignore="HardcodedText" />
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/registrationUptoEt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/sign_in_back"
+                android:fontFamily="@font/nexgenttf"
+                android:gravity="center_vertical"
+                android:hint="@string/dd_mm_yyyy"
+                android:padding="15dp"
+                android:maxLength="10"
+                android:inputType="textCapCharacters"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_12ssp"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:gravity="left|center"
+                android:text="@string/update_mobile_hint"
+                android:id="@+id/updateMobileHintTv"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                tools:targetApi="o"
+                tools:ignore="HardcodedText" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/idSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_30sdp"
+                android:background="@drawable/button_cyan_theme"
+                android:gravity="center"
+                android:minHeight="50dp"
+                android:text="@string/submit"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_marginBottom="90dp"
+                android:id="@+id/idCancel"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:background="@drawable/button_cyan_border_theme"
+                android:gravity="center"
+                android:minHeight="50dp"
+                android:shadowColor="@color/dark_grey"
+                android:text="@string/cancel"
+                android:textAllCaps="false"
+                android:textColor="@color/light_cyan"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

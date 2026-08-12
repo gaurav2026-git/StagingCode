@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="270dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:minHeight="150dp"
+                android:paddingLeft="5dp"
+                android:background="@drawable/nexgen_alerts_shape"
+                android:id="@+id/linear_parent"
+                android:layout_margin="3dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:visibility="gone"
+                    android:layout_marginTop="10dp"
+                    android:layout_width="match_parent"
+                    android:text="Alerts"
+                    android:textStyle="bold"
+                    android:textColor="#071219"
+                    android:gravity="center_vertical"
+                    android:fontFamily="@font/poppins_regular"
+                    android:textSize="15dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_height="wrap_content">
+
+                </TextView>
+
+
+
+                <LinearLayout
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp">
+
+                    <TextView
+                        android:layout_weight="1"
+                        android:text="Vehicle No."
+                        android:id="@+id/text"
+                        android:visibility="gone"
+                        android:textStyle="bold"
+                        android:textColor="#071219"
+                        android:gravity="center"
+                        android:fontFamily="@font/poppins_semi_bold"
+                        android:textSize="14dp"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+
+                    <TextView
+                        android:layout_weight="1"
+
+                        android:id="@+id/vehicle_text_alerts"
+                        android:textStyle="bold"
+                        android:textColor="#15BBFF"
+                        android:gravity="center"
+                        android:fontFamily="@font/robot_bold"
+                        android:textSize="15dp"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent">
+
+                    </TextView>
+
+
+                </LinearLayout>
+
+
+
+                <LinearLayout
+                    android:layout_marginTop="5dp"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:background="#D6D9DA"
+                        android:textSize="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp">
+
+                    </TextView>
+
+
+                    <LinearLayout
+                        android:id="@+id/insurance_layout"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <LinearLayout
+                            android:minWidth="35dp"
+                            android:weightSum="5"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:minHeight="30dp"
+                                android:text="Insurance"
+                                android:textColor="#071219"
+                                android:gravity="center_vertical"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="13dp"
+                                android:layout_weight="2"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                            <TextView
+
+                                android:paddingRight="5dp"
+                                android:id="@+id/expire_insurance"
+                                android:textStyle="bold"
+                                android:textColor="@color/danger"
+                                android:gravity="right|center"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="10dp"
+                                android:layout_weight="3"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+
+                            </TextView>
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:visibility="gone"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:text="Expiry Date:"
+                                android:textColor="#071219"
+                                android:gravity="center_vertical"
+                                android:textSize="12dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                            <TextView
+                                android:id="@+id/insurance_expire_date"
+                                android:paddingLeft="10dp"
+                                android:textStyle="bold"
+                                android:textColor="@color/black"
+                                android:gravity="center_vertical"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="12dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:visibility="gone"
+                            android:layout_marginTop="5dp"
+                            android:weightSum="5"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/insurace_company_name"
+                                android:textColor="#071219"
+                                android:gravity="center_vertical"
+                                android:textSize="11dp"
+                                android:layout_weight="5"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+
+                            </TextView>
+
+
+
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_marginBottom="5dp"
+                            android:weightSum="5"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:visibility="gone"
+                                android:layout_marginTop="5dp"
+                                android:text="We will notify you 15 days before your expiry."
+                                android:textColor="#6089B5"
+                                android:gravity="center_vertical"
+                                android:textSize="10dp"
+                                android:layout_weight="5"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+
+
+                        </LinearLayout>
+
+
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_marginBottom="5dp"
+                        android:id="@+id/pucc_layout"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:visibility="gone"
+                            android:layout_marginRight="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+
+                            android:background="#D6D9DA"
+                            android:textSize="15dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp">
+
+                        </TextView>
+
+                        <TextView
+                            android:background="#D6D9DA"
+                            android:textSize="15dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp">
+
+                        </TextView>
+
+
+                        <LinearLayout
+                            android:weightSum="5"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:minHeight="30dp"
+
+                                android:text="PUCC"
+                                android:textColor="#071219"
+                                android:gravity="center_vertical"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="13dp"
+                                android:layout_weight="2"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                            <TextView
+                                android:paddingRight="5dp"
+                                android:id="@+id/pucc_expire_day"
+                                android:textStyle="bold"
+                                android:textColor="@color/danger"
+                                android:gravity="right|center"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="10dp"
+                                android:layout_weight="3"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:visibility="gone"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:text="Expiry Date:"
+                                android:textColor="#071219"
+                                android:gravity="center_vertical"
+                                android:textSize="12dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                            <TextView
+                                android:id="@+id/pucc_expire_date"
+                                android:paddingLeft="10dp"
+                                android:textStyle="bold"
+                                android:textColor="@color/black"
+                                android:gravity="center_vertical"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="12dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                        </LinearLayout>
+
+
+
+                        <LinearLayout
+                            android:weightSum="5"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/get_pucc_center"
+                                android:paddingRight="5dp"
+                                android:visibility="gone"
+                                android:text="Get Pucc Certificate before it expires(Click here to search nearby Pucc Centers)"
+                                android:textColor="@color/never_mix"
+                                android:gravity="center_vertical"
+                                android:textSize="10dp"
+                                android:layout_weight="5"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+
+                            </TextView>
+
+
+
+
+                        </LinearLayout>
+
+
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:minWidth="50dp"
+                        android:layout_marginBottom="5dp"
+                        android:id="@+id/mvvtax_layout"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:visibility="gone"
+                            android:layout_marginRight="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+
+                            android:background="#D6D9DA"
+                            android:textSize="15dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp">
+
+                        </TextView>
+
+                        <TextView
+                            android:background="#D6D9DA"
+                            android:textSize="15dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp">
+
+                        </TextView>
+
+                        <LinearLayout
+                            android:weightSum="5"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:minHeight="30dp"
+
+                                android:text="MV Tax"
+                                android:textColor="#071219"
+                                android:gravity="center_vertical"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="13dp"
+                                android:layout_weight="2"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                            <TextView
+                                android:paddingRight="5dp"
+                                android:id="@+id/tax_expire_day"
+                                android:textStyle="bold"
+                                android:textColor="@color/danger"
+                                android:gravity="right|center"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="10dp"
+                                android:layout_weight="3"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:visibility="gone"
+                            android:layout_marginTop="5dp"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:text="Expiry Date:"
+                                android:textColor="#071219"
+                                android:gravity="center_vertical"
+                                android:textSize="12dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                            <TextView
+                                android:id="@+id/tax_expire_date"
+                                android:paddingLeft="10dp"
+                                android:textStyle="bold"
+                                android:textColor="@color/black"
+                                android:gravity="center_vertical"
+                                android:fontFamily="@font/nexgenttf"
+                                android:textSize="12dp"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                            </TextView>
+
+
+                        </LinearLayout>
+
+
+
+                        <LinearLayout
+                            android:visibility="gone"
+                            android:weightSum="5"
+                            android:orientation="horizontal"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:layout_marginTop="5dp"
+                                android:text="We will notify you 15 days before your expiry."
+                                android:textColor="#6089B5"
+                                android:gravity="center_vertical"
+                                android:textSize="10dp"
+                                android:layout_weight="5"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+
+                            </TextView>
+
+
+
+
+                        </LinearLayout>
+
+
+
+                    </LinearLayout>
+
+
+                    <TextView
+                        android:background="#EBF2F5"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp">
+
+                    </TextView>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerInParent="true"
+            android:progressTintMode="src_in"
+            android:visibility="gone" />
+
+
+    </RelativeLayout>
+
+
+
+
+
+</LinearLayout>

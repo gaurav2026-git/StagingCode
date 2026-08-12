@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minWidth="300dp"
+    android:minHeight="350dp"
+    android:gravity="center|top"
+    android:background="@drawable/dashboard"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/images_upload"
+            android:layout_width="250dp"
+            android:layout_height="300dp">
+
+        </ImageView>
+    </LinearLayout>
+
+
+    <com.nic.mparivahan.MyTextView
+        android:id="@+id/pop_up_close"
+        android:layout_width="150dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:layout_margin="20dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/close_drawle"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text="Close"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

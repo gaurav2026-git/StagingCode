@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/light_gray"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/mHeader"
+            layout="@layout/mvvm_header" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/mHeader"
+            android:background="@drawable/mvvm_linear"
+            android:gravity="center|left|top"
+            android:orientation="vertical">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:orientation="horizontal">
+
+                    <com.nic.mparivahan.dlservices.widget.MyTextView
+                        android:id="@+id/select_service"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:textColor="@color/black"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="right|center"
+                        android:orientation="horizontal"
+                        android:padding="1dp">
+
+
+                        <TextView
+                            android:id="@+id/tv_cl_Details"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginRight="@dimen/_2sdp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:textColor="@color/never_mix"
+                            android:textSize="@dimen/_13sdp"
+                            android:textStyle="bold" />
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/round_card_view"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_centerHorizontal="true"
+                            android:layout_marginLeft="0dp"
+                            android:layout_marginRight="@dimen/_5sdp"
+                            android:visibility="visible"
+                            app:cardCornerRadius="30dp">
+
+                            <ImageView
+                                android:id="@+id/iv_image"
+                                android:layout_width="50dp"
+                                android:layout_height="50dp" />
+
+                        </androidx.cardview.widget.CardView>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/services_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_20sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:text="@string/services"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_15sdp"></TextView>
+
+
+                <CheckBox
+                    android:id="@+id/chk_renewal_cl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/renewal_cl"
+                    android:textSize="@dimen/_13sdp"></CheckBox>
+
+                <CheckBox
+                    android:id="@+id/chk_coa_cl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/change_of_address"
+                    android:textSize="@dimen/_13sdp"></CheckBox>
+
+                <CheckBox
+                    android:id="@+id/chk_duplicate_cl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/duplicate_cl"
+                    android:textSize="@dimen/_13sdp"></CheckBox>
+
+                <CheckBox
+                    android:id="@+id/chk_name_cl"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:fontFamily="@font/roboto_medium"
+                    android:text="@string/change_of_name"
+                    android:textSize="@dimen/_13sdp"></CheckBox>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+            android:id="@+id/save_screen"
+            android:layout_width="@dimen/_140sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:background="@drawable/blue_gradient_background"
+            android:padding="@dimen/_10sdp"
+            app:buttonText="@string/cancel"
+            app:buttonTextColor="@color/white"
+            app:buttonTextSize="@dimen/_13sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:progressColor="#ffffff"
+            app:progressWidth="1dp"
+            tools:ignore="MissingConstraints" />
+
+        <com.nic.mparivahan.dlservices.widget.CustomWegetLayout
+            android:id="@+id/save_continue_to_next"
+            android:layout_width="@dimen/_140sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:background="@drawable/blue_gradient_background"
+            android:padding="@dimen/_10sdp"
+            app:buttonText="@string/next"
+            app:buttonTextColor="@color/white"
+            app:buttonTextSize="@dimen/_13sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:progressColor="#ffffff"
+            app:progressWidth="1dp"
+            tools:ignore="MissingConstraints" />
+
+
+    </RelativeLayout>
+</layout>

@@ -1,0 +1,534 @@
+package com.nic.mparivahan.Echallan
+
+import android.annotation.SuppressLint
+import android.app.Dialog
+import android.content.Context
+import android.content.Intent
+import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
+import android.os.Build
+import android.os.Bundle
+import android.text.Editable
+import android.text.InputFilter
+import android.text.InputType
+import android.text.TextWatcher
+import android.text.method.DigitsKeyListener
+import android.view.View
+import android.view.inputmethod.EditorInfo
+import android.widget.TextView
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.isVisible
+import androidx.lifecycle.ViewModelProvider
+import androidx.recyclerview.widget.LinearLayoutManager
+import com.nic.mparivahan.Dashboard.ui.DashBoard
+import com.nic.mparivahan.Echallan.Adapter.TranscationStatusAdapter
+import com.nic.mparivahan.Echallan.Echallan.ChallanLanguage.EchallanLanguageChange.Companion.transactionStatus
+import com.nic.mparivahan.Echallan.Echallan.ChallanLanguage.EchallanLanguageConstants
+import com.nic.mparivahan.Echallan.Echallan.EchallanConstant
+import com.nic.mparivahan.Echallan.Echallan.Model.ChallanListResultModal
+import com.nic.mparivahan.Echallan.Model.SearchChallanResultModel
+import com.nic.mparivahan.Echallan.Networking.SearchChallanService
+import com.nic.mparivahan.Echallan.Repository.EchallanRepository
+import com.nic.mparivahan.Echallan.Repository.EchallanViewFactory
+import com.nic.mparivahan.Echallan.Repository.EchallanViewModel
+import com.nic.mparivahan.R
+import com.nic.mparivahan.Session.LanguageKeySession
+import com.nic.mparivahan.databinding.EchallanPaymentTranscationActivityBinding
+import com.nic.mparivahan.dlservices.utilities.Utility
+
+class TranscationStatusActivity : AppCompatActivity() {
+
+    var inputValue: String = ""
+    var inputType: String = ""
+    var engineNo: String = ""
+    var chassisNo: String = ""
+    var allChallanList: ArrayList<ChallanListResultModal> = ArrayList()
+    private lateinit var adapter: TranscationStatusAdapter
+    private val digit = "ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+    private lateinit var binding: EchallanPaymentTranscationActivityBinding
+    lateinit var session: LanguageKeySession
+
+    private lateinit var retrofitService: SearchChallanService
+    private lateinit var viewModel: EchallanViewModel
+
+    lateinit var langSession: LanguageKeySession
+
+    @SuppressLint("SetTextI18n")
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = EchallanPaymentTranscationActivityBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        langSession = LanguageKeySession(this@TranscationStatusActivity)
+        transactionStatus(this,binding)
+        inputValue = intent.getStringExtra(EchallanConstant.INPUT_VALUE)!!
+        inputType = intent.getStringExtra(EchallanConstant.INPUT_TYPE)!!
+        if (intent.hasExtra(EchallanConstant.INPUT_ENGINE_NO)) {
+            engineNo = intent.getStringExtra(EchallanConstant.INPUT_ENGINE_NO)!!
+        }
+        if (intent.hasExtra(EchallanConstant.INPUT_CHASSIS_NO)) {
+            chassisNo = intent.getStringExtra(EchallanConstant.INPUT_CHASSIS_NO)!!
+        }
+        retrofitService = SearchChallanService.getInstanceForEchallan(this)
+
+        initUI()
+        callApi()
+
+        viewModel.allChallanListSuccessModal.observe(this) {
+            try {
+                when (it.status) {
+                    200 -> {
+                        allChallanList = it.result
+                        when {
+                            allChallanList.size > 1 -> {
+                                binding.totalChallanCountTv.text =
+                                    langSession.getPrefsData(
+                                        EchallanLanguageConstants.LABEL_CHALLAN_TOTALS,
+                                        getString(R.string.total_challans)
+                                    ) + " " + allChallanList.size
+                            }
+
+                            allChallanList.size == 0 -> {
+                                binding.totalChallanCountTv.text =
+                                    langSession.getPrefsData(
+                                        EchallanLanguageConstants.LABEL_CHALLAN_TOTAL,
+                                        getString(R.string.total_challan)
+                                    ) + " 0"
+                            }
+
+                            else -> {
+                                binding.totalChallanCountTv.text =
+                                    langSession.getPrefsData(
+                                        EchallanLanguageConstants.LABEL_CHALLAN_TOTAL,
+                                        getString(R.string.total_challan)
+                                    ) + " " + allChallanList.size
+                            }
+                        }
+                        retrieveList(allChallanList)
+
+                        if (binding.progressBar.isVisible) {
+                            binding.progressBar.visibility = View.GONE
+                        }
+
+                        checkAllListSize()
+                    }
+                    404 -> {
+                        if (binding.progressBar.isVisible) {
+                            binding.progressBar.visibility = View.GONE
+                        }
+
+                        checkAllListSize()
+                        validate(this, it.message)
+                    }
+                    else -> {
+                        if (binding.progressBar.isVisible) {
+                            binding.progressBar.visibility = View.GONE
+                        }
+
+                        checkAllListSize()
+                    }
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+
+                if (binding.progressBar.isVisible) {
+                    binding.progressBar.visibility = View.GONE
+                }
+                checkAllListSize()
+            }
+        }
+
+        viewModel.allChallanListErrorModal.observe(this) {
+            if (binding.progressBar.isVisible) {
+                binding.progressBar.visibility = View.GONE
+            }
+            checkAllListSize()
+        }
+    }
+
+    private fun initUI() {
+        viewModel = ViewModelProvider(
+            this,
+            EchallanViewFactory(EchallanRepository(retrofitService))
+        )[EchallanViewModel::class.java]
+
+        binding.topHolder.mvvmBack.setOnClickListener { onBackPressed() }
+
+        binding.numberEt.keyListener = DigitsKeyListener.getInstance(digit)
+        binding.numberEt.setRawInputType(InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS)
+
+        binding.topHolder.nexGenHolder.setOnClickListener {
+            openHomeActivity()
+        }
+
+        if (inputType.isNotEmpty()) {
+            when (inputType) {
+                EchallanConstant.CHALLAN -> {
+                    /*binding.numberEt.hint = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_ENTER_CHALLAN_NO,
+                        getString(R.string.enter_challan_no)
+                    )*/
+                    binding.numberEt.hint = getString(R.string.enter_challan_notice_no)
+                    binding.totalChallanCountTv.visibility = View.GONE
+                    binding.numberEt.filters = arrayOf(InputFilter.LengthFilter(30))
+                }
+                EchallanConstant.RC -> {
+                    binding.numberEt.hint = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_ENTER_VEHICLE_NO,
+                        getString(R.string.enter_vehicle_number)
+                    )
+                    ////binding.numberEt.hint = session.getPrefsData(LanguageKey.edit_enter_rc_no,"Enter Vehicle No.")
+                    binding.numberEt.filters = arrayOf(InputFilter.LengthFilter(10))
+                    binding.totalChallanCountTv.visibility = View.VISIBLE
+                }
+                else -> {
+                    binding.numberEt.hint = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_ENTER_DL_NO,
+                        getString(R.string.enter_dl_number)
+                    )
+                    ////binding.numberEt.hint = session.getPrefsData(LanguageKey.edit_enter_dl_no,"Enter Driving Licence Number")
+                    binding.numberEt.filters = arrayOf(InputFilter.LengthFilter(16))
+                    binding.totalChallanCountTv.visibility = View.VISIBLE
+                }
+            }
+        }
+
+        if (inputValue.isNotEmpty()) {
+            binding.numberEt.setText(inputValue)
+        }
+
+        binding.transactionStatusRv.layoutManager = LinearLayoutManager(this)
+        adapter = TranscationStatusAdapter(this@TranscationStatusActivity, arrayListOf(), langSession)
+        binding.transactionStatusRv.isNestedScrollingEnabled = false
+        binding.transactionStatusRv.adapter = adapter
+
+        binding.searchTv.setOnClickListener {
+            val searchEtValue = binding.numberEt.text.toString().trim()
+            if (!validateData()) {
+                inputValue = searchEtValue
+                allChallanList.clear()
+                callApi()
+            } else {
+                when (inputType) {
+                    EchallanConstant.CHALLAN -> {
+                        binding.numberEt.error = langSession.getPrefsData(
+                            EchallanLanguageConstants.LABEL_CHALLAN_PLEASE_ENTER_CHALLAN_NO,
+                            getString(R.string.please_enter_challan_no)
+                        )
+                        binding.numberEt.requestFocus()
+                    }
+                    EchallanConstant.RC -> {
+                        binding.numberEt.error = langSession.getPrefsData(
+                            EchallanLanguageConstants.LABEL_CHALLAN_PLEASE_ENTER_VEHICLE_NO,
+                            getString(R.string.please_enter_vehicle_no)
+                        )
+                        binding.numberEt.requestFocus()
+                    }
+                    else -> {
+                        binding.numberEt.error = langSession.getPrefsData(
+                            EchallanLanguageConstants.LABEL_CHALLAN_VALID_DL_NO,
+                            getString(R.string.please_enter_valid_dl_number)
+                        )
+                        binding.numberEt.requestFocus()
+                    }
+                }
+                return@setOnClickListener
+            }
+        }
+
+        binding.numberEt.setOnEditorActionListener { _, actionId, _ ->
+            if (actionId == EditorInfo.IME_ACTION_DONE) {
+                val searchEtValue = binding.numberEt.text.toString().trim()
+                if (!validateData()) {
+                    inputValue = searchEtValue
+                    allChallanList.clear()
+                    callApi()
+                } else {
+                    when (inputType) {
+                        EchallanConstant.CHALLAN -> {
+                            binding.numberEt.error = langSession.getPrefsData(
+                                EchallanLanguageConstants.LABEL_CHALLAN_PLEASE_ENTER_CHALLAN_NO,
+                                getString(R.string.please_enter_challan_no)
+                            )
+                            binding.numberEt.requestFocus()
+                        }
+                        EchallanConstant.RC -> {
+                            binding.numberEt.error = langSession.getPrefsData(
+                                EchallanLanguageConstants.LABEL_CHALLAN_PLEASE_ENTER_VEHICLE_NO,
+                                getString(R.string.please_enter_vehicle_no)
+                            )
+                            binding.numberEt.requestFocus()
+                        }
+                        else -> {
+                            binding.numberEt.error = langSession.getPrefsData(
+                                EchallanLanguageConstants.LABEL_CHALLAN_VALID_DL_NO,
+                                getString(R.string.please_enter_valid_dl_number)
+                            )
+                            binding.numberEt.requestFocus()
+                        }
+                    }
+
+                    return@setOnEditorActionListener true
+                }
+                return@setOnEditorActionListener true
+            }
+            false
+        }
+
+        binding.numberEt.addTextChangedListener(inputTextWatcher)
+    }
+
+    private fun getAllSearchChallan() {
+        try {
+            binding.progressBar.visibility = View.VISIBLE
+            viewModel.getChallanListForAll(this@TranscationStatusActivity, inputType, inputValue, 1, engineNo, chassisNo)
+
+        } catch (e: Exception) {
+            e.printStackTrace()
+            if (binding.progressBar.isVisible) {
+                binding.progressBar.visibility = View.GONE
+            }
+        }
+    }
+
+    @SuppressLint("NotifyDataSetChanged")
+    private fun retrieveList(searchList: List<ChallanListResultModal>) {
+        adapter.apply {
+            addList(searchList)
+            notifyDataSetChanged()
+        }
+    }
+
+    private val inputTextWatcher: TextWatcher = object : TextWatcher {
+        override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {
+
+        }
+
+        override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
+            if (s?.isNotEmpty() == true) {
+                binding.numberEt.error = null
+            }
+        }
+
+        override fun afterTextChanged(s: Editable?) {
+
+        }
+
+    }
+
+    private fun validateData(): Boolean {
+        var firstTwoDigit = ""
+        val inputValue: String = binding.numberEt.text.toString().trim()
+        val charValue = inputValue.toCharArray()
+        if (inputValue.isNotEmpty()) {
+            firstTwoDigit = binding.numberEt.text.toString().trim().substring(0, 2)
+        }
+
+        if (inputType == EchallanConstant.CHALLAN) {
+            if (inputValue.isEmpty()) {
+                /*binding.inputEt.error = langSession.getPrefsData(
+                    EchallanLanguageConstants.LABEL_CHALLAN_PLEASE_ENTER_CHALLAN_NO,
+                    getString(R.string.please_enter_challan_no)
+                )*/
+                binding.numberEt.error = getString(R.string.please_enter_challan_notice_no)
+                binding.numberEt.requestFocus()
+                return true
+            } else {
+                val inputChallanNumber = inputValue.toIntOrNull()
+                if (inputChallanNumber !== null) {
+                    if (inputChallanNumber < 5) {
+                        binding.numberEt.error = getString(R.string.enter_min_notice_no)
+                        binding.numberEt.requestFocus()
+                        return true
+                    }
+                } else {
+                    if (!isLetters(firstTwoDigit)) {
+                        binding.numberEt.error = langSession.getPrefsData(
+                            EchallanLanguageConstants.LABEL_CHALLAN_ENTER_FIRST_TWO_CHAR_AS_STATE,
+                            getString(R.string.please_enter_correct_challan_no)
+                        )
+                        binding.numberEt.requestFocus()
+                        return true
+                    } else if (inputValue.length < 12) {
+                        binding.numberEt.error = langSession.getPrefsData(
+                            EchallanLanguageConstants.LABEL_CHALLAN_MIN_LENGTH_VALIDATION,
+                            getString(R.string.min_length_challan_no)
+                        )
+                        binding.numberEt.requestFocus()
+                        return true
+                    } else if (inputValue.length > 30) {
+                        binding.numberEt.error = langSession.getPrefsData(
+                            EchallanLanguageConstants.LABEL_CHALLAN_MAX_LENGTH_VALIDATION,
+                            getString(R.string.max_length_challan_no)
+                        )
+                        binding.numberEt.requestFocus()
+                        return true
+                    }
+                }
+            }
+           /* when {
+                inputValue.isEmpty() -> {
+                    binding.numberEt.error = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_PLEASE_ENTER_CHALLAN_NO,
+                        getString(R.string.please_enter_challan_no)
+                    )
+                    binding.numberEt.requestFocus()
+                    return true
+                }
+                !isLetters(firstTwoDigit) -> {
+                    binding.numberEt.error = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_ENTER_FIRST_TWO_CHAR_AS_STATE,
+                        getString(R.string.please_enter_correct_challan_no)
+                    )
+                    binding.numberEt.requestFocus()
+                    return true
+                }
+                inputValue.length < 12 -> {
+                    binding.numberEt.error = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_MIN_LENGTH_VALIDATION,
+                        getString(R.string.min_length_challan_no)
+                    )
+                    binding.numberEt.requestFocus()
+                    return true
+                }
+                inputValue.length > 30 -> {
+                    binding.numberEt.error = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_MAX_LENGTH_VALIDATION,
+                        getString(R.string.max_length_challan_no)
+                    )
+                    binding.numberEt.requestFocus()
+                    return true
+                }
+            }*/
+        } else if (inputType == EchallanConstant.RC) {
+            if (inputValue.isEmpty()) {
+                binding.numberEt.error = langSession.getPrefsData(
+                    EchallanLanguageConstants.LABEL_CHALLAN_PLEASE_ENTER_VEHICLE_NO,
+                    getString(R.string.please_enter_vehicle_no)
+                )
+                binding.numberEt.requestFocus()
+                return true
+            } else if (charValue.size in 0..6) {
+                binding.numberEt.error = langSession.getPrefsData(
+                    EchallanLanguageConstants.LABEL_CHALLAN_MIN_CHAR_VEHICLE_NO,
+                    getString(R.string.rc_min_valid)
+                )
+                binding.numberEt.requestFocus()
+                return true
+            } else if (inputValue.length > 10) {
+                binding.numberEt.error = langSession.getPrefsData(
+                    EchallanLanguageConstants.LABEL_CHALLAN_RC_VALIDATION,
+                    getString(R.string.rc_text)
+                )
+                //inputEt.error = getString(R.string.rc_text)
+                binding.numberEt.requestFocus()
+                return true
+            } else if (!inputValue.matches(Regex("[a-zA-Z0-9]*"))) {
+                binding.numberEt.error = langSession.getPrefsData(
+                    EchallanLanguageConstants.LABEL_CHALLAN_INVALID_VEHICLE_NO,
+                    getString(R.string.invalid_rc_no)
+                )
+                binding.numberEt.requestFocus()
+                return true
+            }
+        } else if (inputType == EchallanConstant.DL) {
+            when {
+                inputValue.isEmpty() -> {
+                    binding.numberEt.error = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_VALID_DL_NO,
+                        getString(R.string.please_enter_valid_dl_number)
+                    )
+                    binding.numberEt.requestFocus()
+                    return true
+                }
+                inputValue.length < 10 -> {
+                    binding.numberEt.error = langSession.getPrefsData(
+                        EchallanLanguageConstants.LABEL_CHALLAN_MIN_CHAR_DL_VALIDATION,
+                        "Please enter minimum 10 characters of DL number"
+                    )
+                    binding.numberEt.requestFocus()
+                    return true
+                }
+            }
+        }
+
+        return false
+    }
+
+    fun isLetters(string: String): Boolean {
+        for (c in string) {
+            if (c !in 'A'..'Z' && c !in 'a'..'z') {
+                return false
+            }
+        }
+        return true
+    }
+
+    private fun openHomeActivity() {
+        val intent = Intent(this, DashBoard::class.java)
+        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP)
+        startActivity(intent)
+        finish()
+    }
+
+    private fun checkAllListSize() {
+        if (allChallanList.size == 0) {
+            binding.noChallanFoundTv.visibility = View.VISIBLE
+            binding.transactionStatusRv.visibility = View.GONE
+            binding.totalChallanCountTv.visibility = View.GONE
+        } else {
+            binding.noChallanFoundTv.visibility = View.GONE
+            binding.transactionStatusRv.visibility = View.VISIBLE
+            binding.totalChallanCountTv.visibility = View.VISIBLE
+        }
+    }
+
+    private fun isNetworkConnected(): Boolean {
+
+        val connectivityManager =
+            getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+        val activeNetwork = connectivityManager.activeNetwork
+        val networkCapabilities = connectivityManager.getNetworkCapabilities(activeNetwork)
+        return networkCapabilities != null &&
+                networkCapabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+    }
+
+    private fun callApi() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            if (isNetworkConnected()) {
+                getAllSearchChallan()
+            } else {
+                validate(this, langSession.getPrefsData(EchallanLanguageConstants.LABEL_CHALLAN_RECORD_NOT_AVAILABLE, getString(R.string.service_unavable_please_try)))
+            }
+        } else {
+            getAllSearchChallan()
+        }
+    }
+
+    fun validate(context: Context, message: String?) {
+        val d = Dialog(context)
+        d.setContentView(R.layout.msg_dialog)
+        d.setCanceledOnTouchOutside(false)
+        d.setCancelable(false)
+        d.window!!.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+
+        val txt_dialog = d.findViewById(R.id.pop_up_msg) as TextView
+        val ok_button = d.findViewById(R.id.pop_up_close) as TextView
+        ok_button.text = langSession.getPrefsData(
+            EchallanLanguageConstants.LABEL_CHALLAN_OK_DIALOG_TEXT,
+            getString(R.string.ok_txt)
+        )
+        val titleTv = d.findViewById(R.id.tv_title) as TextView
+        titleTv.text = langSession.getPrefsData(
+            EchallanLanguageConstants.LABEL_CHALLAN_DIALOG_MPARIVAHAN,
+            getString(R.string.app_name)
+        )
+        txt_dialog.text = message
+
+        ok_button.setOnClickListener {
+            d.dismiss()
+        }
+        d.show()
+    }
+}

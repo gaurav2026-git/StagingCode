@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minWidth="300dp"
+    android:layout_marginTop="20dp"
+    android:layout_marginBottom="20dp"
+    android:minHeight="150dp"
+    android:background="@drawable/dashboard"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:weightSum="6"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="45dp">
+
+        <com.nic.mparivahan.MyTextView
+            android:layout_weight="5"
+            android:text="NextGen mParivahan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold"></com.nic.mparivahan.MyTextView>
+
+        <LinearLayout
+            android:id="@+id/cross_button"
+            android:gravity="center"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:background="@drawable/remove1"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                app:tint="@color/reject">
+
+
+            </ImageView>
+
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+
+
+<androidx.recyclerview.widget.RecyclerView
+    android:layout_marginTop="5dp"
+    android:id="@+id/state_list"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+</androidx.recyclerview.widget.RecyclerView>
+
+
+
+
+</LinearLayout>

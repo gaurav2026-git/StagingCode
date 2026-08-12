@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    tools:context=".Sos.SosHomeScreen">
+
+
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:id="@+id/nexgenarrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="15dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/nexgenarrow" />
+
+
+                    <TextView
+                        style="@style/TextAppearance.AppCompat.Body2"
+                        android:textStyle="bold"
+                        android:layout_centerVertical="true"
+                        android:gravity="center_vertical"
+                        android:layout_toRightOf="@+id/mvvm_back"
+                        android:id="@+id/service_label"
+                        android:fontFamily="@font/poppins_regular"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginHorizontal="@dimen/_16sdp"
+                        android:maxLines="1"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_14ssp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:visibility="gone"
+                    android:id="@+id/nexgenlogo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_toRightOf="@+id/nexgenarrow"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="160dp"
+                        android:layout_height="55dp"
+                        android:src="@drawable/nextgenv1" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentRight="true"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:visibility="invisible"
+
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_marginRight="20dp"
+                        android:src="@drawable/nexgenallarm" />
+                </LinearLayout>
+
+            </RelativeLayout>
+
+
+        </LinearLayout>
+            <LinearLayout
+            android:minHeight="800dp"
+            android:background="@drawable/mvvm_linear"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.card.MaterialCardView
+                android:paddingBottom="40dp"
+                android:layout_marginTop="10dp"
+                android:id="@+id/cv_citizen_sentinel"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:cardPreventCornerOverlap="true">
+
+                <LinearLayout
+                    android:paddingBottom="40dp"
+                    android:id="@+id/ll_citizen_sentinel"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+
+                    <TextView
+                        android:visibility="gone"
+                        android:fontFamily="@font/nexgenttf"
+                        android:id="@+id/tv_citizen_sentinel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="24dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="19dp"
+                        android:text="Emergency Service"
+                        android:textColor="#000000"
+                        android:textSize="@dimen/_14ssp"
+                        android:textStyle="bold"
+                        android:layout_marginLeft="24dp" />
+
+
+                    <ImageView
+                        android:layout_marginTop="20dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/emergency_hospital"
+                        android:layout_width="254dp"
+                        android:layout_height="119dp">
+
+
+                    </ImageView>
+
+
+                    <TextView
+                        android:id="@+id/create_emerg_profile"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/robot_bold"
+                        android:gravity="center"
+                        android:layout_marginTop="30dp"
+                        android:text="@string/createEmergency"
+                        android:textSize="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+                    <TextView
+                        android:id="@+id/tv_emerg_note"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginLeft="10dp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/nexgenttf"
+                        android:gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:text="For quick access during an emergency, add emergency contact"
+                        android:textSize="13dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cv_report_traffic_violation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="27dp"
+                        android:layout_marginEnd="27dp"
+                        android:layout_marginBottom="18dp"
+                        android:layout_marginTop="30dp"
+                        android:outlineAmbientShadowColor="@color/black"
+                        android:outlineSpotShadowColor="@color/black"
+                        app:cardElevation= "30dp"
+                        app:cardCornerRadius="20dp">
+
+                        <LinearLayout
+                            android:id="@+id/addcontactdetails"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingLeft="10dp"
+                            android:paddingTop="10dp"
+                            android:paddingRight="10dp"
+                            android:paddingBottom="10dp">
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/cv_report_traffic_violation_icon"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                app:cardCornerRadius="20dp"
+                                app:strokeColor="@color/grey"
+                                app:strokeWidth="2dp">
+
+                                <ImageView
+                                    android:layout_gravity="center"
+                                    android:id="@+id/iv_report_traffic_violation_icon"
+                                    android:layout_width="25dp"
+                                    android:layout_height="25dp"
+                                    app:srcCompat="@drawable/user_123"
+                                     />
+
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <TextView
+                                android:textStyle="bold"
+
+                                android:fontFamily="@font/poppins_regular"
+                                android:id="@+id/tv_report_traffic_violation"
+                                android:layout_width="160dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginStart="20dp"
+                                android:textAppearance="?attr/textAppearanceHeadline6"
+                                android:textColor="@color/black"
+                                android:textSize="15sp"
+                                tools:ignore="RtlCompat" />
+
+                            <ImageView
+                                android:id="@+id/iv_report_traffic_violation_view_more"
+                                android:layout_width="30dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center|end"
+                                android:layout_marginStart="60dp"
+                                android:layout_weight="1"
+                                app:srcCompat="@drawable/ic_view_arrow"
+                                android:layout_marginLeft="60dp" />
+
+                        </LinearLayout>
+
+
+                    </com.google.android.material.card.MaterialCardView>
+
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cv_report_accident"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="27dp"
+                        android:layout_marginEnd="27dp"
+                        app:cardElevation= "30dp"
+                        android:layout_marginBottom="18dp"
+                        app:cardCornerRadius="20dp"
+                        android:outlineAmbientShadowColor="@color/black"
+                        android:outlineSpotShadowColor="@color/black">
+
+                        <LinearLayout
+                            android:id="@+id/contact_amblunce"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingLeft="10dp"
+                            android:paddingTop="10dp"
+                            android:paddingRight="10dp"
+                            android:paddingBottom="10dp">
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/cv_report_accident_icon"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                app:cardCornerRadius="20dp"
+                                app:strokeColor="@color/grey"
+                                app:strokeWidth="2dp">
+
+                                <ImageView
+                                    android:layout_gravity="center"
+                                    android:id="@+id/iv_report_accident_icon"
+                                    android:layout_width="25dp"
+                                    android:layout_height="25dp"
+                                    app:srcCompat="@drawable/amb"
+                                     />
+
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <LinearLayout
+                                android:layout_marginStart="20dp"
+                                android:gravity="center_vertical"
+                                android:orientation="vertical"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="20dp">
+
+                                <TextView
+                                    android:fontFamily="@font/poppins_regular"
+                                    android:id="@+id/tv_call_ambulance"
+                                    android:textStyle="bold"
+                                    android:layout_width="160dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:text="Call Ambulance"
+                                    android:textAppearance="?attr/textAppearanceHeadline6"
+                                    android:textColor="@color/black"
+                                    android:textSize="15sp"
+                                    />
+
+                                <TextView
+                                    android:paddingBottom="5dp"
+                                    android:id="@+id/tv_tap_dial"
+                                    android:layout_width="140dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:text="Tap here to dial 102"
+                                    android:textAppearance="?attr/textAppearanceHeadline6"
+                                    android:textColor="#717171"
+                                    android:textSize="13sp"
+                                    />
+
+
+                            </LinearLayout>
+
+
+                            <ImageView
+                                android:id="@+id/iv_report_accident_view_more"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:layout_gravity="center|end"
+                                android:layout_marginStart="60dp"
+                                android:layout_weight="1"
+                                app:srcCompat="@drawable/ic_view_arrow"
+                                android:layout_marginLeft="60dp" />
+
+                        </LinearLayout>
+
+
+                    </com.google.android.material.card.MaterialCardView
+                        >
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="27dp"
+                        android:layout_marginEnd="27dp"
+                        app:cardElevation= "30dp"
+                        android:layout_marginBottom="40dp"
+                        android:paddingBottom="40dp"
+
+                        app:cardCornerRadius="20dp"
+                        android:outlineAmbientShadowColor="@color/black"
+                        android:outlineSpotShadowColor="@color/black">
+
+                        <LinearLayout
+                            android:id="@+id/tap_notify"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:paddingLeft="10dp"
+                            android:paddingTop="10dp"
+                            android:paddingRight="10dp"
+                            android:paddingBottom="10dp">
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                app:cardCornerRadius="20dp"
+                                app:strokeColor="@color/grey"
+                                app:strokeWidth="2dp">
+
+                                <ImageView
+                                    android:layout_gravity="center"
+                                    android:layout_width="25dp"
+                                    android:layout_height="25dp"
+                                    app:srcCompat="@drawable/notification"
+                                    />
+
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <TextView
+                                android:fontFamily="@font/poppins_regular"
+                                android:id="@+id/tv_tap_notify_contact"
+                                android:textStyle="bold"
+                                android:layout_width="180dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginStart="20dp"
+                                android:text="@string/tap_to_notify"
+                                android:textAppearance="?attr/textAppearanceHeadline6"
+                                android:textColor="@color/black"
+                                android:textSize="15sp"
+                                 />
+
+                            <ImageView
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:layout_gravity="center|end"
+                                android:layout_marginStart="40dp"
+                                android:layout_weight="1"
+                                app:srcCompat="@drawable/ic_view_arrow"
+                                />
+
+                        </LinearLayout>
+
+
+                    </com.google.android.material.card.MaterialCardView>
+
+
+
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+        </LinearLayout>
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

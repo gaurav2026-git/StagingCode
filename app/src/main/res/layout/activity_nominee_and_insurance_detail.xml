@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <include
+            android:id="@+id/topHolder"
+            layout="@layout/vahan_echallan_header"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:background="@drawable/mvvm_linear"
+            android:baselineAligned="false"
+            android:orientation="vertical">
+
+            <include
+                android:id="@+id/rc_ind"
+                layout="@layout/item_rc_indicator" />
+
+            <include
+                android:id="@+id/stepper_layout"
+                layout="@layout/vahan_step_layout" />
+
+            <LinearLayout
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:weightSum="5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+
+                    android:gravity="center_vertical"
+                    android:layout_weight="2.7"
+                    android:id="@+id/vehicleNumberTv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:text="@string/vehicle_no_dlyyxx0000"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+
+
+                <TextView
+                    android:gravity="center"
+                    android:layout_weight="2.3"
+                    android:id="@+id/vehicle_view"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:fontFamily="@font/robot_bold"
+                    android:maxLines="2"
+                    android:text="@string/view_vehicle_details"
+                    android:textColor="@color/never_mix"
+                    android:textSize="12dp" />
+            </LinearLayout>
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="center"
+                android:gravity="bottom"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:id="@+id/nominee_detail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_style"
+                    android:backgroundTint="#F1F6F8"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_8sdp"
+                    android:visibility="visible"
+                    >
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:text="Add Nominee Detail's"
+                        android:id="@+id/add_nominee_Detail"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_12sdp"
+                        android:textStyle="bold"/>
+                    <RadioGroup
+                        android:id="@+id/radioGroup_id"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:baselineAligned="false">
+
+                            <RadioButton
+                                android:id="@+id/add_nominee_yes"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:checked="true"
+                                android:text="Yes"
+                                android:textSize="14sp" />
+
+                            <RadioButton
+                                android:id="@+id/add_nominee_no"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:checked="false"
+                                android:text="No"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+                    </RadioGroup>
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:orientation="vertical"
+                   android:id="@+id/nominneLinear">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:text="Nominee Name"
+                        android:id="@+id/vahan_type"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <EditText
+                        android:id="@+id/nomineeName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:hint="Enter Nominee Name"
+                        android:padding="@dimen/_10sdp"
+                        android:maxLength="35"
+
+                        android:textSize="14sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Select Relation With Nominee"
+                        android:id="@+id/vahan_financer_name"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp">
+
+                        <Spinner
+                            android:id="@+id/relationWithNominee"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:padding="@dimen/_5sdp"
+                            android:textSize="@dimen/_10sdp"
+
+                            tools:ignore="SpeakableTextPresentCheck" />
+
+                        <LinearLayout
+                            android:layout_width="@dimen/_40sdp"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center|right"
+                            android:gravity="center"
+                            android:paddingVertical="@dimen/_7sdp">
+
+                            <ImageView
+                                android:id="@+id/rightLabelPin"
+                                android:layout_width="@dimen/_20sdp"
+                                android:layout_height="@dimen/_20sdp"
+                                android:layout_gravity="center_vertical"
+                                android:src="@drawable/down_arrow" />
+
+                        </LinearLayout>
+                    </FrameLayout>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Nominee Date Of Birth"
+                        android:id="@+id/vahan_financer_add"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+
+                    <TextView
+                        android:id="@+id/nomineeDateOfBirth"
+                        android:layout_width="match_parent"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:backgroundTint="#FFFFFF"
+                        android:background="@drawable/edit_text_style"
+                        android:drawableEnd="@drawable/c21"
+                        android:drawableRight="@drawable/c21"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:paddingVertical="@dimen/_5sdp"
+                        android:paddingStart="@dimen/_10sdp"
+                        android:paddingLeft="@dimen/_10sdp"
+                        android:paddingEnd="@dimen/_5sdp"
+                        android:paddingRight="@dimen/_5sdp"
+                        android:layout_height="50dp"
+                        android:hint="Enter Nominee Date Of Birth"
+                        android:textSize="14sp"
+                        android:textColorHint="@color/light_green"
+
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+                </LinearLayout>
+                    </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="center"
+                android:gravity="bottom"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:id="@+id/insurance_detail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_style"
+                    android:backgroundTint="#F1F6F8"
+                    android:orientation="vertical"
+                    android:padding="@dimen/_8sdp"
+                    android:visibility="gone"
+                    tools:targetApi="lollipop">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:text="Insurance Detail's"
+                        android:id="@+id/add_insurance_Detail"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_12sdp"
+                        android:textStyle="bold"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:text="Insurance Type"
+                        android:id="@+id/insurance_type_txt"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp">
+
+                        <TextView
+                            android:id="@+id/insurancetype"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:padding="@dimen/_10sdp"
+                            android:maxLength="35"
+                            android:textSize="14sp" />
+
+                    </FrameLayout>
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Insurance Company"
+                        android:id="@+id/insurance_company_txt"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginHorizontal="@dimen/_8sdp"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_8sdp">
+
+                        <TextView
+                            android:id="@+id/insuranceconpany"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/edit_text_style"
+                            android:backgroundTint="#FFFFFF"
+                            android:padding="@dimen/_10sdp"
+                            android:maxLength="35"
+                            android:textSize="14sp" />
+
+                    </FrameLayout>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Policy Number"
+                        android:id="@+id/policy_number_txt"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <TextView
+                        android:id="@+id/policy_number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:hint=" Policy Number"
+                        android:padding="@dimen/_10sdp"
+                        android:maxLength="35"
+
+                        android:textSize="14sp" />
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Insurance From"
+                        android:id="@+id/insurance_from_txt"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+                    <TextView
+                        android:id="@+id/insurance_from"
+                        android:layout_width="match_parent"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:backgroundTint="#FFFFFF"
+                        android:background="@drawable/edit_text_style"
+                        android:drawableEnd="@drawable/c21"
+                        android:drawableRight="@drawable/c21"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:maxLength="10"
+                        android:paddingVertical="@dimen/_5sdp"
+                        android:paddingStart="@dimen/_10sdp"
+                        android:paddingLeft="@dimen/_10sdp"
+                        android:paddingEnd="@dimen/_5sdp"
+                        android:paddingRight="@dimen/_5sdp"
+                        android:layout_height="50dp"
+                        android:textSize="14sp"
+                        android:textColorHint="@color/light_green"
+                        android:hint="Enter Insurance From"
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Insurance Upto"
+                        android:id="@+id/insurance_upto_txt"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+                    <TextView
+                        android:id="@+id/insurance_upto"
+                        android:layout_width="match_parent"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:backgroundTint="#FFFFFF"
+                        android:background="@drawable/edit_text_style"
+                        android:drawableEnd="@drawable/c21"
+                        android:drawableRight="@drawable/c21"
+                        android:drawablePadding="@dimen/_20sdp"
+                        android:gravity="center_vertical"
+                        android:maxLength="10"
+                        android:paddingVertical="@dimen/_5sdp"
+                        android:paddingStart="@dimen/_10sdp"
+                        android:paddingLeft="@dimen/_10sdp"
+                        android:paddingEnd="@dimen/_5sdp"
+                        android:paddingRight="@dimen/_5sdp"
+                        android:layout_height="50dp"
+                        android:textSize="14sp"
+                        android:textColorHint="@color/light_green"
+                        android:hint="Enter Insurance Upto"
+                        tools:ignore="UseCompatTextViewDrawableXml" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Insurance Declared Value"
+                        android:id="@+id/declared_insurance_txt"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/_10sdp" />
+
+                    <TextView
+                        android:id="@+id/declared_insurance"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_8sdp"
+                        android:background="@drawable/edit_text_style"
+                        android:backgroundTint="#FFFFFF"
+                        android:hint="Enter Insurance Declared Value"
+                        android:padding="@dimen/_10sdp"
+                        android:maxLength="6"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="center"
+                android:gravity="bottom"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginHorizontal="@dimen/_16sdp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/previousPage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_margin="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_style"
+                    android:gravity="center"
+                    android:minHeight="50dp"
+                    android:text="Previous"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/submitForm"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_margin="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/button_style"
+                    android:gravity="center"
+                    android:minHeight="50dp"
+                    android:text="Submit"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minWidth="300dp"
+    android:minHeight="320dp"
+    android:gravity="center|top"
+    android:background="@drawable/dashboard"
+    android:orientation="vertical">
+
+
+    <com.nic.mparivahan.MyTextView
+        android:visibility="gone"
+        android:text="mParivahan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="bold"></com.nic.mparivahan.MyTextView>
+
+
+    <LinearLayout
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:background="@drawable/tick"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+        </ImageView>
+    </LinearLayout>
+
+
+
+    <com.nic.mparivahan.MyTextView
+        android:fontFamily="@font/robot_bold"
+        android:minWidth="45dp"
+        android:id="@+id/pop_up_msg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:text="Documents has been Successfully Uploaded!"
+        android:textColor="@color/black"
+        android:textSize="17sp"
+        android:textStyle="bold"></com.nic.mparivahan.MyTextView>
+
+
+    <com.nic.mparivahan.MyTextView
+        android:id="@+id/pop_up_close"
+        android:layout_width="243dp"
+        android:layout_height="47dp"
+        android:layout_gravity="center"
+        android:layout_margin="20dp"
+        android:background="@drawable/button_style"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text="@string/ok_txt"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
